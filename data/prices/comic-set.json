@@ -1,8 +1,8 @@
 {
  "slug": "comic-set",
  "term": "コミック 全巻セット",
- "date": "2026-11-28",
- "capturedAt": "2026-11-27T20:10:04.642Z",
+ "date": "2026-11-29",
+ "capturedAt": "2026-11-28T20:10:02.863Z",
  "sites": [
   {
    "site": "rakuten",
@@ -90,15 +90,22 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 13,
+   "count": 12,
    "min": 2000,
-   "median": 2900,
-   "max": 6847,
+   "median": 3025,
+   "max": 9700,
    "items": [
     {
-     "title": "唇役主丞 乾いて候 全巻セット 小池一夫 小島剛夕 送料無料",
+     "title": "新品購入 一読のみ 大正學正愛妻家（1～6巻既刊最新刊全巻セット) / 粥川すず",
      "price": 2000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/k1252258682",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/j1253754982",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "宗像教授異考録 星野之宣 コミック全巻セット",
+     "price": 2002,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/d1253854957",
      "shop": "",
      "used": true
     },
@@ -108,13 +115,6 @@
      "url": "https://auctions.yahoo.co.jp/jp/auction/o1253977546",
      "shop": "",
      "used": true
-    },
-    {
-     "title": "ディー・グレイマン 1巻～29巻 星野桂 -送料無料 コミックセット-",
-     "price": 2200,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/j1253805215",
-     "shop": "",
-     "used": true
     }
    ]
   },
@@ -122,29 +122,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 11,
-   "min": 2200,
-   "median": 5400,
-   "max": 14999,
+   "count": 14,
+   "min": 2900,
+   "median": 4595,
+   "max": 19780,
    "items": [
     {
-     "title": "タッチ 文庫版 全巻セット",
-     "price": 2200,
-     "url": "https://jp.mercari.com/item/m42856723467",
+     "title": "少女漫画 まとめ売り 全巻セット 大量 117 冊 マンガ コミック",
+     "price": 2900,
+     "url": "https://jp.mercari.com/item/m45385616256",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "東京リベンジャーズ 全31巻 全巻セット 和久井健",
-     "price": 2980,
-     "url": "https://jp.mercari.com/item/m15276411618",
+     "title": "ふたりで恋をする理由 全巻セット",
+     "price": 2999,
+     "url": "https://jp.mercari.com/item/m88118519211",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "鬼滅の刃 きめつのやいば 全巻セット 1〜23巻",
-     "price": 3350,
-     "url": "https://jp.mercari.com/item/m42433646497",
+     "title": "ニセコイ 全巻セット 1-25巻 古味直志",
+     "price": 3000,
+     "url": "https://jp.mercari.com/item/m81289439194",
      "shop": "メルカリ",
      "used": true
     }
@@ -164,10 +164,10 @@
   "min": 2000,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "唇役主丞 乾いて候 全巻セット 小池一夫 小島剛夕 送料無料",
-  "median": 4150,
+  "minTitle": "新品購入 一読のみ 大正學正愛妻家（1～6巻既刊最新刊全巻セット) / 粥川すず",
+  "median": 3810,
   "siteCount": 2,
-  "itemCount": 24
+  "itemCount": 26
  },
  "history": [
   {
@@ -639,6 +639,20 @@
     "biccamera": 20900,
     "yahoo_auction": 2000,
     "mercari": 2200
+   }
+  },
+  {
+   "date": "2026-11-29",
+   "newMin": 5800,
+   "newMedian": 16080,
+   "usedMin": 2000,
+   "usedMedian": 3810,
+   "sites": {
+    "rakuten": 5800,
+    "yahoo_shopping": 5940,
+    "biccamera": 20900,
+    "yahoo_auction": 2000,
+    "mercari": 2900
    }
   }
  ]

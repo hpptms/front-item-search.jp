@@ -1,23 +1,23 @@
 {
  "slug": "pokemon-card",
  "term": "ポケモンカード",
- "date": "2026-11-28",
- "capturedAt": "2026-11-27T20:10:04.642Z",
+ "date": "2026-11-29",
+ "capturedAt": "2026-11-28T20:10:02.863Z",
  "sites": [
   {
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
    "count": 20,
-   "min": 6200,
-   "median": 9790,
-   "max": 24500,
+   "min": 8600,
+   "median": 9580,
+   "max": 23500,
    "items": [
     {
-     "title": "9月16日発売 ばら売り 10パック レビュー特典付き ポケモンカードゲーム MEGA 拡張パック 30th CELEBRATION BOX 30周年 セレブレーション BOX ボックス",
-     "price": 6200,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffree-world%2Fcardpack-p-051-10.html",
-     "shop": "カウカウSTORE",
+     "title": "12月上旬〜12月中旬発送『シュリンク付き 新品未開封』ポケモンカードゲーム MEGA 拡張パック ハドウシーカー BOX 2026/11/27発売 送料無料",
+     "price": 8600,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyosabei%2F2026-24-02.html",
+     "shop": "オンラインショップ ミヤビ",
      "used": false
     },
     {
@@ -42,7 +42,7 @@
    "used": false,
    "count": 17,
    "min": 9260,
-   "median": 22000,
+   "median": 19800,
    "max": 109800,
    "items": [
     {
@@ -53,50 +53,18 @@
      "used": false
     },
     {
+     "title": "ポケモンカードゲームS&V 拡張パック バトルパートナーズ BOX ※シュリンク付き",
+     "price": 12500,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnoah-shopping%2F4521329362649%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnoah-shopping%2Fi%2F10004075%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "ノア商社 楽天市場店",
+     "used": false
+    },
+    {
      "title": "シュリンクつき ポケモンカードゲーム バトルパートナーズ ポケカ スカーレット&バイオレット 拡張パック BOX商品 新品 未開封 一世帯3点まで",
      "price": 13800,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhrco-r%2Fbattlepartner%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhrco-r%2Fi%2F10004084%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "HRCO",
      "used": false
-    },
-    {
-     "title": "ポケモンカードゲーム バトルパートナーズ BOX スカーレット&バイオレット 拡張パック 新品未開封 シュリンク付き",
-     "price": 16880,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyum-yum%2F4521329362649%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyum-yum%2Fi%2F10001632%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "イーバリュー楽天市場店",
-     "used": false
-    }
-   ]
-  },
-  {
-   "site": "yahoo_auction",
-   "label": "Yahoo!オークション",
-   "used": true,
-   "count": 14,
-   "min": 4600,
-   "median": 9350,
-   "max": 30000,
-   "items": [
-    {
-     "title": "ポケモンカードゲーム 拡張パック MEGA ハドウシーカー 1BOX [新品・未開封・シュリンクなしペリペリ有] 送料無料 1円スタート",
-     "price": 4600,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/m1254007583",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "未開封 トレカ ポケモンカードゲーム 拡張パック アビスアイ 1BOX シュリンク付き",
-     "price": 6050,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/r1253995340",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "初日格安出品 ポケモンカードゲーム MEGA 拡張パック ハドウシーカー 1BOX",
-     "price": 6300,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/t1254005912",
-     "shop": "",
-     "used": true
     }
    ]
   },
@@ -104,52 +72,84 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 16,
-   "min": 6000,
-   "median": 7000,
-   "max": 17777,
+   "count": 14,
+   "min": 4400,
+   "median": 7100,
+   "max": 15800,
    "items": [
     {
-     "title": "ポケモンカードゲーム MEGA 拡張パック アビスアイ BOX シュリンク付き",
-     "price": 6000,
-     "url": "https://jp.mercari.com/item/m70200650588",
+     "title": "スペシャルBOX ポケモンセンターヒロシマ 7個セット",
+     "price": 4400,
+     "url": "https://jp.mercari.com/item/m81269891274",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "シュリンク付 ポケモンカードゲーム MEGA 拡張パック ハドウシーカー BOX",
+     "title": "ポケモンカードゲーム MEGA 拡張パック ハドウシーカー BOX 未開封",
+     "price": 6400,
+     "url": "https://jp.mercari.com/item/m56728050284",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "ポケモンカードゲーム 拡張パック メガシンフォニア 未開封BOX シュリンク付き",
+     "price": 6650,
+     "url": "https://jp.mercari.com/item/m83734875391",
+     "shop": "メルカリ",
+     "used": true
+    }
+   ]
+  },
+  {
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
+   "used": true,
+   "count": 15,
+   "min": 5250,
+   "median": 17000,
+   "max": 87000,
+   "items": [
+    {
+     "title": "ポケモンカードゲーム MEGA 拡張パック ハドウシーカー 1BOX シュリンク付き ポケセン産",
+     "price": 5250,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/s1254111407",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "ポケモンカードゲーム 拡張パック MEGA ハドウシーカー BOX",
      "price": 6200,
-     "url": "https://jp.mercari.com/item/m20947928007",
-     "shop": "メルカリ",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z733976274",
+     "shop": "",
      "used": true
     },
     {
-     "title": "ポケモンカード MEGA 拡張パック ハドウシーカー 1BOX",
-     "price": 6500,
-     "url": "https://jp.mercari.com/item/m43668740329",
-     "shop": "メルカリ",
+     "title": "ポケモンカードゲーム MEGA 拡張パック ストームエメラルダ 1BOX シュリンク付き ポケモンセンター購入品 納品書付き",
+     "price": 7300,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/j1254001212",
+     "shop": "",
      "used": true
     }
    ]
   }
  ],
  "newSummary": {
-  "min": 6200,
+  "min": 8600,
   "minSite": "yahoo_shopping",
   "minLabel": "Yahoo!ショッピング",
-  "minTitle": "9月16日発売 ばら売り 10パック レビュー特典付き ポケモンカードゲーム MEGA 拡張パック 30th CELEBRATION BOX 30周年 セレブレーション BOX ボックス",
-  "median": 15895,
+  "minTitle": "12月上旬〜12月中旬発送『シュリンク付き 新品未開封』ポケモンカードゲーム MEGA 拡張パック ハドウシーカー BOX 2026/11/27発売 送料無料",
+  "median": 14690,
   "siteCount": 2,
   "itemCount": 37
  },
  "usedSummary": {
-  "min": 4600,
-  "minSite": "yahoo_auction",
-  "minLabel": "Yahoo!オークション",
-  "minTitle": "ポケモンカードゲーム 拡張パック MEGA ハドウシーカー 1BOX [新品・未開封・シュリンクなしペリペリ有] 送料無料 1円スタート",
-  "median": 8175,
+  "min": 4400,
+  "minSite": "mercari",
+  "minLabel": "メルカリ",
+  "minTitle": "スペシャルBOX ポケモンセンターヒロシマ 7個セット",
+  "median": 12050,
   "siteCount": 2,
-  "itemCount": 30
+  "itemCount": 29
  },
  "history": [
   {
@@ -576,6 +576,19 @@
     "rakuten": 9260,
     "yahoo_auction": 4600,
     "mercari": 6000
+   }
+  },
+  {
+   "date": "2026-11-29",
+   "newMin": 8600,
+   "newMedian": 14690,
+   "usedMin": 4400,
+   "usedMedian": 12050,
+   "sites": {
+    "yahoo_shopping": 8600,
+    "rakuten": 9260,
+    "mercari": 4400,
+    "yahoo_auction": 5250
    }
   }
  ]

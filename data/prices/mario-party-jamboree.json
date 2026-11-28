@@ -1,37 +1,37 @@
 {
  "slug": "mario-party-jamboree",
  "term": "スーパー マリオパーティ ジャンボリー",
- "date": "2026-11-28",
- "capturedAt": "2026-11-27T20:10:04.642Z",
+ "date": "2026-11-29",
+ "capturedAt": "2026-11-28T20:10:02.863Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 18,
-   "min": 5580,
-   "median": 6390,
+   "count": 17,
+   "min": 5335,
+   "median": 6400,
    "max": 8170,
    "items": [
+    {
+     "title": "ニンテンドー『スーパー マリオパーティ ジャンボリー』HAC-P-A7HLA Switch ゲームソフト 1週間保証",
+     "price": 5335,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftakayama78%2F4902370552431%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftakayama78%2Fi%2F11054690%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "高山質店",
+     "used": false
+    },
+    {
+     "title": "スーパー マリオパーティ ジャンボリー／NintendoSwitch",
+     "price": 5445,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbookoffonline%2F0020391661%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbookoffonline%2Fi%2F16223146%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "ブックオフ 楽天市場店",
+     "used": false
+    },
     {
      "title": "[Switch] スーパー マリオパーティ ジャンボリー 任天堂 (20241017)",
      "price": 5580,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmediaworldkaitoriworld%2F10463348001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmediaworldkaitoriworld%2Fi%2F10715498%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "メディアワールド 販売&買取SHOP",
-     "used": false
-    },
-    {
-     "title": "スーパー マリオパーティ ジャンボリー Nintendo Switch",
-     "price": 6249,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flcs-live%2F10016875%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flcs-live%2Fi%2F10016786%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "らいぶshop",
-     "used": false
-    },
-    {
-     "title": "Switch ゲームソフト スーパー マリオパーティ ジャンボリー HACRA7HLA",
-     "price": 6250,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Furiurishop%2F4902370552430%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Furiurishop%2Fi%2F10006195%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "電子問屋 2号店",
      "used": false
     }
    ]
@@ -41,8 +41,8 @@
    "label": "Yahoo!ショッピング",
    "used": false,
    "count": 15,
-   "min": 6099,
-   "median": 7908,
+   "min": 5500,
+   "median": 7928,
    "max": 8670,
    "items": [
     {
@@ -60,10 +60,10 @@
      "used": true
     },
     {
-     "title": "Nintendo Switch ソフト スーパー マリオパーティ ジャンボリー※レターパック全国送料無料",
-     "price": 6099,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaikyou%2F4902370552430.html",
-     "shop": "モバイル販売",
+     "title": "スーパー マリオパーティ ジャンボリー Nintendo Switch",
+     "price": 5500,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fexcellar%2F1350012229.html",
+     "shop": "エクセラー",
      "used": false
     }
    ]
@@ -172,11 +172,18 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 11,
-   "min": 2701,
-   "median": 4800,
+   "count": 14,
+   "min": 2600,
+   "median": 4395,
    "max": 6600,
    "items": [
+    {
+     "title": "055) Switch2ソフト スイッチ2ソフト スーパー マリオパーティ ジャンボリー NS2 エディション + ジャンボリーTV ③",
+     "price": 2600,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/l1253983069",
+     "shop": "",
+     "used": true
+    },
     {
      "title": "☆1円スタート新品未開封スーパー マリオパーティ ジャンボリー Nintendo Switch 2 Edition ＋ ジャンボリーTV ☆",
      "price": 2701,
@@ -185,16 +192,9 @@
      "used": true
     },
     {
-     "title": "tu047 Nitendo Switch ソフト スーパーマリオパーティ ジャンボリー ※中古",
-     "price": 3300,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/o1253451511",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "スイッチソフト◆任天堂 スイッチ ソフトのみ Nintendo Switch 動作確認済 中古品●Z2010■",
-     "price": 3800,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/k1251203957",
+     "title": "新品 未使用 スーパー マリオパーティ ジャンボリー Switch2 ソフト",
+     "price": 3100,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/d1254098413",
      "shop": "",
      "used": true
     }
@@ -204,29 +204,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 18,
-   "min": 4500,
+   "count": 17,
+   "min": 4400,
    "median": 5000,
-   "max": 6800,
+   "max": 6999,
    "items": [
     {
+     "title": "スーパー マリオパーティ ジャンボリー Nintendo Switch ソフト",
+     "price": 4400,
+     "url": "https://jp.mercari.com/item/m20805463552",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
      "title": "スーパー マリオパーティ ジャンボリー Switch版",
-     "price": 4500,
-     "url": "https://jp.mercari.com/item/m89231244614",
+     "price": 4499,
+     "url": "https://jp.mercari.com/item/m23498221905",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "スイッチソフト [SUPERMARIOPARTY スーパーマリオパーティジャンボリー] NINTENDO SWITCH",
+     "title": "スーパー マリオパーティ ジャンボリー Switch",
      "price": 4500,
-     "url": "https://jp.mercari.com/shops/product/2Ja8HW8A9dVpnJJGah7gFo",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "スーパー マリオパーティ ジャンボリー Switch ソフト",
-     "price": 4600,
-     "url": "https://jp.mercari.com/item/m24571841487",
+     "url": "https://jp.mercari.com/item/m74012095795",
      "shop": "メルカリ",
      "used": true
     }
@@ -234,22 +234,22 @@
   }
  ],
  "newSummary": {
-  "min": 5580,
+  "min": 5335,
   "minSite": "rakuten",
   "minLabel": "楽天市場",
-  "minTitle": "[Switch] スーパー マリオパーティ ジャンボリー 任天堂 (20241017)",
+  "minTitle": "ニンテンドー『スーパー マリオパーティ ジャンボリー』HAC-P-A7HLA Switch ゲームソフト 1週間保証",
   "median": 7155,
   "siteCount": 6,
-  "itemCount": 42
+  "itemCount": 41
  },
  "usedSummary": {
-  "min": 2701,
+  "min": 2600,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "☆1円スタート新品未開封スーパー マリオパーティ ジャンボリー Nintendo Switch 2 Edition ＋ ジャンボリーTV ☆",
+  "minTitle": "055) Switch2ソフト スイッチ2ソフト スーパー マリオパーティ ジャンボリー NS2 エディション + ジャンボリーTV ③",
   "median": 5000,
   "siteCount": 3,
-  "itemCount": 32
+  "itemCount": 33
  },
  "history": [
   {
@@ -794,6 +794,23 @@
     "biccamera": 6770,
     "yahoo_auction": 2701,
     "mercari": 4500
+   }
+  },
+  {
+   "date": "2026-11-29",
+   "newMin": 5335,
+   "newMedian": 7155,
+   "usedMin": 2600,
+   "usedMedian": 5000,
+   "sites": {
+    "rakuten": 5335,
+    "yahoo_shopping": 5500,
+    "joshin": 6260,
+    "edion": 6260,
+    "yodobashi": 6600,
+    "biccamera": 6770,
+    "yahoo_auction": 2600,
+    "mercari": 4400
    }
   }
  ]

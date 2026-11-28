@@ -1,16 +1,16 @@
 {
  "slug": "sumaho",
  "term": "スマホ",
- "date": "2026-11-28",
- "capturedAt": "2026-11-27T20:10:04.642Z",
+ "date": "2026-11-29",
+ "capturedAt": "2026-11-28T20:10:02.863Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 10,
+   "count": 9,
    "min": 22900,
-   "median": 41490,
+   "median": 37800,
    "max": 133980,
    "items": [
     {
@@ -28,9 +28,9 @@
      "used": false
     },
     {
-     "title": "Google Pixel 7a 128GB 256GB スマホ スマートフォン 本体 SIMフリー docomo au softbank 美品 にこスマ認定整備済み品(リファービッシュ 整備済品) 白ロム",
-     "price": 29800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnicosuma-store%2Fpixel7a%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnicosuma-store%2Fi%2F10000296%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "title": "iPhone 12 64GB 128GB 256GB A2402 スマホ スマートフォン 本体 SIMフリー ブラック ブルー グリーン パープル レッド ホワイト docomo au softbank 美品 にこスマ認定整備済み品(リファ",
+     "price": 28800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnicosuma-store%2Fiphone12-128-b%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnicosuma-store%2Fi%2F10000092%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "にこスマ",
      "used": true
     }
@@ -41,17 +41,10 @@
    "label": "Yahoo!ショッピング",
    "used": false,
    "count": 4,
-   "min": 34980,
-   "median": 60944,
-   "max": 81650,
+   "min": 28800,
+   "median": 38490,
+   "max": 81380,
    "items": [
-    {
-     "title": "SH-41A AQUOS sense4 ブラック SIMフリー ドコモ 中古 スマホ 本体 良品 7日間返品OK あすつく sh41abk7mtm",
-     "price": 12000,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgarakei%2Fsh41abk7mtm.html",
-     "shop": "ニューズドテック Yahoo!店",
-     "used": true
-    },
     {
      "title": "F-52E arrows We2 ライトブルー SIMフリー ドコモ 中古 スマホ 本体 美品 7日間返品OK あすつく f52ebl8mtm",
      "price": 21000,
@@ -65,6 +58,13 @@
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnicosuma%2Fpxl-7a-128-b.html",
      "shop": "にこスマ",
      "used": true
+    },
+    {
+     "title": "「新品未使用/国内版SIMフリー」 FUJITSU arrows We3 docomo版 F-52G 4GB/64GB ブラック 白ロム スマホ 本体",
+     "price": 28800,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbest1mobile%2Ff-52g-black.html",
+     "shop": "デジタルトレーディング",
+     "used": false
     }
    ]
   },
@@ -96,38 +96,6 @@
      "price": 54340,
      "url": "https://www.yodobashi.com/product/100000001010197974/",
      "shop": "",
-     "used": false
-    }
-   ]
-  },
-  {
-   "site": "biccamera",
-   "label": "ビックカメラ",
-   "used": false,
-   "count": 11,
-   "min": 57980,
-   "median": 77880,
-   "max": 163456,
-   "items": [
-    {
-     "title": "Xiaomi｜シャオミ REDMI（レッドミ） Note 15 Pro 5G Titanium Gray 8G+256G SIMフリースマートフォン Titanium Gray",
-     "price": 57980,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F6932554470050%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15335391%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "楽天ビック(ビックカメラ×楽天)",
-     "used": false
-    },
-    {
-     "title": "Xiaomi｜シャオミ REDMI（レッドミ） Note 15 Pro 5G Titanium Gray 8G+512G SIMフリースマートフォン Titanium Gray",
-     "price": 67980,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F6932554485146%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15335393%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "楽天ビック(ビックカメラ×楽天)",
-     "used": false
-    },
-    {
-     "title": "Xiaomi｜シャオミ REDMI（レッドミ） Note 15 Pro 5G Black 8G+512G SIMフリースマートフォン Black",
-     "price": 67980,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F6932554478490%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15335395%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "楽天ビック(ビックカメラ×楽天)",
      "used": false
     }
    ]
@@ -183,6 +151,38 @@
    ]
   },
   {
+   "site": "biccamera",
+   "label": "ビックカメラ",
+   "used": false,
+   "count": 11,
+   "min": 62029,
+   "median": 84070,
+   "max": 174891,
+   "items": [
+    {
+     "title": "Xiaomi｜シャオミ REDMI（レッドミ） Note 15 Pro 5G Titanium Gray 8G+256G SIMフリースマートフォン Titanium Gray",
+     "price": 62029,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F6932554470050%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15335391%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "楽天ビック(ビックカメラ×楽天)",
+     "used": false
+    },
+    {
+     "title": "Xiaomi｜シャオミ REDMI（レッドミ） Note 15 Pro 5G Titanium Gray 8G+512G SIMフリースマートフォン Titanium Gray",
+     "price": 72736,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F6932554485146%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15335393%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "楽天ビック(ビックカメラ×楽天)",
+     "used": false
+    },
+    {
+     "title": "Xiaomi｜シャオミ REDMI（レッドミ） Note 15 Pro 5G Black 8G+512G SIMフリースマートフォン Black",
+     "price": 72736,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F6932554478490%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15335395%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "楽天ビック(ビックカメラ×楽天)",
+     "used": false
+    }
+   ]
+  },
+  {
    "site": "joshin",
    "label": "ジョーシン",
    "used": false,
@@ -204,62 +204,30 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 13,
-   "min": 12800,
-   "median": 31500,
-   "max": 50000,
+   "count": 9,
+   "min": 14300,
+   "median": 19500,
+   "max": 35000,
    "items": [
     {
-     "title": "SHARP AQUOS 本体 sense5G A004SH 新品同様",
-     "price": 12800,
-     "url": "https://jp.mercari.com/item/m89174772799",
+     "title": "iPhone 12 ブラック 本体 simフリー 64gb",
+     "price": 14300,
+     "url": "https://jp.mercari.com/item/m83747791924",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "iPhone XS 256GB",
-     "price": 14800,
-     "url": "https://jp.mercari.com/item/m73897112978",
+     "title": "J*s様 Apple iPhone 11 イエロー 本体 64GB",
+     "price": 18400,
+     "url": "https://jp.mercari.com/item/m16289698815",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "OPPO Reno5 A アイスブルー 128GB SIMフリー",
-     "price": 15000,
-     "url": "https://jp.mercari.com/item/m33119313802",
+     "title": "iPhoneSE 第３世代 ホワイト ６４GB SIMフリー 美品",
+     "price": 18500,
+     "url": "https://jp.mercari.com/item/m25811735754",
      "shop": "メルカリ",
-     "used": true
-    }
-   ]
-  },
-  {
-   "site": "yahoo_auction",
-   "label": "Yahoo!オークション",
-   "used": true,
-   "count": 3,
-   "min": 22000,
-   "median": 30000,
-   "max": 69100,
-   "items": [
-    {
-     "title": "Xiaomi Redmi 12 5G RAM8GB/ ROM256GB SIMフリー 未開封 新品 送料込み",
-     "price": 22000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/m1253109687",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "◇ Motorola モトローラ edge 60pro 256GB シャドーグリーン SIMフリー スマホ 本体 中古 ジャンク",
-     "price": 30000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/q1253174744",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "Google Pixel 10a 256GB オブシディアン GV0BP SIMフリー docomo〇 初期化済 M20801RL",
-     "price": 69100,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/b1253646305",
-     "shop": "",
      "used": true
     }
    ]
@@ -272,16 +240,16 @@
   "minTitle": "Samsung Galaxy A25 5G GalaxyA25 Galaxy-A25 サムスン ギャラクシー A25 本体 スマホ スマートフォン AU版/SoftBank版/ドコモ版 SIMフリー 4GB + 64GB docomo au",
   "median": 77880,
   "siteCount": 7,
-  "itemCount": 59
+  "itemCount": 58
  },
  "usedSummary": {
-  "min": 12000,
-  "minSite": "yahoo_shopping",
-  "minLabel": "Yahoo!ショッピング",
-  "minTitle": "SH-41A AQUOS sense4 ブラック SIMフリー ドコモ 中古 スマホ 本体 良品 7日間返品OK あすつく sh41abk7mtm",
-  "median": 32150,
-  "siteCount": 4,
-  "itemCount": 30
+  "min": 14300,
+  "minSite": "mercari",
+  "minLabel": "メルカリ",
+  "minTitle": "iPhone 12 ブラック 本体 simフリー 64gb",
+  "median": 29800,
+  "siteCount": 3,
+  "itemCount": 25
  },
  "history": [
   {
@@ -872,6 +840,23 @@
     "joshin": 77880,
     "mercari": 12800,
     "yahoo_auction": 22000
+   }
+  },
+  {
+   "date": "2026-11-29",
+   "newMin": 22900,
+   "newMedian": 77880,
+   "usedMin": 14300,
+   "usedMedian": 29800,
+   "sites": {
+    "rakuten": 22900,
+    "yahoo_shopping": 28800,
+    "yodobashi": 54340,
+    "sofmap": 57980,
+    "edion": 59300,
+    "biccamera": 62029,
+    "joshin": 77880,
+    "mercari": 14300
    }
   }
  ]
