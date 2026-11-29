@@ -1,18 +1,57 @@
 {
  "slug": "laptop",
  "term": "ノートパソコン",
- "date": "2026-11-29",
- "capturedAt": "2026-11-28T20:10:02.863Z",
+ "date": "2026-11-30",
+ "capturedAt": "2026-11-29T20:10:02.129Z",
  "sites": [
+  {
+   "site": "rakuten",
+   "label": "楽天市場",
+   "used": false,
+   "count": 10,
+   "min": 39800,
+   "median": 143341,
+   "max": 380600,
+   "items": [
+    {
+     "title": "Windows11 ノートパソコン office付き 15.6インチワイド液晶 フルHD Intel Pentium GOLD 6500Y メモリ12GB 新品SSD256GB USB3.0 HDMI 日本語配列キーボード",
+     "price": 39800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkrdirect%2Fkr-cj4125%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkrdirect%2Fi%2F10001358%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "KRダイレクト",
+     "used": false
+    },
+    {
+     "title": "2026年モデル ノートパソコン Windows11 第14世代 Intel Core i3/i5/i7 15.6型/16型/17型 メモリ16GB/32GB SSD最大1TB 日本語キーボード フルHD 高性能PC 在宅勤務 テレワーク ",
+     "price": 54612,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyorozuyasan-reiwa%2Fyypc09%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyorozuyasan-reiwa%2Fi%2F10000009%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "コバヤシ 楽天市場店",
+     "used": false
+    },
+    {
+     "title": "ノートパソコン 11.6インチ タッチパネル搭載 Intel Celeron N4020 2in1 360度回転 タブレットPC Windows 11 Office対応 コンパクト モバイルノートPC タッチ操作 学習 ビジネス Web閲覧",
+     "price": 59800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmerune88%2Fpc059%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmerune88%2Fi%2F10000520%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "MERUNE",
+     "used": false
+    }
+   ]
+  },
   {
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 9,
+   "count": 6,
    "min": 42980,
-   "median": 137000,
-   "max": 175780,
+   "median": 119800,
+   "max": 179880,
    "items": [
+    {
+     "title": "ノートパソコン office搭載 東芝 ダイナブック B45 第8世代Celeron 大画面 メモリ8GB 中古パソコン MS office2024 Bluetooth Windows11 中古ノートパソコン",
+     "price": 23800,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feco-stage-japan%2F20213150.html",
+     "shop": "Ecostation Store",
+     "used": true
+    },
     {
      "title": "ノートパソコン ダイナブック dynabook G83/L 13世代Corei5 Corei3 メモリ16G 8G 256G 13.3FHD Wi-Fi6E office 東芝 爆買 2024年モデル",
      "price": 42980,
@@ -21,17 +60,10 @@
      "used": false
     },
     {
-     "title": "Acer｜エイサー ノートパソコン Aspire Lite 15(15.6型/ Windows11/ Ryzen 5 40/ メモリ 16GB/ SSD 512GB/ Office)ライトシルバー AL15-21P-A56Y/ F 返品種別",
-     "price": 119800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4515777669269-41-60157.html",
-     "shop": "Joshin web",
-     "used": false
-    },
-    {
-     "title": "ノートパソコン 新品 HP OmniBook 3 14-hw Ryzen5 16GBメモリ 512GB SSD Copilotキー搭載 顔認証 14.0インチ 2K IPS液晶 Officeなし (型番:D62C4PA-AAAA)",
-     "price": 119800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdirectplus%2Fomnibook-314-r516.html",
-     "shop": "HP Directplus",
+     "title": "新品DELL デル ノートパソコン Dell 14型 FHD+/ Core 5 120U ( Core i5 同等性能)/ メモリ 16GB/ SSD 512GB/ Windows 11/ Webカメラ/ プラチナシルバー",
+     "price": 108000,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgold2020%2Fcore5.html",
+     "shop": "ゴールドライオン",
      "used": false
     }
    ]
@@ -69,45 +101,13 @@
    ]
   },
   {
-   "site": "rakuten",
-   "label": "楽天市場",
-   "used": false,
-   "count": 11,
-   "min": 54612,
-   "median": 136782,
-   "max": 380600,
-   "items": [
-    {
-     "title": "2026年モデル ノートパソコン Windows11 第14世代 Intel Core i3/i5/i7 15.6型/16型/17型 メモリ16GB/32GB SSD最大1TB 日本語キーボード フルHD 高性能PC 在宅勤務 テレワーク ",
-     "price": 54612,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyorozuyasan-reiwa%2Fyypc09%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyorozuyasan-reiwa%2Fi%2F10000009%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "コバヤシ 楽天市場店",
-     "used": false
-    },
-    {
-     "title": "ノートパソコン 11.6インチ タッチパネル搭載 Intel Celeron N4020 2in1 360度回転 タブレットPC Windows 11 Office対応 コンパクト モバイルノートPC タッチ操作 学習 ビジネス Web閲覧",
-     "price": 59800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmerune88%2Fpc059%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmerune88%2Fi%2F10000520%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "MERUNE",
-     "used": false
-    },
-    {
-     "title": "ノートパソコン 14インチ Intel Celeron J5005搭載 Windows 11 フルHD 大画面 ノートPC パソコン 高性能 CPU メモリ SSD 在宅勤務 テレワーク ビジネス 学習用 初心者向け 家庭用 仕事用 動画視",
-     "price": 65980,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmerune88%2Fpc063%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmerune88%2Fi%2F10000526%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "MERUNE",
-     "used": false
-    }
-   ]
-  },
-  {
    "site": "yodobashi",
    "label": "ヨドバシ.com",
    "used": false,
    "count": 20,
    "min": 70840,
    "median": 169390,
-   "max": 499800,
+   "max": 434280,
    "items": [
     {
      "title": "Chromebook DuetGen9/10.95型/Kompanio 838/メモリ 4GB/eMMC 128GB/ChromeOS/ルナグレー 83HH000UJP",
@@ -124,9 +124,9 @@
      "used": false
     },
     {
-     "title": "ノートパソコン/Vivobook 16/16型/Snapdragon X/メモリ 8GB/SSD 256GB/Windows 11 Home/クワイエットブルー X1607QA-PU85W",
-     "price": 114800,
-     "url": "https://www.yodobashi.com/product/100000001009938908/",
+     "title": "ノートパソコン/IdeaPad Slim3i Gen11/16型/Core 3-304/メモリ 8GB/SSD 256GB/Windows 11 Home/Microsoft 365 Personal（24か月版）or Office Hom",
+     "price": 129800,
+     "url": "https://www.yodobashi.com/product/100000001009950760/",
      "shop": "",
      "used": false
     }
@@ -161,15 +161,15 @@
    "site": "edion",
    "label": "エディオン",
    "used": false,
-   "count": 5,
-   "min": 209800,
-   "median": 224820,
+   "count": 4,
+   "min": 224820,
+   "median": 233820,
    "max": 269800,
    "items": [
     {
-     "title": "富士通 ノートパソコン e angle select FMV Note A ブライトブラック FMVA75L2B6 [FMVA75L2B6]",
-     "price": 209800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4570105182292%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10911608%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "title": "ASUS ノートパソコン Zenbook SORA ザブリスキーベージュ UX3407QA-PU16548BE [UX3407QAPU16548BE]",
+     "price": 224820,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F0197105887817%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10865810%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "エディオン 楽天市場店",
      "used": false
     },
@@ -181,36 +181,11 @@
      "used": false
     },
     {
-     "title": "ASUS ノートパソコン Zenbook SORA ザブリスキーベージュ UX3407QA-PU16548BE [UX3407QAPU16548BE]",
-     "price": 224820,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F0197105887817%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10865810%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "title": "ASUS ノートパソコン Zenbook SORA ザブリスキーベージュ UX3407QA-PU16548BES [UX3407QAPU16548BES]",
+     "price": 242820,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F0197105887831%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10865790%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "エディオン 楽天市場店",
      "used": false
-    }
-   ]
-  },
-  {
-   "site": "mercari",
-   "label": "メルカリ",
-   "used": true,
-   "count": 2,
-   "min": 24999,
-   "median": 32500,
-   "max": 40000,
-   "items": [
-    {
-     "title": "Surface Laptop Go i5-1035G1 8GB 128GB",
-     "price": 24999,
-     "url": "https://jp.mercari.com/item/m32477494419",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "Lenovoゲーミングノートパソコン",
-     "price": 40000,
-     "url": "https://jp.mercari.com/item/m23091969049",
-     "shop": "メルカリ",
-     "used": true
     }
    ]
   },
@@ -219,14 +194,21 @@
    "label": "Yahoo!オークション",
    "used": true,
    "count": 4,
-   "min": 26000,
-   "median": 32500,
-   "max": 33000,
+   "min": 25480,
+   "median": 30000,
+   "max": 39900,
    "items": [
     {
      "title": "ノートパソコン中古 HP 250 G7 NOTEBOOK PC i5第10世代 ノートPC Core i5-1035G1 メモリ8GB NVMe SSD 256GB 15.6 FHD i5 10th gen LAPTOP",
-     "price": 26000,
+     "price": 25480,
      "url": "https://auctions.yahoo.co.jp/jp/auction/f1253981323",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "HP Probook 470 G5 i7第8世代 ノートPC Core i7-8550U 中古パソコン メモリ8GB SSD128GB 17.3 フルHD NVIDIA LAPTOP",
+     "price": 28000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/g1254216754",
      "shop": "",
      "used": true
     },
@@ -236,34 +218,59 @@
      "url": "https://auctions.yahoo.co.jp/jp/auction/o1253969041",
      "shop": "",
      "used": true
+    }
+   ]
+  },
+  {
+   "site": "mercari",
+   "label": "メルカリ",
+   "used": true,
+   "count": 4,
+   "min": 33000,
+   "median": 35900,
+   "max": 42000,
+   "items": [
+    {
+     "title": "NEC LAVIE N15 ノートパソコン ホワイト",
+     "price": 33000,
+     "url": "https://jp.mercari.com/item/m11417996314",
+     "shop": "メルカリ",
+     "used": true
     },
     {
-     "title": "5台セット 赤字覚悟 Wi-Fi有 中古ノートパソコン 東芝 R35/M Core i5 4210U 8GB 無線LAN Bluetooth BIOS動作確認済 OS無 PC初心者向 即決可",
-     "price": 33000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/v1252842678",
-     "shop": "",
+     "title": "美品 富士通 11世代i5 ノートパソコン Windows11 オフィス付 08",
+     "price": 34800,
+     "url": "https://jp.mercari.com/item/m69422749626",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "Microsoft Surface Laptop 4",
+     "price": 37000,
+     "url": "https://jp.mercari.com/item/m67767642766",
+     "shop": "メルカリ",
      "used": true
     }
    ]
   }
  ],
  "newSummary": {
-  "min": 42980,
-  "minSite": "yahoo_shopping",
-  "minLabel": "Yahoo!ショッピング",
-  "minTitle": "ノートパソコン ダイナブック dynabook G83/L 13世代Corei5 Corei3 メモリ16G 8G 256G 13.3FHD Wi-Fi6E office 東芝 爆買 2024年モデル",
-  "median": 152270,
+  "min": 39800,
+  "minSite": "rakuten",
+  "minLabel": "楽天市場",
+  "minTitle": "Windows11 ノートパソコン office付き 15.6インチワイド液晶 フルHD Intel Pentium GOLD 6500Y メモリ12GB 新品SSD256GB USB3.0 HDMI 日本語配列キーボード",
+  "median": 155441,
   "siteCount": 6,
-  "itemCount": 55
+  "itemCount": 50
  },
  "usedSummary": {
-  "min": 24999,
-  "minSite": "mercari",
-  "minLabel": "メルカリ",
-  "minTitle": "Surface Laptop Go i5-1035G1 8GB 128GB",
-  "median": 32500,
-  "siteCount": 2,
-  "itemCount": 6
+  "min": 23800,
+  "minSite": "yahoo_shopping",
+  "minLabel": "Yahoo!ショッピング",
+  "minTitle": "ノートパソコン office搭載 東芝 ダイナブック B45 第8世代Celeron 大画面 メモリ8GB 中古パソコン MS office2024 Bluetooth Windows11 中古ノートパソコン",
+  "median": 30000,
+  "siteCount": 3,
+  "itemCount": 9
  },
  "history": [
   {
@@ -869,6 +876,23 @@
     "edion": 209800,
     "mercari": 24999,
     "yahoo_auction": 26000
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "newMin": 39800,
+   "newMedian": 155441,
+   "usedMin": 23800,
+   "usedMedian": 30000,
+   "sites": {
+    "rakuten": 39800,
+    "yahoo_shopping": 42980,
+    "biccamera": 51480,
+    "yodobashi": 70840,
+    "joshin": 70840,
+    "edion": 224820,
+    "yahoo_auction": 25480,
+    "mercari": 33000
    }
   }
  ]

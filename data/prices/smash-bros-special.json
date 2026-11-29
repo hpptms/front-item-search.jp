@@ -1,25 +1,18 @@
 {
  "slug": "smash-bros-special",
  "term": "大乱闘スマッシュブラザーズ SPECIAL",
- "date": "2026-11-29",
- "capturedAt": "2026-11-28T20:10:02.863Z",
+ "date": "2026-11-30",
+ "capturedAt": "2026-11-29T20:10:02.129Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 16,
-   "min": 5422,
-   "median": 6865,
+   "count": 14,
+   "min": 5448,
+   "median": 6890,
    "max": 7524,
    "items": [
-    {
-     "title": "Switch 大乱闘スマッシュブラザーズ SPECIAL (ニンテンドースイッチ)",
-     "price": 5422,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frenet3%2F0012844120%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frenet3%2Fi%2F11952996%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "ネットオフ楽天市場支店",
-     "used": false
-    },
     {
      "title": "任天堂 『大乱闘スマッシュブラザーズ SPECIAL』switch ゲームソフト 1週間保証",
      "price": 5448,
@@ -33,6 +26,13 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmediaworldkaitoriworld%2F10460193001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmediaworldkaitoriworld%2Fi%2F10237948%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "メディアワールド 販売&買取SHOP",
      "used": false
+    },
+    {
+     "title": "大乱闘スマッシュブラザーズ SPECIAL／NintendoSwitch",
+     "price": 6292,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbookoffonline%2F0019164363%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbookoffonline%2Fi%2F15309787%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "ブックオフ 楽天市場店",
+     "used": false
     }
    ]
   },
@@ -42,8 +42,8 @@
    "used": false,
    "count": 10,
    "min": 5998,
-   "median": 6875,
-   "max": 7520,
+   "median": 6940,
+   "max": 7900,
    "items": [
     {
      "title": "『中古即納』{Switch} 大乱闘スマッシュブラザーズ SPECIAL(スペシャル) 任天堂 (20181207)",
@@ -130,32 +130,50 @@
    ]
   },
   {
+   "site": "biccamera",
+   "label": "ビックカメラ",
+   "used": false,
+   "count": 1,
+   "min": 7520,
+   "median": 7520,
+   "max": 7520,
+   "items": [
+    {
+     "title": "任天堂｜Nintendo 大乱闘スマッシュブラザーズ SPECIAL",
+     "price": 7520,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4902370540734%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F12184555%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "楽天ビック(ビックカメラ×楽天)",
+     "used": false
+    }
+   ]
+  },
+  {
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 13,
-   "min": 2530,
-   "median": 4400,
-   "max": 4599,
+   "count": 15,
+   "min": 2531,
+   "median": 4000,
+   "max": 5080,
    "items": [
     {
-     "title": "任天堂 ニンテンドースイッチ 大乱闘スマッシュブラザーズ SPECIAL 動作確認済み スマブラ switch用",
-     "price": 2530,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/t1253948171",
+     "title": "Th727231 任天堂 大乱闘スマッシュブラザーズSPECIAL ニンテンドースイッチ用ゲームソフト Nintendo 良好・中古",
+     "price": 2531,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/t1253442330",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "Nintendo Switch 大乱闘 スマッシュブラザーズ SPECIAL",
+     "price": 2600,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/j1253707246",
      "shop": "",
      "used": true
     },
     {
      "title": "Switch 大乱闘スマッシュブラザーズ SPECIAL ゲームソフト ニンテンドースイッチ 1A0207-038mk/F8",
-     "price": 2860,
+     "price": 2970,
      "url": "https://auctions.yahoo.co.jp/jp/auction/u1254115734",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "tu047 Nintendo Switch ニンテンドースイッチ ソフト 大乱闘スマッシュブラザーズ SPECIAL スマブラ",
-     "price": 3200,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/u1253697207",
      "shop": "",
      "used": true
     }
@@ -166,28 +184,28 @@
    "label": "メルカリ",
    "used": true,
    "count": 19,
-   "min": 3555,
+   "min": 3800,
    "median": 4200,
-   "max": 4599,
+   "max": 4699,
    "items": [
     {
-     "title": "大乱闘スマッシュブラザーズ SPECIAL Switch ソフトのみ",
-     "price": 3555,
-     "url": "https://jp.mercari.com/item/m70362839453",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "大乱闘スマッシュブラザーズ SPECIAL Switch",
-     "price": 3600,
-     "url": "https://jp.mercari.com/item/m78729042602",
+     "title": "大乱闘スマッシュブラザーズ SPECIAL Switchソフト",
+     "price": 3800,
+     "url": "https://jp.mercari.com/item/m42060887928",
      "shop": "メルカリ",
      "used": true
     },
     {
      "title": "大乱闘スマッシュブラザーズ SPECIAL Switch ソフト",
-     "price": 3700,
-     "url": "https://jp.mercari.com/item/m25837285600",
+     "price": 3888,
+     "url": "https://jp.mercari.com/item/m80607979424",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "Switch 大乱闘スマッシュブラザーズ SPECIAL ソフトのみ",
+     "price": 3980,
+     "url": "https://jp.mercari.com/item/m57934352636",
      "shop": "メルカリ",
      "used": true
     }
@@ -195,22 +213,22 @@
   }
  ],
  "newSummary": {
-  "min": 5422,
+  "min": 5448,
   "minSite": "rakuten",
   "minLabel": "楽天市場",
-  "minTitle": "Switch 大乱闘スマッシュブラザーズ SPECIAL (ニンテンドースイッチ)",
-  "median": 6880,
-  "siteCount": 5,
-  "itemCount": 30
+  "minTitle": "任天堂 『大乱闘スマッシュブラザーズ SPECIAL』switch ゲームソフト 1週間保証",
+  "median": 6915,
+  "siteCount": 6,
+  "itemCount": 29
  },
  "usedSummary": {
-  "min": 2530,
+  "min": 2531,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "任天堂 ニンテンドースイッチ 大乱闘スマッシュブラザーズ SPECIAL 動作確認済み スマブラ switch用",
-  "median": 4400,
+  "minTitle": "Th727231 任天堂 大乱闘スマッシュブラザーズSPECIAL ニンテンドースイッチ用ゲームソフト Nintendo 良好・中古",
+  "median": 4200,
   "siteCount": 3,
-  "itemCount": 35
+  "itemCount": 37
  },
  "history": [
   {
@@ -751,6 +769,23 @@
     "yodobashi": 7120,
     "yahoo_auction": 2530,
     "mercari": 3555
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "newMin": 5448,
+   "newMedian": 6915,
+   "usedMin": 2531,
+   "usedMedian": 4200,
+   "sites": {
+    "rakuten": 5448,
+    "yahoo_shopping": 5998,
+    "edion": 6880,
+    "joshin": 6890,
+    "yodobashi": 7120,
+    "biccamera": 7520,
+    "yahoo_auction": 2531,
+    "mercari": 3800
    }
   }
  ]

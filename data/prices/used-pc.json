@@ -1,41 +1,9 @@
 {
  "slug": "used-pc",
  "term": "中古PC",
- "date": "2026-11-29",
- "capturedAt": "2026-11-28T20:10:02.863Z",
+ "date": "2026-11-30",
+ "capturedAt": "2026-11-29T20:10:02.129Z",
  "sites": [
-  {
-   "site": "sofmap",
-   "label": "ソフマップ",
-   "used": false,
-   "count": 3,
-   "min": 20545,
-   "median": 22965,
-   "max": 47165,
-   "items": [
-    {
-     "title": "ASUS(エイスース) 〔展示品〕 PCモニター Eye Care VY279HF [27型 ／フルHD(1920×1080) ／ワイド ／100Hz]",
-     "price": 20545,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F2133074798578%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13178641%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "ソフマップ楽天市場店",
-     "used": false
-    },
-    {
-     "title": "EVICIV HS156PC",
-     "price": 22965,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F2133067706320%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13167521%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "ソフマップ楽天市場店",
-     "used": false
-    },
-    {
-     "title": "MSI(エムエスアイ) 〔展示品〕 USB-C接続 PCモニター ウェブカメラ搭載 PRO MP275QPDG [27型 ／WQHD(2560×1440) ／ワイド ／60Hz]",
-     "price": 47165,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F2133074444864%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13178632%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "ソフマップ楽天市場店",
-     "used": false
-    }
-   ]
-  },
   {
    "site": "rakuten",
    "label": "楽天市場",
@@ -60,11 +28,11 @@
      "used": true
     },
     {
-     "title": "本日10倍！デスクトップパソコンDELL HP NEC 第8〜10世代CoreI3I5選べる 22インチモニター付き アウトレット 新品SSD最大1TB メモリ32GB Windows11 office付き Microsoftoffice2",
+     "title": "ノートパソコン 中古｜第8世代 Windows11 office付｜スタンダードランク｜最大3年保証｜楽天1位 三冠獲得｜豪華特典付き｜中古ノートパソコン｜Corei5 第8世代｜15.6型｜Microsoft office2019搭載｜ノ",
      "price": 29800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpc-eco2000%2Fdesktop-display-d583%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpc-eco2000%2Fi%2F10000372%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "パソコン専門店pc-eco",
-     "used": false
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpc-smile%2Fnp_omakase_ms%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpc-smile%2Fi%2F10000182%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "PCスマイル",
+     "used": true
     }
    ]
   },
@@ -101,13 +69,31 @@
    ]
   },
   {
+   "site": "sofmap",
+   "label": "ソフマップ",
+   "used": false,
+   "count": 1,
+   "min": 47165,
+   "median": 47165,
+   "max": 47165,
+   "items": [
+    {
+     "title": "MSI(エムエスアイ) 〔展示品〕 USB-C接続 PCモニター ウェブカメラ搭載 PRO MP275QPDG [27型 ／WQHD(2560×1440) ／ワイド ／60Hz]",
+     "price": 47165,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F2133074444864%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13178632%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "ソフマップ楽天市場店",
+     "used": false
+    }
+   ]
+  },
+  {
    "site": "yodobashi",
    "label": "ヨドバシ.com",
    "used": false,
-   "count": 7,
+   "count": 12,
    "min": 64800,
-   "median": 75810,
-   "max": 124080,
+   "median": 101940,
+   "max": 250080,
    "items": [
     {
      "title": "Chromebook CX14/14.0型 /インテル N50/メモリ 8GB /eMMC 64GB/ChromeOS/ピュアグレー CX1405CTA-S60592",
@@ -125,7 +111,7 @@
     },
     {
      "title": "Chromebook CM15/15.6型/Kompanio 540/メモリ 8GB/eMMC 128GB/ChromeOS/ミスティグリーン CM1505CM4A-8128GR",
-     "price": 75810,
+     "price": 79800,
      "url": "https://www.yodobashi.com/product/100000001009946614/",
      "shop": "",
      "used": false
@@ -136,29 +122,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 13,
-   "min": 11000,
-   "median": 18000,
-   "max": 35000,
+   "count": 14,
+   "min": 13000,
+   "median": 18500,
+   "max": 42000,
    "items": [
     {
-     "title": "dynabook R63/M",
-     "price": 11000,
-     "url": "https://jp.mercari.com/item/m16767987072",
+     "title": "Lenovo IdeaPad Slim 1-11AST-05",
+     "price": 13000,
+     "url": "https://jp.mercari.com/item/m48213040286",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Gateway ノートPC NE574-F38G/F 1TB 初期化済",
-     "price": 11800,
-     "url": "https://jp.mercari.com/item/m13701905669",
+     "title": "FUJITSU ノートパソコン FMVA62004",
+     "price": 14000,
+     "url": "https://jp.mercari.com/item/m28960393840",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "バッテリ新品、dynabook RX73 Win11 i3 8G/128GB",
-     "price": 11800,
-     "url": "https://jp.mercari.com/item/m95429177789",
+     "title": "dynabook 第8世代Core i5 Windows11Proノートパソコン",
+     "price": 14800,
+     "url": "https://jp.mercari.com/item/m96246619982",
      "shop": "メルカリ",
      "used": true
     }
@@ -168,22 +154,22 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 10,
-   "min": 11800,
-   "median": 33000,
+   "count": 6,
+   "min": 23000,
+   "median": 31500,
    "max": 65000,
    "items": [
-    {
-     "title": "訳有中古■12.1型 Lets note CF-SZ6FFMQR[i7-7500U/8G/SSD256G/Sマルチ/カメラ/Win11] ブラック BTロック不具合有",
-     "price": 11800,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/s1253123051",
-     "shop": "",
-     "used": true
-    },
     {
      "title": "中古パソコン hp pavilion laptop 15-cu1005TU i5第8世代 ノートPC Core i5-8250U メモリ8GB SSD240GB 15.6 フルHD i5 8th gen laptop",
      "price": 23000,
      "url": "https://auctions.yahoo.co.jp/jp/auction/e1253975934",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "HP Probook 470 G5 i7第8世代 ノートPC Core i7-8550U 中古パソコン メモリ8GB SSD128GB 17.3 フルHD NVIDIA LAPTOP",
+     "price": 28000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/g1254216754",
      "shop": "",
      "used": true
     },
@@ -198,22 +184,22 @@
   }
  ],
  "newSummary": {
-  "min": 20545,
-  "minSite": "sofmap",
-  "minLabel": "ソフマップ",
-  "minTitle": "ASUS(エイスース) 〔展示品〕 PCモニター Eye Care VY279HF [27型 ／フルHD(1920×1080) ／ワイド ／100Hz]",
-  "median": 36390,
+  "min": 29800,
+  "minSite": "rakuten",
+  "minLabel": "楽天市場",
+  "minTitle": "本日10倍！デスクトップパソコンDELL HP NEC 第8〜10世代CoreI3I5選べる 22インチモニター付き アウトレット 新品SSD最大1TB メモリ32GB Windows11 office付き Microsoftoffice2",
+  "median": 45073,
   "siteCount": 4,
-  "itemCount": 12
+  "itemCount": 15
  },
  "usedSummary": {
-  "min": 11000,
-  "minSite": "mercari",
-  "minLabel": "メルカリ",
-  "minTitle": "dynabook R63/M",
-  "median": 26500,
+  "min": 11980,
+  "minSite": "yahoo_shopping",
+  "minLabel": "Yahoo!ショッピング",
+  "minTitle": "セール 中古 デスクトップパソコン NEC Mate MKL36B-6またはMKL36B-5 Windows11 Core i3 9100 メモリ8GB SSD128GB DVD-ROM type-C 初期設定 90日保証",
+  "median": 25750,
   "siteCount": 4,
-  "itemCount": 57
+  "itemCount": 55
  },
  "history": [
   {
@@ -710,6 +696,21 @@
     "yodobashi": 64800,
     "mercari": 11000,
     "yahoo_auction": 11800
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "newMin": 29800,
+   "newMedian": 45073,
+   "usedMin": 11980,
+   "usedMedian": 25750,
+   "sites": {
+    "rakuten": 29800,
+    "yahoo_shopping": 42980,
+    "sofmap": 47165,
+    "yodobashi": 64800,
+    "mercari": 13000,
+    "yahoo_auction": 23000
    }
   }
  ]

@@ -1,50 +1,25 @@
 {
  "slug": "nike-sneakers",
  "term": "スニーカー ナイキ",
- "date": "2026-11-29",
- "capturedAt": "2026-11-28T20:10:02.863Z",
+ "date": "2026-11-30",
+ "capturedAt": "2026-11-29T20:10:02.129Z",
  "sites": [
-  {
-   "site": "yahoo_shopping",
-   "label": "Yahoo!ショッピング",
-   "used": false,
-   "count": 20,
-   "min": 3828,
-   "median": 5685,
-   "max": 21780,
-   "items": [
-    {
-     "title": "ナイキ（NIKE）（キッズ）ジュニア スポーツシューズ スニーカー コスミック ランナー GS HM4402-001",
-     "price": 3828,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsupersportsxebio%2F10874820301.html",
-     "shop": "SuperSportsXEBIO Yahoo!店",
-     "used": false
-    },
-    {
-     "title": "ナイキ ウィメンズ レボリューション 8 イージーオン HQ2415-001 レディース スニーカー : ブラック×ホワイト ハンズフリー NIKE HQ2415 001",
-     "price": 4250,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Falpen-group%2F4053566725.html",
-     "shop": "アルペングループヤフー店",
-     "used": false
-    },
-    {
-     "title": "NIKE スニーカー レディース ナイキ レボリューション 8 ワイド HQ1995 Nike Revolution 8 WIDE ランニング",
-     "price": 4504,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftry-group%2F4-nc-w-hq1995-002.html",
-     "shop": "つるや 靴のTSURUYA",
-     "used": false
-    }
-   ]
-  },
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 19,
-   "min": 3999,
-   "median": 6990,
-   "max": 16940,
+   "count": 20,
+   "min": 3980,
+   "median": 6515,
+   "max": 16390,
    "items": [
+    {
+     "title": "最大10％OFFクーポン ナイキ コズミック ランナー GS HM4402-003 ジュニア キッズ 子供 スニーカー 子どもの靴 キッズスニーカー 運動靴 NIKE HM4402 003",
+     "price": 3980,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falpen%2F4921562545%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Falpen%2Fi%2F10479811%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "アルペン楽天市場店",
+     "used": false
+    },
     {
      "title": "ナイキ（NIKE）（メンズ）スポーツシューズ ランニングシューズ ラン デファイ ブルー HM9594-401 スニーカー",
      "price": 3999,
@@ -53,17 +28,42 @@
      "used": false
     },
     {
-     "title": "最大10％OFFクーポン ナイキ ウィメンズ コート ヴィジョン LO COURT VISION コートビジョン NN DH3158 100 レディース スニーカー : ホワイト×ホワイト 白 NIKE 白靴 通学靴",
-     "price": 4999,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falpen%2F4023566921%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Falpen%2Fi%2F10377790%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "title": "最大10％OFFクーポン ナイキ レボリューション 8 イージーオン HQ2414-001 メンズ スニーカー : ブラック×ホワイト メンズシューズ ハンズフリー NIKE HQ2414 001",
+     "price": 4230,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falpen%2F4051567515%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Falpen%2Fi%2F10500890%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "アルペン楽天市場店",
+     "used": false
+    }
+   ]
+  },
+  {
+   "site": "yahoo_shopping",
+   "label": "Yahoo!ショッピング",
+   "used": false,
+   "count": 20,
+   "min": 4504,
+   "median": 6589,
+   "max": 21780,
+   "items": [
+    {
+     "title": "NIKE スニーカー レディース ナイキ レボリューション 8 ワイド HQ1995 Nike Revolution 8 WIDE ランニング",
+     "price": 4504,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftry-group%2F4-nc-w-hq1995-002.html",
+     "shop": "つるや 靴のTSURUYA",
      "used": false
     },
     {
-     "title": "ナイキ（NIKE）（メンズ）スニーカー スポーツシューズ コート ビジョン ロー ネクスト ネイチャー DH2987-100 ホワイト 白 通学 学生",
-     "price": 5990,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsupersportsxebio%2F107886344011%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsupersportsxebio%2Fi%2F21033966%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "SuperSportsXEBIO楽天市場支店",
+     "title": "NIKE スニーカー ナイキ デファイ メンズ HM9594 Nike Run Defy",
+     "price": 4790,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftry-group%2F4-nc-m-hm9594-002.html",
+     "shop": "つるや 靴のTSURUYA",
+     "used": false
+    },
+    {
+     "title": "NIKE ナイキ スニーカー メンズ Revolution 8 レボリューション8 HJ9198 003",
+     "price": 4928,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftry-group%2F4-nc-m-hj9198-003.html",
+     "shop": "つるや 靴のTSURUYA",
      "used": false
     }
    ]
@@ -101,57 +101,18 @@
    ]
   },
   {
-   "site": "yahoo_auction",
-   "label": "Yahoo!オークション",
-   "used": true,
-   "count": 20,
-   "min": 3000,
-   "median": 5400,
-   "max": 15600,
-   "items": [
-    {
-     "title": "NIKE ナイキ スニーカー 25.5cm ブラック 432162-007 ストリート クリーニング済み",
-     "price": 3000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/u1253661925",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "新品 NIKE IB2750 004 26.0cm 送料込み",
-     "price": 3500,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/l1253765696",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "ナイキNIKEフレックスランナースニーカー",
-     "price": 3666,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/1254100563",
-     "shop": "",
-     "used": true
-    }
-   ]
-  },
-  {
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 13,
-   "min": 3200,
-   "median": 4599,
+   "count": 14,
+   "min": 3000,
+   "median": 5000,
    "max": 12000,
    "items": [
     {
-     "title": "ナイキ スニーカー",
-     "price": 3200,
-     "url": "https://jp.mercari.com/item/m55277927389",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "NIKE ナイキ キッズ スニーカー 22cm ホワイト ピンク ⭐︎最終値下げ",
-     "price": 3300,
-     "url": "https://jp.mercari.com/item/m91119154534",
+     "title": "NIKE スニーカー ホワイト DH9636-101",
+     "price": 3000,
+     "url": "https://jp.mercari.com/item/m37024242573",
      "shop": "メルカリ",
      "used": true
     },
@@ -161,27 +122,66 @@
      "url": "https://jp.mercari.com/item/m32681423832",
      "shop": "メルカリ",
      "used": true
+    },
+    {
+     "title": "NIKE ナイキ スニーカー ランニングシューズ 黒 ブラック 25cm",
+     "price": 3700,
+     "url": "https://jp.mercari.com/item/m58519259244",
+     "shop": "メルカリ",
+     "used": true
+    }
+   ]
+  },
+  {
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
+   "used": true,
+   "count": 15,
+   "min": 3000,
+   "median": 5000,
+   "max": 10600,
+   "items": [
+    {
+     "title": "★NIKE★ナイキ★ハイカットスニーカー IQ5685-006 26cm RED JORDAN ジョーダン TGEM11469T",
+     "price": 3000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/t1254089695",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "O NIKE ナイキ リアクト ビジョン DIMSIX スニーカー マルチカラー",
+     "price": 3000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/c1252834307",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "スニーカー NIKE AIR JORDAN 1 MID SE 28.0cm DC7294-103 エアジョーダン ホワイト×グリーン×グレー 靴 ミッドカット",
+     "price": 3601,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/o1253856570",
+     "shop": "",
+     "used": true
     }
    ]
   }
  ],
  "newSummary": {
-  "min": 3828,
-  "minSite": "yahoo_shopping",
-  "minLabel": "Yahoo!ショッピング",
-  "minTitle": "ナイキ（NIKE）（キッズ）ジュニア スポーツシューズ スニーカー コスミック ランナー GS HM4402-001",
-  "median": 6990,
+  "min": 3980,
+  "minSite": "rakuten",
+  "minLabel": "楽天市場",
+  "minTitle": "最大10％OFFクーポン ナイキ コズミック ランナー GS HM4402-003 ジュニア キッズ 子供 スニーカー 子どもの靴 キッズスニーカー 運動靴 NIKE HM4402 003",
+  "median": 6589,
   "siteCount": 3,
-  "itemCount": 46
+  "itemCount": 47
  },
  "usedSummary": {
   "min": 3000,
-  "minSite": "yahoo_auction",
-  "minLabel": "Yahoo!オークション",
-  "minTitle": "NIKE ナイキ スニーカー 25.5cm ブラック 432162-007 ストリート クリーニング済み",
+  "minSite": "mercari",
+  "minLabel": "メルカリ",
+  "minTitle": "NIKE スニーカー ホワイト DH9636-101",
   "median": 5000,
   "siteCount": 2,
-  "itemCount": 33
+  "itemCount": 29
  },
  "history": [
   {
@@ -655,6 +655,20 @@
     "joshin": 5980,
     "yahoo_auction": 3000,
     "mercari": 3200
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "newMin": 3980,
+   "newMedian": 6589,
+   "usedMin": 3000,
+   "usedMedian": 5000,
+   "sites": {
+    "rakuten": 3980,
+    "yahoo_shopping": 4504,
+    "joshin": 5980,
+    "mercari": 3000,
+    "yahoo_auction": 3000
    }
   }
  ]

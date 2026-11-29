@@ -1,8 +1,8 @@
 {
  "slug": "comic-set",
  "term": "コミック 全巻セット",
- "date": "2026-11-29",
- "capturedAt": "2026-11-28T20:10:02.863Z",
+ "date": "2026-11-30",
+ "capturedAt": "2026-11-29T20:10:02.129Z",
  "sites": [
   {
    "site": "rakuten",
@@ -42,7 +42,7 @@
    "used": false,
    "count": 20,
    "min": 5940,
-   "median": 16080,
+   "median": 15283,
    "max": 41316,
    "items": [
     {
@@ -60,9 +60,9 @@
      "used": false
     },
     {
-     "title": "新品 / 天上の虹 持統天皇物語 [文庫版] (1-11巻 全巻) 全巻セット",
-     "price": 10890,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fte-61.html",
+     "title": "[12月下旬より発送予定]新品 / [ホタ嫁]ホタルの嫁入り (全14冊) 全巻セット[入荷予約]",
+     "price": 10846,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm5890407412.html",
      "shop": "漫画全巻ドットコム Yahoo!ショッピング店",
      "used": false
     }
@@ -90,29 +90,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 12,
+   "count": 11,
    "min": 2000,
-   "median": 3025,
-   "max": 9700,
+   "median": 2980,
+   "max": 10000,
    "items": [
     {
-     "title": "新品購入 一読のみ 大正學正愛妻家（1～6巻既刊最新刊全巻セット) / 粥川すず",
+     "title": "キミに恋する三姉妹 1〜9巻 全巻セット saku 少年チャンピオンコミックス",
      "price": 2000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/j1253754982",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/b1247830219",
      "shop": "",
      "used": true
     },
     {
-     "title": "宗像教授異考録 星野之宣 コミック全巻セット",
-     "price": 2002,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/d1253854957",
+     "title": "全巻セット 講談社 ちばてつや 紫電改のタカ 再販版",
+     "price": 2040,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/r1253995427",
      "shop": "",
      "used": true
     },
     {
-     "title": "監獄学園 プリズンスクール 1巻～28巻 平本アキラ -送料無料 コミックセット-",
-     "price": 2200,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/o1253977546",
+     "title": "魁 クロマティ高校 全巻セット／17巻揃 野中英次／著 講談社/不良上等/北斗暗殺計画/ブレード・ランナーズ・ハイ/黎明編/登校編/プロ野球編",
+     "price": 2071,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/q1253847012",
      "shop": "",
      "used": true
     }
@@ -122,29 +122,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 14,
-   "min": 2900,
-   "median": 4595,
-   "max": 19780,
+   "count": 10,
+   "min": 2590,
+   "median": 4250,
+   "max": 6800,
    "items": [
     {
-     "title": "少女漫画 まとめ売り 全巻セット 大量 117 冊 マンガ コミック",
-     "price": 2900,
-     "url": "https://jp.mercari.com/item/m45385616256",
+     "title": "東京喰種 トーキョーグール 1〜14巻セット 石田スイ",
+     "price": 2590,
+     "url": "https://jp.mercari.com/item/m27981397312",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "ふたりで恋をする理由 全巻セット",
-     "price": 2999,
-     "url": "https://jp.mercari.com/item/m88118519211",
+     "title": "七つの大罪 41巻 全巻セット",
+     "price": 3200,
+     "url": "https://jp.mercari.com/item/m96308283133",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "ニセコイ 全巻セット 1-25巻 古味直志",
-     "price": 3000,
-     "url": "https://jp.mercari.com/item/m81289439194",
+     "title": "超大量 120冊 青年コミック少年コミック 全て完結 全巻セット まとめ売り",
+     "price": 3500,
+     "url": "https://jp.mercari.com/item/m30895038203",
      "shop": "メルカリ",
      "used": true
     }
@@ -156,7 +156,7 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "封神演義 ＜1〜23巻完結＞ 藤崎竜",
-  "median": 16080,
+  "median": 15283,
   "siteCount": 3,
   "itemCount": 29
  },
@@ -164,10 +164,10 @@
   "min": 2000,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "新品購入 一読のみ 大正學正愛妻家（1～6巻既刊最新刊全巻セット) / 粥川すず",
-  "median": 3810,
+  "minTitle": "キミに恋する三姉妹 1〜9巻 全巻セット saku 少年チャンピオンコミックス",
+  "median": 3615,
   "siteCount": 2,
-  "itemCount": 26
+  "itemCount": 21
  },
  "history": [
   {
@@ -653,6 +653,20 @@
     "biccamera": 20900,
     "yahoo_auction": 2000,
     "mercari": 2900
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "newMin": 5800,
+   "newMedian": 15283,
+   "usedMin": 2000,
+   "usedMedian": 3615,
+   "sites": {
+    "rakuten": 5800,
+    "yahoo_shopping": 5940,
+    "biccamera": 20900,
+    "yahoo_auction": 2000,
+    "mercari": 2590
    }
   }
  ]

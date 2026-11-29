@@ -1,16 +1,16 @@
 {
  "slug": "mirrorless",
  "term": "ミラーレス一眼",
- "date": "2026-11-29",
- "capturedAt": "2026-11-28T20:10:02.863Z",
+ "date": "2026-11-30",
+ "capturedAt": "2026-11-29T20:10:02.129Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 16,
+   "count": 17,
    "min": 55800,
-   "median": 112400,
+   "median": 115800,
    "max": 308716,
    "items": [
     {
@@ -104,9 +104,9 @@
    "site": "biccamera",
    "label": "ビックカメラ",
    "used": false,
-   "count": 20,
+   "count": 19,
    "min": 89917,
-   "median": 250633,
+   "median": 246202,
    "max": 575300,
    "items": [
     {
@@ -118,7 +118,7 @@
     },
     {
      "title": "OLYMPUS｜オリンパス OLYMPUS PEN E-P7 EZダブルズームキット ミラーレス一眼カメラ シルバー [ズームレンズ+ズームレンズ]",
-     "price": 99726,
+     "price": 100530,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4545350055844%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F13877996%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "楽天ビック(ビックカメラ×楽天)",
      "used": false
@@ -165,44 +165,12 @@
    ]
   },
   {
-   "site": "joshin",
-   "label": "ジョーシン",
-   "used": false,
-   "count": 20,
-   "min": 99726,
-   "median": 203358,
-   "max": 484500,
-   "items": [
-    {
-     "title": "オリンパス ミラーレス一眼カメラ「OLYMPUS PEN E-P7」 EZダブルズームキット（シルバー） E-P7-WK-SLV オリンパス",
-     "price": 99726,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4545350055844-34-60038-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F14595122%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "Joshin web 家電とPCの大型専門店",
-     "used": false
-    },
-    {
-     "title": "キヤノン ミラーレス一眼カメラ「EOS R50 V」ボディ EOSR50V Canon",
-     "price": 102300,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4549292241525-34-48497-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F14562701%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "Joshin web 家電とPCの大型専門店",
-     "used": false
-    },
-    {
-     "title": "キヤノン ミラーレス一眼カメラ「EOS R50」ボディ（ブラック） EOSR50BK Canon",
-     "price": 111100,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4549292205008-34-48497-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F14608305%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "Joshin web 家電とPCの大型専門店",
-     "used": false
-    }
-   ]
-  },
-  {
    "site": "sofmap",
    "label": "ソフマップ",
    "used": false,
    "count": 20,
    "min": 99726,
-   "median": 229380,
+   "median": 238051,
    "max": 858540,
    "items": [
     {
@@ -220,43 +188,43 @@
      "used": false
     },
     {
-     "title": "SONY(ソニー) α6400 ボディ ILCE-6400-S シルバー [ソニーEマウント(APS-C)] ミラーレスカメラ ILCE6400S",
-     "price": 118890,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F4548736092051%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F11640002%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "title": "SONY(ソニー) α6400 高倍率ズームレンズキット ILCE-6400M-B ブラック [ソニーEマウント(APS-C)] ミラーレスカメラ ILCE6400M",
+     "price": 158800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F4548736092204%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F11640003%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "ソフマップ楽天市場店",
      "used": false
     }
    ]
   },
   {
-   "site": "mercari",
-   "label": "メルカリ",
-   "used": true,
-   "count": 16,
-   "min": 30000,
-   "median": 62000,
-   "max": 132000,
+   "site": "joshin",
+   "label": "ジョーシン",
+   "used": false,
+   "count": 20,
+   "min": 111100,
+   "median": 211805,
+   "max": 484500,
    "items": [
     {
-     "title": "ソニー カメラ α NEX-6 E 3.5-5.6 PZ 16-50 OSS",
-     "price": 30000,
-     "url": "https://jp.mercari.com/item/m13742918595",
-     "shop": "メルカリ",
-     "used": true
+     "title": "キヤノン ミラーレス一眼カメラ「EOS R50」ボディ（ブラック） EOSR50BK Canon",
+     "price": 111100,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4549292205008-34-48497-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F14608305%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "Joshin web 家電とPCの大型専門店",
+     "used": false
     },
     {
-     "title": "SONY NEX-5R E16-50mm レンズキット",
-     "price": 32900,
-     "url": "https://jp.mercari.com/item/m50690277655",
-     "shop": "メルカリ",
-     "used": true
+     "title": "キヤノン ミラーレス一眼カメラ「EOS R50」ボディ（ホワイト） EOSR50WH Canon",
+     "price": 111100,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4549292205091-34-48497-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F14608299%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "Joshin web 家電とPCの大型専門店",
+     "used": false
     },
     {
-     "title": "Nikon 1 J5 ミラーレス一眼 ダブルレンズキット黒",
-     "price": 34000,
-     "url": "https://jp.mercari.com/item/m39357824665",
-     "shop": "メルカリ",
-     "used": true
+     "title": "ニコン ミラーレス一眼カメラ「Z30」16-50 VR レンズキット NIKONZ30LK",
+     "price": 119900,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4960759910622-34-48084-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F13537444%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "Joshin web 家電とPCの大型専門店",
+     "used": false
     }
    ]
   },
@@ -264,30 +232,62 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 7,
-   "min": 30500,
-   "median": 49800,
-   "max": 105000,
+   "count": 8,
+   "min": 30000,
+   "median": 46575,
+   "max": 98978,
    "items": [
     {
+     "title": "M15193 SONY ソニー α 6000 ILCE-6000 ボディ レンズ 2点 ミラーレス 一眼 カメラ コレクション",
+     "price": 30000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/d1253978853",
+     "shop": "",
+     "used": true
+    },
+    {
      "title": "Nikon Z30 ミラーレス一眼カメラ DX 16-50mm f/3.5-6.3 VR レンズキット",
-     "price": 30500,
+     "price": 31500,
      "url": "https://auctions.yahoo.co.jp/jp/auction/l1253864409",
      "shop": "",
      "used": true
     },
     {
-     "title": "Canon キャノン ミラーレス一眼カメラ レンズキット EF-M15-45mm F3.5-6.3 IS STM 付属 EOS M10",
-     "price": 35000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/m1253977637",
+     "title": "SONY ILCE-5100 SELP1650 α5100 E 16-50mm F3.5-5.6 ミラーレス一眼カメラ ソニー 中古 C11736356",
+     "price": 33000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/n1253899095",
      "shop": "",
+     "used": true
+    }
+   ]
+  },
+  {
+   "site": "mercari",
+   "label": "メルカリ",
+   "used": true,
+   "count": 17,
+   "min": 34800,
+   "median": 60000,
+   "max": 174000,
+   "items": [
+    {
+     "title": "オリンパス OLYMPUS PEN E-PL9 本体 1797ショット",
+     "price": 34800,
+     "url": "https://jp.mercari.com/item/m39698424834",
+     "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "SONY α5100 ミラーレス一眼カメラ E PZ 16-50mm レンズキット ブラック",
-     "price": 39900,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z733788348",
-     "shop": "",
+     "title": "パナソニック LUMIX DC-GF10W ダブルレンズキットオレンジ動作確認済",
+     "price": 38000,
+     "url": "https://jp.mercari.com/item/m21901835348",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "OLYMPUS E-PL8",
+     "price": 39500,
+     "url": "https://jp.mercari.com/item/m22257303145",
+     "shop": "メルカリ",
      "used": true
     }
    ]
@@ -304,12 +304,12 @@
  },
  "usedSummary": {
   "min": 30000,
-  "minSite": "mercari",
-  "minLabel": "メルカリ",
-  "minTitle": "ソニー カメラ α NEX-6 E 3.5-5.6 PZ 16-50 OSS",
-  "median": 62000,
+  "minSite": "yahoo_auction",
+  "minLabel": "Yahoo!オークション",
+  "minTitle": "M15193 SONY ソニー α 6000 ILCE-6000 ボディ レンズ 2点 ミラーレス 一眼 カメラ コレクション",
+  "median": 60000,
   "siteCount": 3,
-  "itemCount": 24
+  "itemCount": 26
  },
  "history": [
   {
@@ -919,6 +919,24 @@
     "sofmap": 99726,
     "mercari": 30000,
     "yahoo_auction": 30500
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "newMin": 55800,
+   "newMedian": 189200,
+   "usedMin": 30000,
+   "usedMedian": 60000,
+   "sites": {
+    "rakuten": 55800,
+    "yahoo_shopping": 69900,
+    "yodobashi": 86790,
+    "biccamera": 89917,
+    "edion": 94912,
+    "sofmap": 99726,
+    "joshin": 111100,
+    "yahoo_auction": 30000,
+    "mercari": 34800
    }
   }
  ]

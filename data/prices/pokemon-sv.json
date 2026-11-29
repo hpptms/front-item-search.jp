@@ -1,8 +1,8 @@
 {
  "slug": "pokemon-sv",
  "term": "ポケモン スカーレット・バイオレット",
- "date": "2026-11-29",
- "capturedAt": "2026-11-28T20:10:02.863Z",
+ "date": "2026-11-30",
+ "capturedAt": "2026-11-29T20:10:02.129Z",
  "sites": [
   {
    "site": "yodobashi",
@@ -40,23 +40,16 @@
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 2,
+   "count": 1,
    "min": 3500,
-   "median": 5600,
-   "max": 7700,
+   "median": 3500,
+   "max": 3500,
    "items": [
     {
      "title": "[Switch] ポケットモンスター スカーレット・バイオレット ゼロの秘宝 （ダウンロード版）※3,200ポイントまでご利用可▼",
      "price": 3500,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frdownload%2F803134439%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frdownload%2Fi%2F18492437%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "楽天ブックス(ダウンロード)",
-     "used": false
-    },
-    {
-     "title": "ポケモン Co. ”ポケットモンスター スカーレット・バイオレット DOUBLE PACK” Nintendo Switch ゲームソフト LA-H-ALZXA-JPN／LA-H-ALZYA-JPN 05w22526",
-     "price": 7700,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftrader-otakara%2F05w22526%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftrader-otakara%2Fi%2F10090511%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "トレーダー 楽天市場店",
      "used": false
     }
    ]
@@ -90,10 +83,10 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 5,
+   "count": 3,
    "min": 3719,
-   "median": 4480,
-   "max": 7291,
+   "median": 7134,
+   "max": 7287,
    "items": [
     {
      "title": "ポケットモンスター スカーレット・バイオレット 追加コンテンツ ゼロの秘宝",
@@ -103,16 +96,16 @@
      "used": true
     },
     {
-     "title": "ポケットモンスター スカーレット・バイオレット ゼロの秘宝 ポケモン",
-     "price": 3878,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z728729672",
+     "title": "2点 ポケットモンスター スカーレット、バイオレット",
+     "price": 7134,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z731032214",
      "shop": "",
      "used": true
     },
     {
-     "title": "多機能マクロコントローラー マイコン ポケットモンスター スカーレット バイオレット ポケモンSV",
-     "price": 4480,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z734376840",
+     "title": "美品 2点 ポケットモンスター スカーレット、バイオレット",
+     "price": 7287,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z730208414",
      "shop": "",
      "used": true
     }
@@ -144,16 +137,16 @@
   "minTitle": "ポケットモンスター スカーレット・バイオレット ゼロの秘宝 [Nintendo Switchソフト ダウンロード版]",
   "median": 5980,
   "siteCount": 3,
-  "itemCount": 9
+  "itemCount": 8
  },
  "usedSummary": {
   "min": 3719,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
   "minTitle": "ポケットモンスター スカーレット・バイオレット 追加コンテンツ ゼロの秘宝",
-  "median": 5990,
+  "median": 7317,
   "siteCount": 2,
-  "itemCount": 6
+  "itemCount": 4
  },
  "history": [
   {
@@ -618,6 +611,20 @@
    "newMedian": 5980,
    "usedMin": 3719,
    "usedMedian": 5990,
+   "sites": {
+    "yodobashi": 3460,
+    "rakuten": 3500,
+    "yahoo_shopping": 6052,
+    "yahoo_auction": 3719,
+    "mercari": 7500
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "newMin": 3460,
+   "newMedian": 5980,
+   "usedMin": 3719,
+   "usedMedian": 7317,
    "sites": {
     "yodobashi": 3460,
     "rakuten": 3500,

@@ -1,16 +1,16 @@
 {
  "slug": "sumaho",
  "term": "スマホ",
- "date": "2026-11-29",
- "capturedAt": "2026-11-28T20:10:02.863Z",
+ "date": "2026-11-30",
+ "capturedAt": "2026-11-29T20:10:02.129Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 9,
+   "count": 11,
    "min": 22900,
-   "median": 37800,
+   "median": 39980,
    "max": 133980,
    "items": [
     {
@@ -28,9 +28,9 @@
      "used": false
     },
     {
-     "title": "iPhone 12 64GB 128GB 256GB A2402 スマホ スマートフォン 本体 SIMフリー ブラック ブルー グリーン パープル レッド ホワイト docomo au softbank 美品 にこスマ認定整備済み品(リファ",
-     "price": 28800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnicosuma-store%2Fiphone12-128-b%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnicosuma-store%2Fi%2F10000092%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "title": "Google Pixel 7a 128GB 256GB スマホ スマートフォン 本体 SIMフリー docomo au softbank 美品 にこスマ認定整備済み品(リファービッシュ 整備済品) 白ロム",
+     "price": 29800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnicosuma-store%2Fpixel7a%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnicosuma-store%2Fi%2F10000296%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "にこスマ",
      "used": true
     }
@@ -41,8 +41,8 @@
    "label": "Yahoo!ショッピング",
    "used": false,
    "count": 4,
-   "min": 28800,
-   "median": 38490,
+   "min": 34980,
+   "median": 42000,
    "max": 81380,
    "items": [
     {
@@ -60,11 +60,11 @@
      "used": true
     },
     {
-     "title": "「新品未使用/国内版SIMフリー」 FUJITSU arrows We3 docomo版 F-52G 4GB/64GB ブラック 白ロム スマホ 本体",
-     "price": 28800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbest1mobile%2Ff-52g-black.html",
-     "shop": "デジタルトレーディング",
-     "used": false
+     "title": "iPhone SE 3 第3世代 128GB Bランク スマホ 本体 SIMフリー ミッドナイト レッド スターライト 美品",
+     "price": 30800,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnicosuma%2Fiphonese3-128-b.html",
+     "shop": "にこスマ",
+     "used": true
     }
    ]
   },
@@ -96,24 +96,6 @@
      "price": 54340,
      "url": "https://www.yodobashi.com/product/100000001010197974/",
      "shop": "",
-     "used": false
-    }
-   ]
-  },
-  {
-   "site": "sofmap",
-   "label": "ソフマップ",
-   "used": false,
-   "count": 1,
-   "min": 57980,
-   "median": 57980,
-   "max": 57980,
-   "items": [
-    {
-     "title": "XIAOMI REDMI（レッドミ） Note 15 Pro 5G Black 8G+256G SIMフリースマートフォン Black MZB0M1YJP",
-     "price": 57980,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F6932554471408%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13152727%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "ソフマップ楽天市場店",
      "used": false
     }
    ]
@@ -154,14 +136,14 @@
    "site": "biccamera",
    "label": "ビックカメラ",
    "used": false,
-   "count": 11,
-   "min": 62029,
-   "median": 84070,
-   "max": 174891,
+   "count": 10,
+   "min": 66370,
+   "median": 83698,
+   "max": 99800,
    "items": [
     {
      "title": "Xiaomi｜シャオミ REDMI（レッドミ） Note 15 Pro 5G Titanium Gray 8G+256G SIMフリースマートフォン Titanium Gray",
-     "price": 62029,
+     "price": 66370,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F6932554470050%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15335391%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "楽天ビック(ビックカメラ×楽天)",
      "used": false
@@ -204,30 +186,62 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 9,
-   "min": 14300,
-   "median": 19500,
-   "max": 35000,
+   "count": 18,
+   "min": 15000,
+   "median": 27000,
+   "max": 65000,
    "items": [
     {
-     "title": "iPhone 12 ブラック 本体 simフリー 64gb",
-     "price": 14300,
-     "url": "https://jp.mercari.com/item/m83747791924",
+     "title": "iPhone SE3 64GB SIMフリー",
+     "price": 15000,
+     "url": "https://jp.mercari.com/item/m32827022290",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "J*s様 Apple iPhone 11 イエロー 本体 64GB",
-     "price": 18400,
-     "url": "https://jp.mercari.com/item/m16289698815",
+     "title": "Apple iPhone 12 ブラック 128G SIMフリー 本体",
+     "price": 15500,
+     "url": "https://jp.mercari.com/item/m64022602365",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "iPhoneSE 第３世代 ホワイト ６４GB SIMフリー 美品",
-     "price": 18500,
-     "url": "https://jp.mercari.com/item/m25811735754",
+     "title": "Apple iPhone 11 64GB ブラック 本体 SIMフリー",
+     "price": 15700,
+     "url": "https://jp.mercari.com/item/m24051812189",
      "shop": "メルカリ",
+     "used": true
+    }
+   ]
+  },
+  {
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
+   "used": true,
+   "count": 6,
+   "min": 16500,
+   "median": 42150,
+   "max": 132000,
+   "items": [
+    {
+     "title": "新品未開封 Galaxy A25 5G SIMフリー ライトブルー 送料無料",
+     "price": 16500,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/f1254199917",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "新品OPPO Reno13 A SIMフリー スマートフォン 本体 新品未使用 UQモバイル アイスブルー",
+     "price": 31000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z735206472",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "中古 白ロム SIMフリー Apple iPhone16 128GB ブラック 黒色 アップル BT88%",
+     "price": 34500,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/s1254138328",
+     "shop": "",
      "used": true
     }
    ]
@@ -238,18 +252,18 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "Samsung Galaxy A25 5G GalaxyA25 Galaxy-A25 サムスン ギャラクシー A25 本体 スマホ スマートフォン AU版/SoftBank版/ドコモ版 SIMフリー 4GB + 64GB docomo au",
-  "median": 77880,
-  "siteCount": 7,
+  "median": 80390,
+  "siteCount": 6,
   "itemCount": 58
  },
  "usedSummary": {
-  "min": 14300,
+  "min": 15000,
   "minSite": "mercari",
   "minLabel": "メルカリ",
-  "minTitle": "iPhone 12 ブラック 本体 simフリー 64gb",
-  "median": 29800,
-  "siteCount": 3,
-  "itemCount": 25
+  "minTitle": "iPhone SE3 64GB SIMフリー",
+  "median": 37475,
+  "siteCount": 4,
+  "itemCount": 40
  },
  "history": [
   {
@@ -857,6 +871,23 @@
     "biccamera": 62029,
     "joshin": 77880,
     "mercari": 14300
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "newMin": 22900,
+   "newMedian": 80390,
+   "usedMin": 15000,
+   "usedMedian": 37475,
+   "sites": {
+    "rakuten": 22900,
+    "yahoo_shopping": 34980,
+    "yodobashi": 54340,
+    "edion": 59300,
+    "biccamera": 66370,
+    "joshin": 77880,
+    "mercari": 15000,
+    "yahoo_auction": 16500
    }
   }
  ]

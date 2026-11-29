@@ -1,16 +1,16 @@
 {
  "slug": "iphone",
  "term": "iPhone",
- "date": "2026-11-29",
- "capturedAt": "2026-11-28T20:10:02.863Z",
+ "date": "2026-11-30",
+ "capturedAt": "2026-11-29T20:10:02.129Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 7,
+   "count": 6,
    "min": 17800,
-   "median": 133400,
+   "median": 87600,
    "max": 255900,
    "items": [
     {
@@ -28,10 +28,10 @@
      "used": false
     },
     {
-     "title": "iPhone SE3 第3世代 Cランク SIMフリー 中古 本体 スマホ スマートフォン 64GB 128GB 256GB ミッドナイト スターライト レッド",
-     "price": 19780,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fphonsul%2Fiphonese3-64-c%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fphonsul%2Fi%2F10001336%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "フォンサル 楽天市場店",
+     "title": "SIMフリー iPhoneSE 第3世代 SE3 スターライト 64GB [Aランク] Apple アップル iPhone アイフォン ホワイト 白 本体 白ロム",
+     "price": 18700,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fecomo123%2F10010914310641002421d%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fecomo123%2Fi%2F10066298%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "ゴールドモバイル",
      "used": true
     }
    ]
@@ -40,10 +40,10 @@
    "site": "sofmap",
    "label": "ソフマップ",
    "used": false,
-   "count": 5,
+   "count": 4,
    "min": 25990,
-   "median": 40785,
-   "max": 61773,
+   "median": 39462,
+   "max": 54777,
    "items": [
     {
      "title": "Apple(アップル) iPhoneX 256GB シルバー MQC22J／A SIMフリー",
@@ -92,10 +92,42 @@
      "used": true
     },
     {
-     "title": "iPhone 13 128GB Aランク スマホ 本体 SIMフリー グリーン ピンク ブルー ミッドナイト スターライト RED 美品",
-     "price": 49800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnicosuma%2Fiphone13-128-a.html",
+     "title": "iPhone 13 128GB Bランク スマホ 本体 SIMフリー グリーン ピンク ブルー ミッドナイト スターライト RED 美品",
+     "price": 46800,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnicosuma%2Fiphone13-128-b.html",
      "shop": "にこスマ",
+     "used": true
+    }
+   ]
+  },
+  {
+   "site": "mercari",
+   "label": "メルカリ",
+   "used": true,
+   "count": 11,
+   "min": 15300,
+   "median": 20000,
+   "max": 64000,
+   "items": [
+    {
+     "title": "iPhone 13 mini 本体のみ",
+     "price": 15300,
+     "url": "https://jp.mercari.com/item/m14832467346",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "Apple iPhone 12 ブラック 128G SIMフリー 本体",
+     "price": 15500,
+     "url": "https://jp.mercari.com/item/m64022602365",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "Apple iPhone 11 64GB ブラック 本体 SIMフリー",
+     "price": 15700,
+     "url": "https://jp.mercari.com/item/m24051812189",
+     "shop": "メルカリ",
      "used": true
     }
    ]
@@ -105,61 +137,29 @@
    "label": "Yahoo!オークション",
    "used": true,
    "count": 4,
-   "min": 15000,
-   "median": 16500,
-   "max": 20400,
+   "min": 16000,
+   "median": 26750,
+   "max": 132000,
    "items": [
     {
-     "title": "iPhoneSE3 64GB SIMフリー 赤色",
-     "price": 15000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/1254096786",
+     "title": "SIMフリー iPhoneSE3 64GB Starlight シムフリー アイフォンSE 3 iPhone SE 第三世代 第3世代 スターライト 本体 SIMロックなし A2782",
+     "price": 16000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/f1254118502",
      "shop": "",
      "used": true
     },
     {
-     "title": "中古 Apple iPhone 13 Pro ゴールド 本体 箱付き SIMフリー",
-     "price": 16500,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/h1252979539",
+     "title": "SIMフリー iPhoneSE3 64GB Product Red シムフリー アイフォンSE iPhone SE 3 第三世代 第3世代 レッド 本体 docomo SIMロックなし A2782",
+     "price": 19000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/h1254226866",
      "shop": "",
      "used": true
     },
     {
-     "title": "SIMフリー iPhoneX 256GB Silver シムフリー アイフォンX iPhone X シルバー 銀 apple softbank docomo 本体 SIMロックなし A1902 MQC22J/A",
-     "price": 16500,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/1253843594",
+     "title": "中古 白ロム SIMフリー Apple iPhone16 128GB ブラック 黒色 アップル BT88%",
+     "price": 34500,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/s1254138328",
      "shop": "",
-     "used": true
-    }
-   ]
-  },
-  {
-   "site": "mercari",
-   "label": "メルカリ",
-   "used": true,
-   "count": 7,
-   "min": 18300,
-   "median": 19500,
-   "max": 28000,
-   "items": [
-    {
-     "title": "Apple iPhone 12 128GB 本体 ブラック SIMフリー",
-     "price": 18300,
-     "url": "https://jp.mercari.com/item/m30766674850",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "J*s様 Apple iPhone 11 イエロー 本体 64GB",
-     "price": 18400,
-     "url": "https://jp.mercari.com/item/m16289698815",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "Apple iPhone SE 第3世代 本体",
-     "price": 19500,
-     "url": "https://jp.mercari.com/item/m28390696460",
-     "shop": "メルカリ",
      "used": true
     }
    ]
@@ -170,18 +170,18 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "アップルApple iPhone SE（第2世代）64GB ホワイト 4.7インチ SIMフリー",
-  "median": 133400,
+  "median": 87600,
   "siteCount": 3,
-  "itemCount": 14
+  "itemCount": 12
  },
  "usedSummary": {
-  "min": 15000,
-  "minSite": "yahoo_auction",
-  "minLabel": "Yahoo!オークション",
-  "minTitle": "iPhoneSE3 64GB SIMフリー 赤色",
-  "median": 19645,
+  "min": 15300,
+  "minSite": "mercari",
+  "minLabel": "メルカリ",
+  "minTitle": "iPhone 13 mini 本体のみ",
+  "median": 23375,
   "siteCount": 4,
-  "itemCount": 25
+  "itemCount": 32
  },
  "history": [
   {
@@ -646,6 +646,20 @@
     "yahoo_shopping": 94000,
     "yahoo_auction": 15000,
     "mercari": 18300
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "newMin": 17800,
+   "newMedian": 87600,
+   "usedMin": 15300,
+   "usedMedian": 23375,
+   "sites": {
+    "rakuten": 17800,
+    "sofmap": 25990,
+    "yahoo_shopping": 94000,
+    "mercari": 15300,
+    "yahoo_auction": 16000
    }
   }
  ]
