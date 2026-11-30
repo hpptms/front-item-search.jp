@@ -1,25 +1,18 @@
 {
  "slug": "nike-sneakers",
  "term": "スニーカー ナイキ",
- "date": "2026-11-30",
- "capturedAt": "2026-11-29T20:10:02.129Z",
+ "date": "2026-12-01",
+ "capturedAt": "2026-11-30T20:10:02.526Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
    "count": 20,
-   "min": 3980,
-   "median": 6515,
-   "max": 16390,
+   "min": 3999,
+   "median": 6590,
+   "max": 16940,
    "items": [
-    {
-     "title": "最大10％OFFクーポン ナイキ コズミック ランナー GS HM4402-003 ジュニア キッズ 子供 スニーカー 子どもの靴 キッズスニーカー 運動靴 NIKE HM4402 003",
-     "price": 3980,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falpen%2F4921562545%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Falpen%2Fi%2F10479811%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "アルペン楽天市場店",
-     "used": false
-    },
     {
      "title": "ナイキ（NIKE）（メンズ）スポーツシューズ ランニングシューズ ラン デファイ ブルー HM9594-401 スニーカー",
      "price": 3999,
@@ -28,9 +21,16 @@
      "used": false
     },
     {
-     "title": "最大10％OFFクーポン ナイキ レボリューション 8 イージーオン HQ2414-001 メンズ スニーカー : ブラック×ホワイト メンズシューズ ハンズフリー NIKE HQ2414 001",
+     "title": "12/1 限定★抽選で最大100％Pバック ナイキ レボリューション 8 イージーオン HQ2414-001 メンズ スニーカー : ブラック×ホワイト メンズシューズ ハンズフリー NIKE HQ2414 001",
      "price": 4230,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falpen%2F4051567515%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Falpen%2Fi%2F10500890%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "アルペン楽天市場店",
+     "used": false
+    },
+    {
+     "title": "12/1 限定★抽選で最大100％Pバック ナイキ ウィメンズ コート ヴィジョン LO COURT VISION コートビジョン NN DH3158 100 レディース スニーカー : ホワイト×ホワイト 白 NIKE 白靴 通学靴",
+     "price": 4999,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falpen%2F4023566921%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Falpen%2Fi%2F10377790%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "アルペン楽天市場店",
      "used": false
     }
@@ -42,8 +42,8 @@
    "used": false,
    "count": 20,
    "min": 4504,
-   "median": 6589,
-   "max": 21780,
+   "median": 6790,
+   "max": 27500,
    "items": [
     {
      "title": "NIKE スニーカー レディース ナイキ レボリューション 8 ワイド HQ1995 Nike Revolution 8 WIDE ランニング",
@@ -104,10 +104,10 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 14,
+   "count": 16,
    "min": 3000,
-   "median": 5000,
-   "max": 12000,
+   "median": 5750,
+   "max": 13200,
    "items": [
     {
      "title": "NIKE スニーカー ホワイト DH9636-101",
@@ -117,16 +117,16 @@
      "used": true
     },
     {
-     "title": "新品NIKE REVOLUTION 5ナイキスニーカー 24cm",
-     "price": 3500,
-     "url": "https://jp.mercari.com/item/m32681423832",
+     "title": "美品 NIKE/ナイキ スニーカー25センチカーキ/オリーブ系…",
+     "price": 3300,
+     "url": "https://jp.mercari.com/item/m76561873730",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "NIKE ナイキ スニーカー ランニングシューズ 黒 ブラック 25cm",
-     "price": 3700,
-     "url": "https://jp.mercari.com/item/m58519259244",
+     "title": "美品NIKEナイキV5rnrランナー26.0cmブラウン スニーカー",
+     "price": 3900,
+     "url": "https://jp.mercari.com/item/m97856512126",
      "shop": "メルカリ",
      "used": true
     }
@@ -137,28 +137,28 @@
    "label": "Yahoo!オークション",
    "used": true,
    "count": 15,
-   "min": 3000,
-   "median": 5000,
+   "min": 3110,
+   "median": 4800,
    "max": 10600,
    "items": [
     {
      "title": "★NIKE★ナイキ★ハイカットスニーカー IQ5685-006 26cm RED JORDAN ジョーダン TGEM11469T",
-     "price": 3000,
+     "price": 3110,
      "url": "https://auctions.yahoo.co.jp/jp/auction/t1254089695",
      "shop": "",
      "used": true
     },
     {
-     "title": "O NIKE ナイキ リアクト ビジョン DIMSIX スニーカー マルチカラー",
-     "price": 3000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/c1252834307",
+     "title": "スニーカー 25.5cm エアマックス エクシー 123 CD5432-123 AIR MAX EXCEE シューズ 靴 本体・ケース",
+     "price": 3630,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/s1253635054",
      "shop": "",
      "used": true
     },
     {
-     "title": "スニーカー NIKE AIR JORDAN 1 MID SE 28.0cm DC7294-103 エアジョーダン ホワイト×グリーン×グレー 靴 ミッドカット",
-     "price": 3601,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/o1253856570",
+     "title": "NIKE AIR FLIGHT LEGACY ナイキ エア フライト レガシー ホワイト レッド",
+     "price": 3800,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/l1251350367",
      "shop": "",
      "used": true
     }
@@ -166,11 +166,11 @@
   }
  ],
  "newSummary": {
-  "min": 3980,
+  "min": 3999,
   "minSite": "rakuten",
   "minLabel": "楽天市場",
-  "minTitle": "最大10％OFFクーポン ナイキ コズミック ランナー GS HM4402-003 ジュニア キッズ 子供 スニーカー 子どもの靴 キッズスニーカー 運動靴 NIKE HM4402 003",
-  "median": 6589,
+  "minTitle": "ナイキ（NIKE）（メンズ）スポーツシューズ ランニングシューズ ラン デファイ ブルー HM9594-401 スニーカー",
+  "median": 6790,
   "siteCount": 3,
   "itemCount": 47
  },
@@ -179,9 +179,9 @@
   "minSite": "mercari",
   "minLabel": "メルカリ",
   "minTitle": "NIKE スニーカー ホワイト DH9636-101",
-  "median": 5000,
+  "median": 5275,
   "siteCount": 2,
-  "itemCount": 29
+  "itemCount": 31
  },
  "history": [
   {
@@ -669,6 +669,20 @@
     "joshin": 5980,
     "mercari": 3000,
     "yahoo_auction": 3000
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "newMin": 3999,
+   "newMedian": 6790,
+   "usedMin": 3000,
+   "usedMedian": 5275,
+   "sites": {
+    "rakuten": 3999,
+    "yahoo_shopping": 4504,
+    "joshin": 5980,
+    "mercari": 3000,
+    "yahoo_auction": 3110
    }
   }
  ]

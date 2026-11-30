@@ -1,29 +1,22 @@
 {
  "slug": "comic-set",
  "term": "コミック 全巻セット",
- "date": "2026-11-30",
- "capturedAt": "2026-11-29T20:10:02.129Z",
+ "date": "2026-12-01",
+ "capturedAt": "2026-11-30T20:10:02.526Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 8,
-   "min": 5800,
-   "median": 14709,
+   "count": 7,
+   "min": 5750,
+   "median": 19118,
    "max": 43868,
    "items": [
     {
      "title": "封神演義 ＜1〜23巻完結＞ 藤崎竜",
-     "price": 5800,
+     "price": 5750,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomicset%2F10000309%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcomicset%2Fi%2F10000309%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "もったいない本舗 楽天市場店",
-     "used": false
-    },
-    {
-     "title": "バガボンド ＜1〜37巻＞ 井上 雄彦",
-     "price": 6400,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomicset%2F10000341%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcomicset%2Fi%2F10000341%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "もったいない本舗 楽天市場店",
      "used": false
     },
@@ -32,6 +25,13 @@
      "price": 9724,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F16769026%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F20380490%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "楽天ブックス",
+     "used": false
+    },
+    {
+     "title": "MAJOR（メジャー） ＜1〜78巻完結＞ 満田拓也",
+     "price": 10200,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomicset%2F10000532%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcomicset%2Fi%2F10000532%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "もったいない本舗 楽天市場店",
      "used": false
     }
    ]
@@ -42,7 +42,7 @@
    "used": false,
    "count": 20,
    "min": 5940,
-   "median": 15283,
+   "median": 16080,
    "max": 41316,
    "items": [
     {
@@ -53,16 +53,16 @@
      "used": false
     },
     {
-     "title": "新品 / 鬼の花嫁 (1-10巻 最新刊) 全巻セット",
-     "price": 7436,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm7318424216.html",
+     "title": "[12月下旬より発送予定]新品 / [ホタ嫁]ホタルの嫁入り (全14冊) 全巻セット[入荷予約]",
+     "price": 10846,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm5890407412.html",
      "shop": "漫画全巻ドットコム Yahoo!ショッピング店",
      "used": false
     },
     {
-     "title": "[12月下旬より発送予定]新品 / [ホタ嫁]ホタルの嫁入り (全14冊) 全巻セット[入荷予約]",
-     "price": 10846,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm5890407412.html",
+     "title": "新品 / 天上の虹 持統天皇物語 [文庫版] (1-11巻 全巻) 全巻セット",
+     "price": 10890,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fte-61.html",
      "shop": "漫画全巻ドットコム Yahoo!ショッピング店",
      "used": false
     }
@@ -87,34 +87,20 @@
    ]
   },
   {
-   "site": "yahoo_auction",
-   "label": "Yahoo!オークション",
-   "used": true,
-   "count": 11,
-   "min": 2000,
-   "median": 2980,
-   "max": 10000,
+   "site": "yodobashi",
+   "label": "ヨドバシ.com",
+   "used": false,
+   "count": 1,
+   "min": 24948,
+   "median": 24948,
+   "max": 24948,
    "items": [
     {
-     "title": "キミに恋する三姉妹 1〜9巻 全巻セット saku 少年チャンピオンコミックス",
-     "price": 2000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/b1247830219",
+     "title": "DRAGON BALL カラー版 全巻セット [電子書籍]",
+     "price": 24948,
+     "url": "https://www.yodobashi.com/product/200000000100261112/",
      "shop": "",
-     "used": true
-    },
-    {
-     "title": "全巻セット 講談社 ちばてつや 紫電改のタカ 再販版",
-     "price": 2040,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/r1253995427",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "魁 クロマティ高校 全巻セット／17巻揃 野中英次／著 講談社/不良上等/北斗暗殺計画/ブレード・ランナーズ・ハイ/黎明編/登校編/プロ野球編",
-     "price": 2071,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/q1253847012",
-     "shop": "",
-     "used": true
+     "used": false
     }
    ]
   },
@@ -122,52 +108,84 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 10,
-   "min": 2590,
-   "median": 4250,
-   "max": 6800,
+   "count": 14,
+   "min": 2000,
+   "median": 4650,
+   "max": 14800,
    "items": [
     {
-     "title": "東京喰種 トーキョーグール 1〜14巻セット 石田スイ",
-     "price": 2590,
-     "url": "https://jp.mercari.com/item/m27981397312",
+     "title": "黒子のバスケ 全巻セット",
+     "price": 2000,
+     "url": "https://jp.mercari.com/item/m16200704510",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "七つの大罪 41巻 全巻セット",
-     "price": 3200,
-     "url": "https://jp.mercari.com/item/m96308283133",
+     "title": "暗殺教室 1〜21巻 松井優征",
+     "price": 2500,
+     "url": "https://jp.mercari.com/item/m33464522748",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "超大量 120冊 青年コミック少年コミック 全て完結 全巻セット まとめ売り",
-     "price": 3500,
-     "url": "https://jp.mercari.com/item/m30895038203",
+     "title": "北斗の拳 文庫版 1〜15巻 全巻セット 武論尊 原哲夫 漫画",
+     "price": 2500,
+     "url": "https://jp.mercari.com/item/m93770374408",
      "shop": "メルカリ",
+     "used": true
+    }
+   ]
+  },
+  {
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
+   "used": true,
+   "count": 11,
+   "min": 2000,
+   "median": 3300,
+   "max": 6200,
+   "items": [
+    {
+     "title": "浦沢直樹 MONSTER 全巻セット17冊プラス解説書",
+     "price": 2000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/j1254308221",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "全巻セット 終末のハーレム ファンタジア 完結 漫画 コミック",
+     "price": 2000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/b1245983977",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "全巻セット 神様はじめました",
+     "price": 2810,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/o1254224077",
+     "shop": "",
      "used": true
     }
    ]
   }
  ],
  "newSummary": {
-  "min": 5800,
+  "min": 5750,
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "封神演義 ＜1〜23巻完結＞ 藤崎竜",
-  "median": 15283,
-  "siteCount": 3,
+  "median": 20009,
+  "siteCount": 4,
   "itemCount": 29
  },
  "usedSummary": {
   "min": 2000,
-  "minSite": "yahoo_auction",
-  "minLabel": "Yahoo!オークション",
-  "minTitle": "キミに恋する三姉妹 1〜9巻 全巻セット saku 少年チャンピオンコミックス",
-  "median": 3615,
+  "minSite": "mercari",
+  "minLabel": "メルカリ",
+  "minTitle": "黒子のバスケ 全巻セット",
+  "median": 3975,
   "siteCount": 2,
-  "itemCount": 21
+  "itemCount": 25
  },
  "history": [
   {
@@ -667,6 +685,21 @@
     "biccamera": 20900,
     "yahoo_auction": 2000,
     "mercari": 2590
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "newMin": 5750,
+   "newMedian": 20009,
+   "usedMin": 2000,
+   "usedMedian": 3975,
+   "sites": {
+    "rakuten": 5750,
+    "yahoo_shopping": 5940,
+    "biccamera": 20900,
+    "yodobashi": 24948,
+    "mercari": 2000,
+    "yahoo_auction": 2000
    }
   }
  ]

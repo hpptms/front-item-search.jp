@@ -1,23 +1,23 @@
 {
  "slug": "sumaho",
  "term": "スマホ",
- "date": "2026-11-30",
- "capturedAt": "2026-11-29T20:10:02.129Z",
+ "date": "2026-12-01",
+ "capturedAt": "2026-11-30T20:10:02.526Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 11,
-   "min": 22900,
-   "median": 39980,
+   "count": 10,
+   "min": 23750,
+   "median": 41490,
    "max": 133980,
    "items": [
     {
-     "title": "Samsung Galaxy A25 5G GalaxyA25 Galaxy-A25 サムスン ギャラクシー A25 本体 スマホ スマートフォン AU版/SoftBank版/ドコモ版 SIMフリー 4GB + 64GB docomo au",
-     "price": 22900,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgojapanshop%2Fgalaxy-a25%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgojapanshop%2Fi%2F10002537%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "Go Japan 楽天市場店",
+     "title": "[国内版SIMフリー][新品未使用] OPPO A5 グリーン/ホワイト au|UQ版/Yモバイル版/楽天版/SIMフリー版 4GB+128GB スマホ 本体 楽天モバイル対応",
+     "price": 23750,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbest1mobile%2Foppo-a5%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbest1mobile%2Fi%2F10001623%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "デジタルトレーディング",
      "used": false
     },
     {
@@ -28,7 +28,7 @@
      "used": false
     },
     {
-     "title": "Google Pixel 7a 128GB 256GB スマホ スマートフォン 本体 SIMフリー docomo au softbank 美品 にこスマ認定整備済み品(リファービッシュ 整備済品) 白ロム",
+     "title": "最大3000円オフクーポン Google Pixel 7a 128GB 256GB スマホ スマートフォン 本体 SIMフリー docomo au softbank 美品 にこスマ認定整備済み品(リファービッシュ 整備済品) 白ロム",
      "price": 29800,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnicosuma-store%2Fpixel7a%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnicosuma-store%2Fi%2F10000296%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "にこスマ",
@@ -41,9 +41,9 @@
    "label": "Yahoo!ショッピング",
    "used": false,
    "count": 4,
-   "min": 34980,
-   "median": 42000,
-   "max": 81380,
+   "min": 43000,
+   "median": 62190,
+   "max": 142300,
    "items": [
     {
      "title": "F-52E arrows We2 ライトブルー SIMフリー ドコモ 中古 スマホ 本体 美品 7日間返品OK あすつく f52ebl8mtm",
@@ -72,9 +72,9 @@
    "site": "yodobashi",
    "label": "ヨドバシ.com",
    "used": false,
-   "count": 14,
+   "count": 13,
    "min": 54340,
-   "median": 243650,
+   "median": 251900,
    "max": 299200,
    "items": [
     {
@@ -137,27 +137,27 @@
    "label": "ビックカメラ",
    "used": false,
    "count": 10,
-   "min": 66370,
-   "median": 83698,
-   "max": 99800,
+   "min": 62029,
+   "median": 80975,
+   "max": 109800,
    "items": [
     {
      "title": "Xiaomi｜シャオミ REDMI（レッドミ） Note 15 Pro 5G Titanium Gray 8G+256G SIMフリースマートフォン Titanium Gray",
-     "price": 66370,
+     "price": 62029,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F6932554470050%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15335391%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "楽天ビック(ビックカメラ×楽天)",
      "used": false
     },
     {
      "title": "Xiaomi｜シャオミ REDMI（レッドミ） Note 15 Pro 5G Titanium Gray 8G+512G SIMフリースマートフォン Titanium Gray",
-     "price": 72736,
+     "price": 67980,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F6932554485146%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15335393%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "楽天ビック(ビックカメラ×楽天)",
      "used": false
     },
     {
      "title": "Xiaomi｜シャオミ REDMI（レッドミ） Note 15 Pro 5G Black 8G+512G SIMフリースマートフォン Black",
-     "price": 72736,
+     "price": 67980,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F6932554478490%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15335395%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "楽天ビック(ビックカメラ×楽天)",
      "used": false
@@ -183,87 +183,87 @@
    ]
   },
   {
-   "site": "mercari",
-   "label": "メルカリ",
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
    "used": true,
-   "count": 18,
-   "min": 15000,
-   "median": 27000,
-   "max": 65000,
+   "count": 4,
+   "min": 12000,
+   "median": 19490,
+   "max": 105600,
    "items": [
     {
-     "title": "iPhone SE3 64GB SIMフリー",
-     "price": 15000,
-     "url": "https://jp.mercari.com/item/m32827022290",
-     "shop": "メルカリ",
+     "title": "OPPO Reno5 A CPH2199 SIMフリー デュアルSIM 128GB ブルー Android スマートフォン 本体",
+     "price": 12000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/h1254356884",
+     "shop": "",
      "used": true
     },
     {
-     "title": "Apple iPhone 12 ブラック 128G SIMフリー 本体",
-     "price": 15500,
-     "url": "https://jp.mercari.com/item/m64022602365",
-     "shop": "メルカリ",
+     "title": "Google Pixel 6a 本体 SIMフリー",
+     "price": 19000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z735795440",
+     "shop": "",
      "used": true
     },
     {
-     "title": "Apple iPhone 11 64GB ブラック 本体 SIMフリー",
-     "price": 15700,
-     "url": "https://jp.mercari.com/item/m24051812189",
-     "shop": "メルカリ",
+     "title": "Simフリー スマートフォン・Xiaomi Redmi 15 5G ・チタングレー色・Softbank 版・中古美品",
+     "price": 19980,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/p1254340105",
+     "shop": "",
      "used": true
     }
    ]
   },
   {
-   "site": "yahoo_auction",
-   "label": "Yahoo!オークション",
+   "site": "mercari",
+   "label": "メルカリ",
    "used": true,
-   "count": 6,
-   "min": 16500,
-   "median": 42150,
-   "max": 132000,
+   "count": 14,
+   "min": 21000,
+   "median": 32700,
+   "max": 360000,
    "items": [
     {
-     "title": "新品未開封 Galaxy A25 5G SIMフリー ライトブルー 送料無料",
-     "price": 16500,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/f1254199917",
-     "shop": "",
+     "title": "iPhone12 初期化済み 128GB ホワイト",
+     "price": 21000,
+     "url": "https://jp.mercari.com/item/m99474911403",
+     "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "新品OPPO Reno13 A SIMフリー スマートフォン 本体 新品未使用 UQモバイル アイスブルー",
-     "price": 31000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z735206472",
-     "shop": "",
+     "title": "iPhone12 64GB ホワイト SIMフリー 箱付き",
+     "price": 23500,
+     "url": "https://jp.mercari.com/item/m10430487544",
+     "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "中古 白ロム SIMフリー Apple iPhone16 128GB ブラック 黒色 アップル BT88%",
-     "price": 34500,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/s1254138328",
-     "shop": "",
+     "title": "Nothing Phone (2a) 128GB 国内版 SIMフリー",
+     "price": 23900,
+     "url": "https://jp.mercari.com/item/m74863382101",
+     "shop": "メルカリ",
      "used": true
     }
    ]
   }
  ],
  "newSummary": {
-  "min": 22900,
+  "min": 23750,
   "minSite": "rakuten",
   "minLabel": "楽天市場",
-  "minTitle": "Samsung Galaxy A25 5G GalaxyA25 Galaxy-A25 サムスン ギャラクシー A25 本体 スマホ スマートフォン AU版/SoftBank版/ドコモ版 SIMフリー 4GB + 64GB docomo au",
-  "median": 80390,
+  "minTitle": "[国内版SIMフリー][新品未使用] OPPO A5 グリーン/ホワイト au|UQ版/Yモバイル版/楽天版/SIMフリー版 4GB+128GB スマホ 本体 楽天モバイル対応",
+  "median": 79428,
   "siteCount": 6,
-  "itemCount": 58
+  "itemCount": 56
  },
  "usedSummary": {
-  "min": 15000,
-  "minSite": "mercari",
-  "minLabel": "メルカリ",
-  "minTitle": "iPhone SE3 64GB SIMフリー",
-  "median": 37475,
+  "min": 12000,
+  "minSite": "yahoo_auction",
+  "minLabel": "Yahoo!オークション",
+  "minTitle": "OPPO Reno5 A CPH2199 SIMフリー デュアルSIM 128GB ブルー Android スマートフォン 本体",
+  "median": 32750,
   "siteCount": 4,
-  "itemCount": 40
+  "itemCount": 34
  },
  "history": [
   {
@@ -888,6 +888,23 @@
     "joshin": 77880,
     "mercari": 15000,
     "yahoo_auction": 16500
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "newMin": 23750,
+   "newMedian": 79428,
+   "usedMin": 12000,
+   "usedMedian": 32750,
+   "sites": {
+    "rakuten": 23750,
+    "yahoo_shopping": 43000,
+    "yodobashi": 54340,
+    "edion": 59300,
+    "biccamera": 62029,
+    "joshin": 77880,
+    "yahoo_auction": 12000,
+    "mercari": 21000
    }
   }
  ]

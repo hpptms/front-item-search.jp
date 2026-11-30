@@ -1,8 +1,8 @@
 {
  "slug": "used-pc",
  "term": "中古PC",
- "date": "2026-11-30",
- "capturedAt": "2026-11-29T20:10:02.129Z",
+ "date": "2026-12-01",
+ "capturedAt": "2026-11-30T20:10:02.526Z",
  "sites": [
   {
    "site": "rakuten",
@@ -13,6 +13,13 @@
    "median": 29800,
    "max": 29800,
    "items": [
+    {
+     "title": "ノートパソコン 中古パソコン 15.6インチ SSD128GB メモリ8GB Celeron 第6世代 Microsoft Office付き Windows11 HP Probook 450 G3 ノートパソコン 中古ノート PC SSD1",
+     "price": 14800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flelib%2Foutlet-i3-6gen-15inch%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flelib%2Fi%2F10000020%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "L.I.B",
+     "used": true
+    },
     {
      "title": "ノートパソコン 中古 パソコン 15.6インチ 最大SSD512GB 最大メモリ16GB Corei5 8世代 Microsoft Office付き Windows11 東芝 dynabook B55 office搭載 中古ノートパソコン ",
      "price": 22800,
@@ -25,13 +32,6 @@
      "price": 29800,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fupc1114%2Fcorei5-sale%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fupc1114%2Fi%2F10002905%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "中古パソコン 遼南商店",
-     "used": true
-    },
-    {
-     "title": "ノートパソコン 中古｜第8世代 Windows11 office付｜スタンダードランク｜最大3年保証｜楽天1位 三冠獲得｜豪華特典付き｜中古ノートパソコン｜Corei5 第8世代｜15.6型｜Microsoft office2019搭載｜ノ",
-     "price": 29800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpc-smile%2Fnp_omakase_ms%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpc-smile%2Fi%2F10000182%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "PCスマイル",
      "used": true
     }
    ]
@@ -46,13 +46,6 @@
    "max": 42980,
    "items": [
     {
-     "title": "セール 中古 デスクトップパソコン NEC Mate MKL36B-6またはMKL36B-5 Windows11 Core i3 9100 メモリ8GB SSD128GB DVD-ROM type-C 初期設定 90日保証",
-     "price": 11980,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjyohokaikan-ys%2Fdt-260923-mkl36b5-i3-9gen-s.html",
-     "shop": "中古パソコン情報会館",
-     "used": true
-    },
-    {
      "title": "中古パソコン ノート テンキー内蔵可 最大第10世代CPUCorei7可 最大メモリ16GB可 安心の大手メーカー 中古ノートパソコン windows11 office2024 ノートパソコン",
      "price": 13258,
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feco-stage-japan%2Ffujitsu-fmv002.html",
@@ -63,6 +56,13 @@
      "title": "ノートパソコン 内蔵テンキー 第11世代 Corei3/モリ16GB/SSD512GB可 富士通A577等 Office搭載 Win11 中古ノートパソコン MS Office2024 HDMI パソコン 爆買",
      "price": 13299,
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-m%2F202102171126.html",
+     "shop": "パソコン専門店PC-M",
+     "used": true
+    },
+    {
+     "title": "ノートパソコン 中古 Win11 第11世代CPU Corei7可 最大新品メモリ16GB 安心の大手メーカー Office搭載 中古ノートパソコン MS Office2024 HDMI 中古パソコン",
+     "price": 13800,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-m%2Fnec-vd-9-4-120-10-2010.html",
      "shop": "パソコン専門店PC-M",
      "used": true
     }
@@ -91,17 +91,10 @@
    "label": "ヨドバシ.com",
    "used": false,
    "count": 12,
-   "min": 64800,
-   "median": 101940,
+   "min": 70840,
+   "median": 146940,
    "max": 250080,
    "items": [
-    {
-     "title": "Chromebook CX14/14.0型 /インテル N50/メモリ 8GB /eMMC 64GB/ChromeOS/ピュアグレー CX1405CTA-S60592",
-     "price": 64800,
-     "url": "https://www.yodobashi.com/product/100000001009439094/",
-     "shop": "",
-     "used": false
-    },
     {
      "title": "Chromebook DuetGen9/10.95型/Kompanio 838/メモリ 4GB/eMMC 128GB/ChromeOS/ルナグレー 83HH000UJP",
      "price": 70840,
@@ -110,8 +103,15 @@
      "used": false
     },
     {
+     "title": "Chromebook CX14/14.0型 /インテル N50/メモリ 8GB /eMMC 64GB/ChromeOS/ピュアグレー CX1405CTA-S60592",
+     "price": 89800,
+     "url": "https://www.yodobashi.com/product/100000001009439094/",
+     "shop": "",
+     "used": false
+    },
+    {
      "title": "Chromebook CM15/15.6型/Kompanio 540/メモリ 8GB/eMMC 128GB/ChromeOS/ミスティグリーン CM1505CM4A-8128GR",
-     "price": 79800,
+     "price": 89800,
      "url": "https://www.yodobashi.com/product/100000001009946614/",
      "shop": "",
      "used": false
@@ -119,18 +119,57 @@
    ]
   },
   {
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
+   "used": true,
+   "count": 9,
+   "min": 10285,
+   "median": 29150,
+   "max": 65000,
+   "items": [
+    {
+     "title": "1円~ Wi-Fi有 高性能 中古ノートパソコン 富士通 AH51/C3 Core i7 7700HQ 8GB 2TB ブルーレイ 無線LAN カメラ Windows11 Office済 即使用可",
+     "price": 10285,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/r1253983882",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "第10世代 中古品 富士通 ノートパソコン SSD256G office2021 ⑪",
+     "price": 14900,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/o1254355700",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "中古パソコン hp pavilion laptop 15-cu1005TU i5第8世代 ノートPC Core i5-8250U メモリ8GB SSD240GB 15.6 フルHD i5 8th gen laptop",
+     "price": 23000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/e1253975934",
+     "shop": "",
+     "used": true
+    }
+   ]
+  },
+  {
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 14,
-   "min": 13000,
-   "median": 18500,
-   "max": 42000,
+   "count": 11,
+   "min": 12000,
+   "median": 17000,
+   "max": 59000,
    "items": [
     {
-     "title": "Lenovo IdeaPad Slim 1-11AST-05",
-     "price": 13000,
-     "url": "https://jp.mercari.com/item/m48213040286",
+     "title": "パソコン工房 Lesance ノートPC Core i7 SSD120GB搭載",
+     "price": 12000,
+     "url": "https://jp.mercari.com/item/m46003867023",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "富士通 Q736/M 純正キーボード・ペン付 Win11Pro",
+     "price": 12000,
+     "url": "https://jp.mercari.com/item/m65396034341",
      "shop": "メルカリ",
      "used": true
     },
@@ -139,45 +178,6 @@
      "price": 14000,
      "url": "https://jp.mercari.com/item/m28960393840",
      "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "dynabook 第8世代Core i5 Windows11Proノートパソコン",
-     "price": 14800,
-     "url": "https://jp.mercari.com/item/m96246619982",
-     "shop": "メルカリ",
-     "used": true
-    }
-   ]
-  },
-  {
-   "site": "yahoo_auction",
-   "label": "Yahoo!オークション",
-   "used": true,
-   "count": 6,
-   "min": 23000,
-   "median": 31500,
-   "max": 65000,
-   "items": [
-    {
-     "title": "中古パソコン hp pavilion laptop 15-cu1005TU i5第8世代 ノートPC Core i5-8250U メモリ8GB SSD240GB 15.6 フルHD i5 8th gen laptop",
-     "price": 23000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/e1253975934",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "HP Probook 470 G5 i7第8世代 ノートPC Core i7-8550U 中古パソコン メモリ8GB SSD128GB 17.3 フルHD NVIDIA LAPTOP",
-     "price": 28000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/g1254216754",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "Panasonic パナソニック 中古パソコン Let's note cf-sv1f18ks i5第11世代 ノートPC i5-11th gen laptop メモリ16GB NVMe 512gb 12.1 パー",
-     "price": 31000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/l1251533733",
-     "shop": "",
      "used": true
     }
    ]
@@ -193,13 +193,13 @@
   "itemCount": 15
  },
  "usedSummary": {
-  "min": 11980,
-  "minSite": "yahoo_shopping",
-  "minLabel": "Yahoo!ショッピング",
-  "minTitle": "セール 中古 デスクトップパソコン NEC Mate MKL36B-6またはMKL36B-5 Windows11 Core i3 9100 メモリ8GB SSD128GB DVD-ROM type-C 初期設定 90日保証",
-  "median": 25750,
+  "min": 10285,
+  "minSite": "yahoo_auction",
+  "minLabel": "Yahoo!オークション",
+  "minTitle": "1円~ Wi-Fi有 高性能 中古ノートパソコン 富士通 AH51/C3 Core i7 7700HQ 8GB 2TB ブルーレイ 無線LAN カメラ Windows11 Office済 即使用可",
+  "median": 27225,
   "siteCount": 4,
-  "itemCount": 55
+  "itemCount": 54
  },
  "history": [
   {
@@ -711,6 +711,21 @@
     "yodobashi": 64800,
     "mercari": 13000,
     "yahoo_auction": 23000
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "newMin": 29800,
+   "newMedian": 45073,
+   "usedMin": 10285,
+   "usedMedian": 27225,
+   "sites": {
+    "rakuten": 29800,
+    "yahoo_shopping": 42980,
+    "sofmap": 47165,
+    "yodobashi": 70840,
+    "yahoo_auction": 10285,
+    "mercari": 12000
    }
   }
  ]

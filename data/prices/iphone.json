@@ -1,24 +1,24 @@
 {
  "slug": "iphone",
  "term": "iPhone",
- "date": "2026-11-30",
- "capturedAt": "2026-11-29T20:10:02.129Z",
+ "date": "2026-12-01",
+ "capturedAt": "2026-11-30T20:10:02.526Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 6,
-   "min": 17800,
+   "count": 8,
+   "min": 16800,
    "median": 87600,
    "max": 255900,
    "items": [
     {
-     "title": "iPhone SE 第2世代 2020 SE2 A2296 64GB 128GB 256GB スマホ スマートフォン SE2 本体 SIMフリー ブラック レッド ホワイト docomo au softbank 美品 にこスマ認定整備済み品",
+     "title": "最大3000円オフクーポン iPhone SE 第2世代 2020 SE2 A2296 64GB 128GB 256GB スマホ スマートフォン SE2 本体 SIMフリー ブラック レッド ホワイト docomo au softbank ",
      "price": 16800,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnicosuma-store%2Fiphonese2-128-b%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnicosuma-store%2Fi%2F10000083%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "にこスマ",
-     "used": true
+     "used": false
     },
     {
      "title": "アップルApple iPhone SE（第2世代）64GB ホワイト 4.7インチ SIMフリー",
@@ -28,10 +28,10 @@
      "used": false
     },
     {
-     "title": "SIMフリー iPhoneSE 第3世代 SE3 スターライト 64GB [Aランク] Apple アップル iPhone アイフォン ホワイト 白 本体 白ロム",
-     "price": 18700,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fecomo123%2F10010914310641002421d%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fecomo123%2Fi%2F10066298%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "ゴールドモバイル",
+     "title": "最大3000円オフクーポン iPhone SE 第3世代 2022 SE3 A2782 64GB 128GB スマホ スマートフォン SE3 本体 SIMフリー ミッドナイト レッド スターライト docomo au softbank 美品",
+     "price": 19800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnicosuma-store%2Fiphonese3-128-a%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnicosuma-store%2Fi%2F10000109%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "にこスマ",
      "used": true
     }
    ]
@@ -72,10 +72,10 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 2,
-   "min": 94000,
-   "median": 150945,
-   "max": 207889,
+   "count": 1,
+   "min": 142300,
+   "median": 142300,
+   "max": 142300,
    "items": [
     {
      "title": "iPhone SE 3 第3世代 128GB Bランク スマホ 本体 SIMフリー ミッドナイト レッド スターライト 美品",
@@ -85,9 +85,9 @@
      "used": true
     },
     {
-     "title": "iPhone SE 3 第3世代 128GB Aランク スマホ 本体 SIMフリー ミッドナイト レッド スターライト 美品",
-     "price": 34800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnicosuma%2Fiphonese3-128-a.html",
+     "title": "iPhone 12 64GB Aランク スマホ 本体 SIMフリー ブラック ブルー グリーン パープル レッド ホワイト 美品",
+     "price": 32800,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnicosuma%2Fiphone12-64-a.html",
      "shop": "にこスマ",
      "used": true
     },
@@ -105,28 +105,28 @@
    "label": "メルカリ",
    "used": true,
    "count": 11,
-   "min": 15300,
-   "median": 20000,
+   "min": 16500,
+   "median": 30100,
    "max": 64000,
    "items": [
     {
-     "title": "iPhone 13 mini 本体のみ",
-     "price": 15300,
-     "url": "https://jp.mercari.com/item/m14832467346",
+     "title": "Apple iPhone 11 64GB 本体 レッド SIMロックなし",
+     "price": 16500,
+     "url": "https://jp.mercari.com/item/m40165658827",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Apple iPhone 12 ブラック 128G SIMフリー 本体",
-     "price": 15500,
-     "url": "https://jp.mercari.com/item/m64022602365",
+     "title": "iPhone Xs ゴールド 本体 256GB SIMフリー",
+     "price": 18900,
+     "url": "https://jp.mercari.com/item/m24861297030",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Apple iPhone 11 64GB ブラック 本体 SIMフリー",
-     "price": 15700,
-     "url": "https://jp.mercari.com/item/m24051812189",
+     "title": "Apple iPhone 13 Pro MAX本体",
+     "price": 21000,
+     "url": "https://jp.mercari.com/item/m51388438068",
      "shop": "メルカリ",
      "used": true
     }
@@ -136,15 +136,15 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 4,
-   "min": 16000,
-   "median": 26750,
-   "max": 132000,
+   "count": 3,
+   "min": 19000,
+   "median": 19000,
+   "max": 105600,
    "items": [
     {
-     "title": "SIMフリー iPhoneSE3 64GB Starlight シムフリー アイフォンSE 3 iPhone SE 第三世代 第3世代 スターライト 本体 SIMロックなし A2782",
-     "price": 16000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/f1254118502",
+     "title": "Apple iPhone 11 ホワイト 本体 SiMフリー 64GB",
+     "price": 19000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z736464472",
      "shop": "",
      "used": true
     },
@@ -156,9 +156,9 @@
      "used": true
     },
     {
-     "title": "中古 白ロム SIMフリー Apple iPhone16 128GB ブラック 黒色 アップル BT88%",
-     "price": 34500,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/s1254138328",
+     "title": "SIMフリー アップル iPhone Air 256GB スカイブルー MG2A4J/A A3516 SIMロック解除済",
+     "price": 105600,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/s1254331089",
      "shop": "",
      "used": true
     }
@@ -166,22 +166,22 @@
   }
  ],
  "newSummary": {
-  "min": 17800,
+  "min": 16800,
   "minSite": "rakuten",
   "minLabel": "楽天市場",
-  "minTitle": "アップルApple iPhone SE（第2世代）64GB ホワイト 4.7インチ SIMフリー",
+  "minTitle": "最大3000円オフクーポン iPhone SE 第2世代 2020 SE2 A2296 64GB 128GB 256GB スマホ スマートフォン SE2 本体 SIMフリー ブラック レッド ホワイト docomo au softbank ",
   "median": 87600,
   "siteCount": 3,
-  "itemCount": 12
+  "itemCount": 13
  },
  "usedSummary": {
-  "min": 15300,
+  "min": 16500,
   "minSite": "mercari",
   "minLabel": "メルカリ",
-  "minTitle": "iPhone 13 mini 本体のみ",
-  "median": 23375,
+  "minTitle": "Apple iPhone 11 64GB 本体 レッド SIMロックなし",
+  "median": 27200,
   "siteCount": 4,
-  "itemCount": 32
+  "itemCount": 27
  },
  "history": [
   {
@@ -660,6 +660,20 @@
     "yahoo_shopping": 94000,
     "mercari": 15300,
     "yahoo_auction": 16000
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "newMin": 16800,
+   "newMedian": 87600,
+   "usedMin": 16500,
+   "usedMedian": 27200,
+   "sites": {
+    "rakuten": 16800,
+    "sofmap": 25990,
+    "yahoo_shopping": 142300,
+    "mercari": 16500,
+    "yahoo_auction": 19000
    }
   }
  ]

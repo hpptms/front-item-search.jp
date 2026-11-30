@@ -1,21 +1,28 @@
 {
  "slug": "nintendo-switch-2",
  "term": "Nintendo Switch 2",
- "date": "2026-11-30",
- "capturedAt": "2026-11-29T20:10:02.129Z",
+ "date": "2026-12-01",
+ "capturedAt": "2026-11-30T20:10:02.526Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 14,
-   "min": 59760,
-   "median": 61400,
+   "count": 15,
+   "min": 57800,
+   "median": 61500,
    "max": 67860,
    "items": [
     {
+     "title": "[Switch2] (本体) Nintendo Switch 2(ニンテンドースイッチ2)(日本語・国内専用) 任天堂(BEE-S-KB6CA)(20250605)",
+     "price": 57800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmediaworldkaitoriworld%2F10013096001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmediaworldkaitoriworld%2Fi%2F10817652%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "メディアワールド 販売&買取SHOP",
+     "used": false
+    },
+    {
      "title": "新品 Nintendo Switch 2 日本語 国内専用 日本国内版 BEE-S-KB6CA ニンテンドー スイッチ2 本体 任天堂 新型 送料無料 任天堂switch2 プレゼント クリスマス",
-     "price": 59760,
+     "price": 59740,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falljapan-online-shop%2F4902370553024%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Falljapan-online-shop%2Fi%2F10021278%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "販売一丁目",
      "used": false
@@ -26,12 +33,37 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18210481%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F21617106%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "楽天ブックス",
      "used": false
+    }
+   ]
+  },
+  {
+   "site": "yahoo_shopping",
+   "label": "Yahoo!ショッピング",
+   "used": false,
+   "count": 19,
+   "min": 59950,
+   "median": 62220,
+   "max": 67200,
+   "items": [
+    {
+     "title": "Nintendo Switch 2 日本語・国内専用 BEE-S-KB6CA 本体 任天堂 スイッチ2 平日14時までのご注文で当日発送 全国送料無料（一部地域を除く）",
+     "price": 59950,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flight-hikari%2F4902370553024.html",
+     "shop": "らいぶshop",
+     "used": false
     },
     {
-     "title": "任天堂｜Nintendo Nintendo Switch 2（日本語・国内専用） BEE-S-KB6CA[ゲーム機本体]",
+     "title": "任天堂 Nintendo Switch 2 本体 (日本語・国内専用) 返品種別B",
      "price": 59980,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4902370553024%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15501131%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "楽天ビック(ビックカメラ×楽天)",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4902370553024-54-73608.html",
+     "shop": "Joshin web",
+     "used": false
+    },
+    {
+     "title": "任天堂 Nintendo Switch 2(日本語・国内専用) BEE-S-KB6CA 1台",
+     "price": 59980,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Flohaco.yahoo.co.jp%2Fstore%2Fh-lohaco%2Fitem%2Fawk2033%2F",
+     "shop": "LOHACO by アスクル",
      "used": false
     }
    ]
@@ -112,34 +144,34 @@
    ]
   },
   {
-   "site": "yahoo_shopping",
-   "label": "Yahoo!ショッピング",
-   "used": false,
-   "count": 18,
-   "min": 60449,
-   "median": 62650,
-   "max": 68070,
+   "site": "mercari",
+   "label": "メルカリ",
+   "used": true,
+   "count": 12,
+   "min": 42300,
+   "median": 49899,
+   "max": 54950,
    "items": [
     {
-     "title": "Nintendo Switch 2 日本語・国内専用 BEE-S-KB6CA 本体 任天堂 スイッチ2 平日14時までのご注文で当日発送 全国送料無料（一部地域を除く）",
-     "price": 60449,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flight-hikari%2F4902370553024.html",
-     "shop": "らいぶshop",
-     "used": false
+     "title": "Nintendo Switch2 本体 日本語・国内専用",
+     "price": 42300,
+     "url": "https://jp.mercari.com/item/m76063902733",
+     "shop": "メルカリ",
+     "used": true
     },
     {
-     "title": "Nintendo Switch 2 国内版 BEE-S-KB6CA",
-     "price": 60479,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaikyou%2F4902370553024.html",
-     "shop": "モバイル販売",
-     "used": false
+     "title": "Nintendo Switch 2 本体",
+     "price": 48000,
+     "url": "https://jp.mercari.com/item/m28799233603",
+     "shop": "メルカリ",
+     "used": true
     },
     {
-     "title": "任天堂 Nintendo Switch2 日本語 国内専用 [ラッピング可] R-LOGI NKAG",
-     "price": 60580,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokuteikiya%2F4902370553024.html",
-     "shop": "測定の森Yahoo!ショッピング店",
-     "used": false
+     "title": "は*て様 Nintendo Switch2",
+     "price": 48700,
+     "url": "https://jp.mercari.com/item/m21861432949",
+     "shop": "メルカリ",
+     "used": true
     }
    ]
   },
@@ -147,84 +179,52 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 16,
-   "min": 41000,
-   "median": 49400,
-   "max": 61016,
+   "count": 12,
+   "min": 42350,
+   "median": 47600,
+   "max": 55000,
    "items": [
     {
-     "title": "Nintendo Switch2 ニンテンドースイッチ2 ジョイコンセット 国内専用",
-     "price": 41000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z735368132",
+     "title": "未使用 Nintendo Switch2 本体 日本語・国内専用モデル 動作未確認 80サイズ",
+     "price": 42350,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/l1254105624",
      "shop": "",
      "used": true
     },
     {
-     "title": "A241 Nintendo Switch 2 本体 Joy-Con 2・ACアダプター・ケーブルセット",
-     "price": 43980,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z735199038",
+     "title": "gd148 送料無料！動作品 Nintendo Switch 2 本体 日本語・国内専用 任天堂 ニンテンドースイッチ2",
+     "price": 43000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/u1254016954",
      "shop": "",
      "used": true
     },
     {
-     "title": "未使用未開封 Switch2 ゼルダの伝説 40周年 アニバーサリーエディション 保証書付き",
-     "price": 46000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/n1254189832",
+     "title": "Nintendo Switch2 本体 ジョイコン ストラップ グリップセット",
+     "price": 43499,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z736113508",
      "shop": "",
-     "used": true
-    }
-   ]
-  },
-  {
-   "site": "mercari",
-   "label": "メルカリ",
-   "used": true,
-   "count": 17,
-   "min": 44000,
-   "median": 49999,
-   "max": 56000,
-   "items": [
-    {
-     "title": "任天堂Switch2",
-     "price": 44000,
-     "url": "https://jp.mercari.com/item/m40576533993",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "Nintendo Switch 2 本体",
-     "price": 46000,
-     "url": "https://jp.mercari.com/item/m43174702415",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "Nintendo Switch 2 日本語・国内専用",
-     "price": 46900,
-     "url": "https://jp.mercari.com/item/m17072865256",
-     "shop": "メルカリ",
      "used": true
     }
    ]
   }
  ],
  "newSummary": {
-  "min": 59760,
+  "min": 57800,
   "minSite": "rakuten",
   "minLabel": "楽天市場",
-  "minTitle": "新品 Nintendo Switch 2 日本語 国内専用 日本国内版 BEE-S-KB6CA ニンテンドー スイッチ2 本体 任天堂 新型 送料無料 任天堂switch2 プレゼント クリスマス",
+  "minTitle": "[Switch2] (本体) Nintendo Switch 2(ニンテンドースイッチ2)(日本語・国内専用) 任天堂(BEE-S-KB6CA)(20250605)",
   "median": 61795,
   "siteCount": 5,
-  "itemCount": 39
+  "itemCount": 41
  },
  "usedSummary": {
-  "min": 41000,
-  "minSite": "yahoo_auction",
-  "minLabel": "Yahoo!オークション",
-  "minTitle": "Nintendo Switch2 ニンテンドースイッチ2 ジョイコンセット 国内専用",
-  "median": 49700,
+  "min": 42300,
+  "minSite": "mercari",
+  "minLabel": "メルカリ",
+  "minTitle": "Nintendo Switch2 本体 日本語・国内専用",
+  "median": 48750,
   "siteCount": 2,
-  "itemCount": 33
+  "itemCount": 24
  },
  "history": [
   {
@@ -756,6 +756,22 @@
     "yahoo_shopping": 60449,
     "yahoo_auction": 41000,
     "mercari": 44000
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "newMin": 57800,
+   "newMedian": 61795,
+   "usedMin": 42300,
+   "usedMedian": 48750,
+   "sites": {
+    "rakuten": 57800,
+    "yahoo_shopping": 59950,
+    "yodobashi": 59980,
+    "biccamera": 59980,
+    "joshin": 59980,
+    "mercari": 42300,
+    "yahoo_auction": 42350
    }
   }
  ]
