@@ -1,49 +1,17 @@
 {
  "slug": "used-pc",
  "term": "中古PC",
- "date": "2026-12-01",
- "capturedAt": "2026-11-30T20:10:02.526Z",
+ "date": "2026-12-02",
+ "capturedAt": "2026-12-01T20:10:02.943Z",
  "sites": [
-  {
-   "site": "rakuten",
-   "label": "楽天市場",
-   "used": false,
-   "count": 1,
-   "min": 29800,
-   "median": 29800,
-   "max": 29800,
-   "items": [
-    {
-     "title": "ノートパソコン 中古パソコン 15.6インチ SSD128GB メモリ8GB Celeron 第6世代 Microsoft Office付き Windows11 HP Probook 450 G3 ノートパソコン 中古ノート PC SSD1",
-     "price": 14800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flelib%2Foutlet-i3-6gen-15inch%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flelib%2Fi%2F10000020%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "L.I.B",
-     "used": true
-    },
-    {
-     "title": "ノートパソコン 中古 パソコン 15.6インチ 最大SSD512GB 最大メモリ16GB Corei5 8世代 Microsoft Office付き Windows11 東芝 dynabook B55 office搭載 中古ノートパソコン ",
-     "price": 22800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flelib%2Fsony-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flelib%2Fi%2F10000051%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "L.I.B",
-     "used": true
-    },
-    {
-     "title": "ポイント10倍｜レビュー投稿 5年保証｜MS Office 2024 H&B 搭載｜中古ノートパソコン Windows11 Core i5 第8世代 メモリ 8GB SSD 256GB 15.6型 HD液晶 テンキー DVDドライブ搭載｜店",
-     "price": 29800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fupc1114%2Fcorei5-sale%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fupc1114%2Fi%2F10002905%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "中古パソコン 遼南商店",
-     "used": true
-    }
-   ]
-  },
   {
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 1,
-   "min": 42980,
-   "median": 42980,
-   "max": 42980,
+   "count": 17,
+   "min": 13258,
+   "median": 29800,
+   "max": 59840,
    "items": [
     {
      "title": "中古パソコン ノート テンキー内蔵可 最大第10世代CPUCorei7可 最大メモリ16GB可 安心の大手メーカー 中古ノートパソコン windows11 office2024 ノートパソコン",
@@ -64,6 +32,38 @@
      "price": 13800,
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-m%2Fnec-vd-9-4-120-10-2010.html",
      "shop": "パソコン専門店PC-M",
+     "used": true
+    }
+   ]
+  },
+  {
+   "site": "rakuten",
+   "label": "楽天市場",
+   "used": false,
+   "count": 1,
+   "min": 29800,
+   "median": 29800,
+   "max": 29800,
+   "items": [
+    {
+     "title": "ノートパソコン 中古パソコン 15.6インチ SSD128GB メモリ8GB Celeron 第6世代 Microsoft Office付き Windows11 HP Probook 450 G3 ノートパソコン 中古ノート PC SSD1",
+     "price": 14800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flelib%2Foutlet-i3-6gen-15inch%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flelib%2Fi%2F10000020%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "L.I.B",
+     "used": true
+    },
+    {
+     "title": "ノートパソコン 15.6インチ SSD512GB メモリ16GB Celeron 第10世代 Microsoft Office付き Windows11 富士通 Lifebook A5510 ノートパソコン 中古 PC パソコン 中古ノート ",
+     "price": 19800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flelib%2Foutlet-pc%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flelib%2Fi%2F10000000%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "L.I.B",
+     "used": true
+    },
+    {
+     "title": "ノートパソコン 中古 パソコン 15.6インチ 最大SSD512GB 最大メモリ16GB Corei5 8世代 Microsoft Office付き Windows11 東芝 dynabook B55 office搭載 中古ノートパソコン ",
+     "price": 22800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flelib%2Fsony-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flelib%2Fi%2F10000051%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "L.I.B",
      "used": true
     }
    ]
@@ -91,10 +91,17 @@
    "label": "ヨドバシ.com",
    "used": false,
    "count": 12,
-   "min": 70840,
+   "min": 64800,
    "median": 146940,
    "max": 250080,
    "items": [
+    {
+     "title": "Chromebook CX14/14.0型 /インテル N50/メモリ 8GB /eMMC 64GB/ChromeOS/ピュアグレー CX1405CTA-S60592",
+     "price": 64800,
+     "url": "https://www.yodobashi.com/product/100000001009439094/",
+     "shop": "",
+     "used": false
+    },
     {
      "title": "Chromebook DuetGen9/10.95型/Kompanio 838/メモリ 4GB/eMMC 128GB/ChromeOS/ルナグレー 83HH000UJP",
      "price": 70840,
@@ -103,15 +110,8 @@
      "used": false
     },
     {
-     "title": "Chromebook CX14/14.0型 /インテル N50/メモリ 8GB /eMMC 64GB/ChromeOS/ピュアグレー CX1405CTA-S60592",
-     "price": 89800,
-     "url": "https://www.yodobashi.com/product/100000001009439094/",
-     "shop": "",
-     "used": false
-    },
-    {
      "title": "Chromebook CM15/15.6型/Kompanio 540/メモリ 8GB/eMMC 128GB/ChromeOS/ミスティグリーン CM1505CM4A-8128GR",
-     "price": 89800,
+     "price": 80420,
      "url": "https://www.yodobashi.com/product/100000001009946614/",
      "shop": "",
      "used": false
@@ -122,29 +122,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 9,
-   "min": 10285,
-   "median": 29150,
-   "max": 65000,
+   "count": 10,
+   "min": 10450,
+   "median": 20400,
+   "max": 35000,
    "items": [
     {
+     "title": "1円~ Wi-Fi有 パナソニック 中古ノートパソコン SV1RDAVS Core i5 1145G7 16GB 256G SSD DVDマルチ 無線LAN Windows11 Office バッテリ良好",
+     "price": 10450,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/j1254027979",
+     "shop": "",
+     "used": true
+    },
+    {
      "title": "1円~ Wi-Fi有 高性能 中古ノートパソコン 富士通 AH51/C3 Core i7 7700HQ 8GB 2TB ブルーレイ 無線LAN カメラ Windows11 Office済 即使用可",
-     "price": 10285,
+     "price": 11880,
      "url": "https://auctions.yahoo.co.jp/jp/auction/r1253983882",
      "shop": "",
      "used": true
     },
     {
-     "title": "第10世代 中古品 富士通 ノートパソコン SSD256G office2021 ⑪",
-     "price": 14900,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/o1254355700",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "中古パソコン hp pavilion laptop 15-cu1005TU i5第8世代 ノートPC Core i5-8250U メモリ8GB SSD240GB 15.6 フルHD i5 8th gen laptop",
-     "price": 23000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/e1253975934",
+     "title": "中古ノートパソコン ★Windows11★ NEC Core i7-8565U/@1.80/16GB/M.2 256GB/office 2024/13インチ以上★",
+     "price": 13000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/f1252207855",
      "shop": "",
      "used": true
     }
@@ -154,18 +154,11 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 11,
+   "count": 10,
    "min": 12000,
-   "median": 17000,
+   "median": 16900,
    "max": 59000,
    "items": [
-    {
-     "title": "パソコン工房 Lesance ノートPC Core i7 SSD120GB搭載",
-     "price": 12000,
-     "url": "https://jp.mercari.com/item/m46003867023",
-     "shop": "メルカリ",
-     "used": true
-    },
     {
      "title": "富士通 Q736/M 純正キーボード・ペン付 Win11Pro",
      "price": 12000,
@@ -174,9 +167,16 @@
      "used": true
     },
     {
-     "title": "FUJITSU ノートパソコン FMVA62004",
+     "title": "デルVostro3470 i5/8G/HDD1TB Windows11 Home",
+     "price": 13500,
+     "url": "https://jp.mercari.com/item/m84561243285",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "FUJITSU ノートPC 本体 life book s762g",
      "price": 14000,
-     "url": "https://jp.mercari.com/item/m28960393840",
+     "url": "https://jp.mercari.com/item/m15952840213",
      "shop": "メルカリ",
      "used": true
     }
@@ -188,18 +188,18 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "本日10倍！デスクトップパソコンDELL HP NEC 第8〜10世代CoreI3I5選べる 22インチモニター付き アウトレット 新品SSD最大1TB メモリ32GB Windows11 office付き Microsoftoffice2",
-  "median": 45073,
-  "siteCount": 4,
-  "itemCount": 15
+  "median": 47165,
+  "siteCount": 3,
+  "itemCount": 14
  },
  "usedSummary": {
-  "min": 10285,
+  "min": 10450,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "1円~ Wi-Fi有 高性能 中古ノートパソコン 富士通 AH51/C3 Core i7 7700HQ 8GB 2TB ブルーレイ 無線LAN カメラ Windows11 Office済 即使用可",
-  "median": 27225,
+  "minTitle": "1円~ Wi-Fi有 パナソニック 中古ノートパソコン SV1RDAVS Core i5 1145G7 16GB 256G SSD DVDマルチ 無線LAN Windows11 Office バッテリ良好",
+  "median": 25100,
   "siteCount": 4,
-  "itemCount": 54
+  "itemCount": 55
  },
  "history": [
   {
@@ -725,6 +725,21 @@
     "sofmap": 47165,
     "yodobashi": 70840,
     "yahoo_auction": 10285,
+    "mercari": 12000
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "newMin": 29800,
+   "newMedian": 47165,
+   "usedMin": 10450,
+   "usedMedian": 25100,
+   "sites": {
+    "yahoo_shopping": 13258,
+    "rakuten": 29800,
+    "sofmap": 47165,
+    "yodobashi": 64800,
+    "yahoo_auction": 10450,
     "mercari": 12000
    }
   }

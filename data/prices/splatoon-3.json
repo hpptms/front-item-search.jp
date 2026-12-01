@@ -1,69 +1,37 @@
 {
  "slug": "splatoon-3",
  "term": "スプラトゥーン3",
- "date": "2026-12-01",
- "capturedAt": "2026-11-30T20:10:02.526Z",
+ "date": "2026-12-02",
+ "capturedAt": "2026-12-01T20:10:02.943Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 15,
-   "min": 4780,
+   "count": 13,
+   "min": 4880,
    "median": 5780,
-   "max": 13776,
+   "max": 13600,
    "items": [
     {
      "title": "[Switch] スプラトゥーン3(Splatoon3) 任天堂 (20220909)",
-     "price": 4780,
+     "price": 4880,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmediaworldkaitoriworld%2F10461398001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmediaworldkaitoriworld%2Fi%2F10400660%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "メディアワールド 販売&買取SHOP",
      "used": false
     },
     {
-     "title": "Switch スプラトゥーン3 (ニンテンドースイッチ)",
-     "price": 4970,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frenet3%2F0013561730%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frenet3%2Fi%2F12849975%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "ネットオフ楽天市場支店",
+     "title": "スプラトゥーン 3ソフト:ニンテンドーSwitchソフト／任天堂キャラクター・ゲーム",
+     "price": 5470,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgeoonline1%2F515138602%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgeoonline1%2Fi%2F11773795%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "ゲオオンラインストア 楽天市場店",
      "used": false
     },
     {
-     "title": "Switch スプラトゥーン3 (ニンテンドースイッチ)",
-     "price": 4970,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frenet20%2Fr0013561730%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frenet20%2Fi%2F11831761%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "ネットオフ 送料がお得店",
-     "used": false
-    }
-   ]
-  },
-  {
-   "site": "yahoo_shopping",
-   "label": "Yahoo!ショッピング",
-   "used": false,
-   "count": 10,
-   "min": 4970,
-   "median": 6045,
-   "max": 12800,
-   "items": [
-    {
-     "title": "『中古即納』{Switch} スプラトゥーン3(Splatoon3) 任天堂(20220909)",
-     "price": 4534,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmediaworld-plus%2F10461398001.html",
-     "shop": "メディアワールドプラス",
-     "used": true
-    },
-    {
-     "title": "『中古即納』{Switch} スプラトゥーン3(Splatoon3) 任天堂(20220909)",
-     "price": 4680,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmedia-world%2F10461398001.html",
-     "shop": "メディアワールド",
-     "used": true
-    },
-    {
-     "title": "Switch／スプラトゥーン3",
-     "price": 4970,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnetoff%2F0013561730.html",
-     "shop": "ネットオフ ヤフー店",
+     "title": "任天堂 スプラトゥーン3 HACPAV5JA [HACPAV5JA]",
+     "price": 5680,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4902370550337%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10782168%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "エディオン 楽天市場店",
      "used": false
     }
    ]
@@ -82,6 +50,38 @@
      "price": 5680,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4902370550337%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10782168%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "エディオン 楽天市場店",
+     "used": false
+    }
+   ]
+  },
+  {
+   "site": "yahoo_shopping",
+   "label": "Yahoo!ショッピング",
+   "used": false,
+   "count": 9,
+   "min": 5719,
+   "median": 6140,
+   "max": 12800,
+   "items": [
+    {
+     "title": "『中古即納』{Switch} スプラトゥーン3(Splatoon3) 任天堂(20220909)",
+     "price": 4633,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmediaworld-plus%2F10461398001.html",
+     "shop": "メディアワールドプラス",
+     "used": true
+    },
+    {
+     "title": "『中古即納』{Switch} スプラトゥーン3(Splatoon3) 任天堂(20220909)",
+     "price": 4680,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmedia-world%2F10461398001.html",
+     "shop": "メディアワールド",
+     "used": true
+    },
+    {
+     "title": "スプラトゥーン3 Switch用ソフト（パッケージ版）",
+     "price": 5719,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flight-hikari%2F4902370550337.html",
+     "shop": "らいぶshop",
      "used": false
     }
    ]
@@ -133,11 +133,18 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 9,
-   "min": 3000,
-   "median": 3799,
-   "max": 4000,
+   "count": 10,
+   "min": 2860,
+   "median": 3400,
+   "max": 4300,
    "items": [
+    {
+     "title": "switch スプラトゥーン3 ゲームソフト スイッチ 1A0005-030am/F8",
+     "price": 2860,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/m1254341535",
+     "shop": "",
+     "used": true
+    },
     {
      "title": "スプラトゥーン３",
      "price": 3000,
@@ -146,16 +153,9 @@
      "used": true
     },
     {
-     "title": "スプラトゥーン3 Nintendo Switch",
-     "price": 3289,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/q1253939765",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "Nintendo Switch スプラトゥーン3 ニンテンドースイッチ Splatoon パッケージ版",
-     "price": 3500,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/s1254347115",
+     "title": "switch スプラトゥーン3 ゲームソフト スイッチ 1A0005-031am/F8",
+     "price": 3190,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/p1254337578",
      "shop": "",
      "used": true
     }
@@ -165,29 +165,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 10,
-   "min": 3400,
-   "median": 3900,
-   "max": 4500,
+   "count": 8,
+   "min": 3900,
+   "median": 4275,
+   "max": 4499,
    "items": [
     {
      "title": "Nintendo Switch スプラトゥーン3",
-     "price": 3400,
-     "url": "https://jp.mercari.com/item/m68024199179",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "ニンテンドースイッチソフト スプラトゥーン3",
-     "price": 3653,
-     "url": "https://jp.mercari.com/shops/product/2JYUwsmossnwYFE88jhVN5",
+     "price": 3900,
+     "url": "https://jp.mercari.com/item/m58817907565",
      "shop": "メルカリ",
      "used": true
     },
     {
      "title": "Nintendo Switch スプラトゥーン3",
-     "price": 3700,
-     "url": "https://jp.mercari.com/item/m58817907565",
+     "price": 3900,
+     "url": "https://jp.mercari.com/item/m98385886502",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "Nintendo Switch スプラトゥーン3 ソフト",
+     "price": 4200,
+     "url": "https://jp.mercari.com/item/m83057023612",
      "shop": "メルカリ",
      "used": true
     }
@@ -195,22 +195,22 @@
   }
  ],
  "newSummary": {
-  "min": 4780,
+  "min": 4880,
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "[Switch] スプラトゥーン3(Splatoon3) 任天堂 (20220909)",
   "median": 5780,
   "siteCount": 5,
-  "itemCount": 29
+  "itemCount": 26
  },
  "usedSummary": {
-  "min": 3000,
+  "min": 2860,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "スプラトゥーン３",
-  "median": 3900,
+  "minTitle": "switch スプラトゥーン3 ゲームソフト スイッチ 1A0005-030am/F8",
+  "median": 4275,
   "siteCount": 3,
-  "itemCount": 21
+  "itemCount": 20
  },
  "history": [
   {
@@ -775,6 +775,22 @@
     "yodobashi": 5980,
     "yahoo_auction": 3000,
     "mercari": 3400
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "newMin": 4880,
+   "newMedian": 5780,
+   "usedMin": 2860,
+   "usedMedian": 4275,
+   "sites": {
+    "rakuten": 4880,
+    "edion": 5680,
+    "yahoo_shopping": 5719,
+    "joshin": 5780,
+    "yodobashi": 5980,
+    "yahoo_auction": 2860,
+    "mercari": 3900
    }
   }
  ]

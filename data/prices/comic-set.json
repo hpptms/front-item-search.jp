@@ -1,8 +1,8 @@
 {
  "slug": "comic-set",
  "term": "コミック 全巻セット",
- "date": "2026-12-01",
- "capturedAt": "2026-11-30T20:10:02.526Z",
+ "date": "2026-12-02",
+ "capturedAt": "2026-12-01T20:10:02.943Z",
  "sites": [
   {
    "site": "rakuten",
@@ -21,10 +21,10 @@
      "used": false
     },
     {
-     "title": "約束のネバーランド 全巻セット(1-20巻) （ジャンプコミックス） [ 出水 ぽすか ]",
-     "price": 9724,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F16769026%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F20380490%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "楽天ブックス",
+     "title": "バガボンド ＜1〜37巻＞ 井上 雄彦",
+     "price": 6350,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomicset%2F10000341%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcomicset%2Fi%2F10000341%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "もったいない本舗 楽天市場店",
      "used": false
     },
     {
@@ -42,7 +42,7 @@
    "used": false,
    "count": 20,
    "min": 5940,
-   "median": 16080,
+   "median": 17798,
    "max": 41316,
    "items": [
     {
@@ -105,65 +105,65 @@
    ]
   },
   {
-   "site": "mercari",
-   "label": "メルカリ",
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
    "used": true,
-   "count": 14,
-   "min": 2000,
-   "median": 4650,
-   "max": 14800,
+   "count": 8,
+   "min": 2200,
+   "median": 3100,
+   "max": 3333,
    "items": [
     {
-     "title": "黒子のバスケ 全巻セット",
-     "price": 2000,
-     "url": "https://jp.mercari.com/item/m16200704510",
-     "shop": "メルカリ",
+     "title": "コンビニコミック ゴッドサイダー 上中下巻 巻来功士 -送料無料 コミックセット-",
+     "price": 2200,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/l1253987066",
+     "shop": "",
      "used": true
     },
     {
-     "title": "暗殺教室 1〜21巻 松井優征",
-     "price": 2500,
-     "url": "https://jp.mercari.com/item/m33464522748",
-     "shop": "メルカリ",
+     "title": "青の祓魔師 (エクソシスト) 1巻～34巻+3冊 加藤和恵 -送料無料 コミックセット-",
+     "price": 2750,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/e1253801096",
+     "shop": "",
      "used": true
     },
     {
-     "title": "北斗の拳 文庫版 1〜15巻 全巻セット 武論尊 原哲夫 漫画",
-     "price": 2500,
-     "url": "https://jp.mercari.com/item/m93770374408",
-     "shop": "メルカリ",
+     "title": "鬼滅の刃 1巻～23巻+11冊 吾峠呼世晴 ジャンプコミックス -送料無料 コミックセット-",
+     "price": 2750,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/1253784026",
+     "shop": "",
      "used": true
     }
    ]
   },
   {
-   "site": "yahoo_auction",
-   "label": "Yahoo!オークション",
+   "site": "mercari",
+   "label": "メルカリ",
    "used": true,
-   "count": 11,
-   "min": 2000,
-   "median": 3300,
-   "max": 6200,
+   "count": 13,
+   "min": 2300,
+   "median": 4000,
+   "max": 14000,
    "items": [
     {
-     "title": "浦沢直樹 MONSTER 全巻セット17冊プラス解説書",
-     "price": 2000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/j1254308221",
-     "shop": "",
+     "title": "鬼滅の刃全巻セット",
+     "price": 2300,
+     "url": "https://jp.mercari.com/item/m82443821643",
+     "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "全巻セット 終末のハーレム ファンタジア 完結 漫画 コミック",
-     "price": 2000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/b1245983977",
-     "shop": "",
+     "title": "YAIBA 全巻",
+     "price": 3000,
+     "url": "https://jp.mercari.com/item/m77180248895",
+     "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "全巻セット 神様はじめました",
-     "price": 2810,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/o1254224077",
-     "shop": "",
+     "title": "鬼滅の刃 全巻セット 1-23巻 外伝、公式キャラクターズブック3冊付き",
+     "price": 3200,
+     "url": "https://jp.mercari.com/item/m81159144415",
+     "shop": "メルカリ",
      "used": true
     }
    ]
@@ -179,13 +179,13 @@
   "itemCount": 29
  },
  "usedSummary": {
-  "min": 2000,
-  "minSite": "mercari",
-  "minLabel": "メルカリ",
-  "minTitle": "黒子のバスケ 全巻セット",
-  "median": 3975,
+  "min": 2200,
+  "minSite": "yahoo_auction",
+  "minLabel": "Yahoo!オークション",
+  "minTitle": "コンビニコミック ゴッドサイダー 上中下巻 巻来功士 -送料無料 コミックセット-",
+  "median": 3550,
   "siteCount": 2,
-  "itemCount": 25
+  "itemCount": 21
  },
  "history": [
   {
@@ -700,6 +700,21 @@
     "yodobashi": 24948,
     "mercari": 2000,
     "yahoo_auction": 2000
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "newMin": 5750,
+   "newMedian": 20009,
+   "usedMin": 2200,
+   "usedMedian": 3550,
+   "sites": {
+    "rakuten": 5750,
+    "yahoo_shopping": 5940,
+    "biccamera": 20900,
+    "yodobashi": 24948,
+    "yahoo_auction": 2200,
+    "mercari": 2300
    }
   }
  ]
