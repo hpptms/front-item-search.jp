@@ -1,21 +1,21 @@
 {
  "slug": "pokemon-card",
  "term": "ポケモンカード",
- "date": "2026-12-02",
- "capturedAt": "2026-12-01T20:10:02.943Z",
+ "date": "2026-12-03",
+ "capturedAt": "2026-12-02T20:10:02.225Z",
  "sites": [
   {
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
    "count": 20,
-   "min": 6200,
-   "median": 9520,
+   "min": 5240,
+   "median": 9130,
    "max": 23500,
    "items": [
     {
      "title": "9月16日発売 ばら売り 10パック レビュー特典付き ポケモンカードゲーム MEGA 拡張パック 30th CELEBRATION BOX 30周年 セレブレーション BOX ボックス",
-     "price": 6200,
+     "price": 5240,
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffree-world%2Fcardpack-p-051-10.html",
      "shop": "カウカウSTORE",
      "used": false
@@ -28,10 +28,10 @@
      "used": false
     },
     {
-     "title": "11/27発売 ポケモンカードゲーム MEGA 拡張パック ハドウシーカー BOX シュリンク付キャンセル不可",
-     "price": 8480,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmotona%2F92098500.html",
-     "shop": "モトナワールドYahoo!ショップ",
+     "title": "ポケモンカードゲーム MEGA 拡張パック ハドウシーカー 1BOX 30パック入り シュリンク付き 未開封BOX ポケカ",
+     "price": 7980,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyuyuspi%2F4521329462448.html",
+     "shop": "ゆうゆう 商店",
      "used": false
     }
    ]
@@ -60,43 +60,11 @@
      "used": false
     },
     {
-     "title": "★12/1ポイント2倍★ ポケモンカードゲームS&V 拡張パック バトルパートナーズ BOX ※シュリンク付き",
-     "price": 12500,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnoah-shopping%2F4521329362649%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnoah-shopping%2Fi%2F10004075%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "ノア商社 楽天市場店",
+     "title": "シュリンクあり ポケモンカードゲーム MEGA 拡張パック メガシンフォニア BOX ポケモンカード ポケカ メガ進化 トレーディングカード トレカ",
+     "price": 10800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkakon%2F2790-007077%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkakon%2Fi%2F10004391%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "かこん販売 楽天市場店",
      "used": false
-    }
-   ]
-  },
-  {
-   "site": "mercari",
-   "label": "メルカリ",
-   "used": true,
-   "count": 16,
-   "min": 5000,
-   "median": 7500,
-   "max": 15300,
-   "items": [
-    {
-     "title": "ポケモンカードゲーム MEGA 拡張パック ハドウシーカー BOX",
-     "price": 5000,
-     "url": "https://jp.mercari.com/item/m40823939965",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "ポケモンカードゲーム 拡張パック メガシンフォニア BOX シュリンク付",
-     "price": 6999,
-     "url": "https://jp.mercari.com/item/m73457719528",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "ポケモンカードゲーム 拡張パック ストームエメラルダ BOX",
-     "price": 6999,
-     "url": "https://jp.mercari.com/item/m71384864126",
-     "shop": "メルカリ",
-     "used": true
     }
    ]
   },
@@ -104,52 +72,84 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 15,
-   "min": 5600,
-   "median": 12200,
-   "max": 16500,
+   "count": 13,
+   "min": 5400,
+   "median": 16000,
+   "max": 110000,
    "items": [
     {
      "title": "ポケモンカードゲーム ポケカ ハドウシーカー 1BOX ペリペリなし MEGA 拡張パック",
-     "price": 5600,
+     "price": 5400,
      "url": "https://auctions.yahoo.co.jp/jp/auction/v1254517301",
      "shop": "",
      "used": true
     },
     {
-     "title": "ポケモンカードゲーム MEGA 拡張パック ハドウシーカー 1BOX 未開封 シュリンクなし ペリペリあり",
+     "title": "ポケモンカード ハドウシーカーBOX シュリンク有り",
      "price": 6200,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/t1254496817",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/l1254399394",
      "shop": "",
      "used": true
     },
     {
-     "title": "1円スタートポケモンカードゲーム MEGA 拡張パック ストームエメラルダ 1BOX分 30th CELEBRATION ミュウ リザードン ルギア 復刻",
-     "price": 6500,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/d1253867472",
+     "title": "ポケモンカードゲーム MEGA 拡張パック メガシンフォニア BOX 未開封 シュリンク付き",
+     "price": 6250,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/e1254604115",
      "shop": "",
+     "used": true
+    }
+   ]
+  },
+  {
+   "site": "mercari",
+   "label": "メルカリ",
+   "used": true,
+   "count": 19,
+   "min": 6777,
+   "median": 7800,
+   "max": 16999,
+   "items": [
+    {
+     "title": "ポケモンカードゲーム 拡張パック ハドウシーカー 1BOX",
+     "price": 6777,
+     "url": "https://jp.mercari.com/item/m48944577398",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "ポケモンカードゲーム ストームエメラルダBOX シュリンク付き⭐︎箱にやや潰れあり",
+     "price": 6999,
+     "url": "https://jp.mercari.com/item/m95604203631",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "ポケモンカードゲーム MEGA 拡張パック ハドウシーカー BOX",
+     "price": 7000,
+     "url": "https://jp.mercari.com/item/m28544170294",
+     "shop": "メルカリ",
      "used": true
     }
    ]
   }
  ],
  "newSummary": {
-  "min": 6200,
+  "min": 5240,
   "minSite": "yahoo_shopping",
   "minLabel": "Yahoo!ショッピング",
   "minTitle": "9月16日発売 ばら売り 10パック レビュー特典付き ポケモンカードゲーム MEGA 拡張パック 30th CELEBRATION BOX 30周年 セレブレーション BOX ボックス",
-  "median": 13750,
+  "median": 13555,
   "siteCount": 2,
   "itemCount": 37
  },
  "usedSummary": {
-  "min": 5000,
-  "minSite": "mercari",
-  "minLabel": "メルカリ",
-  "minTitle": "ポケモンカードゲーム MEGA 拡張パック ハドウシーカー BOX",
-  "median": 9850,
+  "min": 5400,
+  "minSite": "yahoo_auction",
+  "minLabel": "Yahoo!オークション",
+  "minTitle": "ポケモンカードゲーム ポケカ ハドウシーカー 1BOX ペリペリなし MEGA 拡張パック",
+  "median": 11900,
   "siteCount": 2,
-  "itemCount": 31
+  "itemCount": 32
  },
  "history": [
   {
@@ -628,6 +628,19 @@
     "rakuten": 8400,
     "mercari": 5000,
     "yahoo_auction": 5600
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "newMin": 5240,
+   "newMedian": 13555,
+   "usedMin": 5400,
+   "usedMedian": 11900,
+   "sites": {
+    "yahoo_shopping": 5240,
+    "rakuten": 8400,
+    "yahoo_auction": 5400,
+    "mercari": 6777
    }
   }
  ]

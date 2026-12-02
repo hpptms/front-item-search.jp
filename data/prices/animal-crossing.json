@@ -1,17 +1,17 @@
 {
  "slug": "animal-crossing",
  "term": "あつまれ どうぶつの森",
- "date": "2026-12-02",
- "capturedAt": "2026-12-01T20:10:02.943Z",
+ "date": "2026-12-03",
+ "capturedAt": "2026-12-02T20:10:02.225Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 17,
+   "count": 18,
    "min": 4066,
-   "median": 5730,
-   "max": 6390,
+   "median": 5345,
+   "max": 6770,
    "items": [
     {
      "title": "Switch あつまれ どうぶつの森 (ニンテンドースイッチ)",
@@ -40,9 +40,9 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 13,
+   "count": 14,
    "min": 4066,
-   "median": 5470,
+   "median": 5710,
    "max": 6770,
    "items": [
     {
@@ -99,8 +99,8 @@
    "used": false,
    "count": 2,
    "min": 5750,
-   "median": 6025,
-   "max": 6300,
+   "median": 6010,
+   "max": 6270,
    "items": [
     {
      "title": "任天堂 あつまれ どうぶつの森 [HAC-P-ACBAA NSW アツマレドウブツノモリ]",
@@ -111,7 +111,7 @@
     },
     {
      "title": "任天堂 あつまれ どうぶつの森 Nintendo Switch 2 Edition [NXS-P-ACBAD NSW2 アツマレドウブツノモリ]",
-     "price": 6300,
+     "price": 6270,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4902370553901-54-73639-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F14670279%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "Joshin web 家電とPCの大型専門店",
      "used": false
@@ -147,15 +147,22 @@
    "site": "biccamera",
    "label": "ビックカメラ",
    "used": false,
-   "count": 1,
+   "count": 2,
    "min": 6240,
-   "median": 6240,
-   "max": 6240,
+   "median": 6505,
+   "max": 6770,
    "items": [
     {
      "title": "任天堂｜Nintendo あつまれ どうぶつの森[ニンテンドースイッチ ソフト]",
      "price": 6240,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4902370545319%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F12920917%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "楽天ビック(ビックカメラ×楽天)",
+     "used": false
+    },
+    {
+     "title": "任天堂｜Nintendo あつまれ どうぶつの森 Nintendo Switch 2 Edition",
+     "price": 6770,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4902370553901%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15300933%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "楽天ビック(ビックカメラ×楽天)",
      "used": false
     }
@@ -166,28 +173,28 @@
    "label": "Yahoo!オークション",
    "used": true,
    "count": 10,
-   "min": 2750,
-   "median": 3725,
+   "min": 2900,
+   "median": 3380,
    "max": 5400,
    "items": [
     {
-     "title": "♪あつまれどうぶつの森 ニンテンドースイッチ Nintendo Switch あつ森 ソフト ♪中古品",
-     "price": 2750,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/j1254507744",
+     "title": "Nintendo Switch あつまれ どうぶつの森",
+     "price": 2900,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/f1254644938",
      "shop": "",
      "used": true
     },
     {
-     "title": "あつまれ どうぶつの森 Switch",
-     "price": 3299,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z737107532",
+     "title": "あa0809206 あつまれ どうぶつの森 [通常版]※ソフトのみ",
+     "price": 3050,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z736969694",
      "shop": "",
      "used": true
     },
     {
-     "title": "［即日発送］ あつまれ どうぶつの森 switch スイッチ あつ森 あつもり",
-     "price": 3450,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z737473580",
+     "title": "あつまれ どうぶつの森 [通常版]",
+     "price": 3290,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z737115290",
      "shop": "",
      "used": true
     }
@@ -197,29 +204,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 17,
-   "min": 3000,
-   "median": 3500,
-   "max": 4999,
+   "count": 14,
+   "min": 2999,
+   "median": 3400,
+   "max": 3666,
    "items": [
     {
-     "title": "Nintendo Switch あつまれ どうぶつの森 ソフト",
+     "title": "あつまれ どうぶつの森 Nintendo Switch ソフト 値下げ中✨",
+     "price": 2999,
+     "url": "https://jp.mercari.com/item/m82652490656",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "あつまれ どうぶつの森 Nintendo Switch ソフト",
      "price": 3000,
-     "url": "https://jp.mercari.com/item/m46315037234",
+     "url": "https://jp.mercari.com/item/m45659567106",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Switch あつまれ どうぶつの森",
-     "price": 3300,
-     "url": "https://jp.mercari.com/item/m83701876579",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "あつまれどうぶつの森 Nintendo Switch ソフト",
-     "price": 3300,
-     "url": "https://jp.mercari.com/item/m21678366978",
+     "title": "Nintendo Switch あつまれ どうぶつの森",
+     "price": 3100,
+     "url": "https://jp.mercari.com/item/m95625116635",
      "shop": "メルカリ",
      "used": true
     }
@@ -231,18 +238,18 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "Switch あつまれ どうぶつの森 (ニンテンドースイッチ)",
-  "median": 6043,
+  "median": 6035,
   "siteCount": 6,
-  "itemCount": 37
+  "itemCount": 40
  },
  "usedSummary": {
-  "min": 2750,
+  "min": 2900,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "♪あつまれどうぶつの森 ニンテンドースイッチ Nintendo Switch あつ森 ソフト ♪中古品",
-  "median": 3613,
+  "minTitle": "Nintendo Switch あつまれ どうぶつの森",
+  "median": 3390,
   "siteCount": 2,
-  "itemCount": 27
+  "itemCount": 24
  },
  "history": [
   {
@@ -853,6 +860,23 @@
     "biccamera": 6240,
     "yahoo_auction": 2750,
     "mercari": 3000
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "newMin": 4066,
+   "newMedian": 6035,
+   "usedMin": 2900,
+   "usedMedian": 3390,
+   "sites": {
+    "rakuten": 4066,
+    "yahoo_shopping": 4066,
+    "edion": 5730,
+    "joshin": 5750,
+    "yodobashi": 5920,
+    "biccamera": 6240,
+    "yahoo_auction": 2900,
+    "mercari": 2999
    }
   }
  ]

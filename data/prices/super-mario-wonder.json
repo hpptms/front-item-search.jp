@@ -1,8 +1,8 @@
 {
  "slug": "super-mario-wonder",
  "term": "スーパーマリオ ワンダー",
- "date": "2026-12-02",
- "capturedAt": "2026-12-01T20:10:02.943Z",
+ "date": "2026-12-03",
+ "capturedAt": "2026-12-02T20:10:02.225Z",
  "sites": [
   {
    "site": "rakuten",
@@ -40,9 +40,9 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 18,
+   "count": 17,
    "min": 3390,
-   "median": 7493,
+   "median": 7300,
    "max": 8140,
    "items": [
     {
@@ -154,15 +154,22 @@
    "site": "biccamera",
    "label": "ビックカメラ",
    "used": false,
-   "count": 2,
+   "count": 3,
    "min": 6240,
-   "median": 9365,
+   "median": 8140,
    "max": 12490,
    "items": [
     {
      "title": "任天堂｜Nintendo スーパーマリオブラザーズ ワンダー",
      "price": 6240,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4902370551587%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F14214863%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "楽天ビック(ビックカメラ×楽天)",
+     "used": false
+    },
+    {
+     "title": "任天堂｜Nintendo スーパーマリオブラザーズ ワンダー Nintendo Switch 2 Edition ＋ みんなでリンリンパーク",
+     "price": 8140,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4902370554113%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15333845%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "楽天ビック(ビックカメラ×楽天)",
      "used": false
     },
@@ -176,13 +183,45 @@
    ]
   },
   {
+   "site": "mercari",
+   "label": "メルカリ",
+   "used": true,
+   "count": 15,
+   "min": 2500,
+   "median": 3180,
+   "max": 6000,
+   "items": [
+    {
+     "title": "Nintendo Switch スーパーマリオブラザーズ ワンダー ソフトのみ",
+     "price": 2500,
+     "url": "https://jp.mercari.com/item/m77672879669",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "スーパーマリオブラザーズ ワンダー Nintendo Switch ソフト",
+     "price": 2850,
+     "url": "https://jp.mercari.com/item/m48958271751",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "Nintendo Switch スーパーマリオブラザーズ ワンダー ソフト",
+     "price": 2899,
+     "url": "https://jp.mercari.com/item/m49938403754",
+     "shop": "メルカリ",
+     "used": true
+    }
+   ]
+  },
+  {
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 13,
+   "count": 12,
    "min": 2500,
-   "median": 2710,
-   "max": 6200,
+   "median": 2940,
+   "max": 6888,
    "items": [
     {
      "title": "Nintendo Switch スーパーマリオブラザーズ ワンダー ソフト",
@@ -206,38 +245,6 @@
      "used": true
     }
    ]
-  },
-  {
-   "site": "mercari",
-   "label": "メルカリ",
-   "used": true,
-   "count": 16,
-   "min": 2700,
-   "median": 3000,
-   "max": 6100,
-   "items": [
-    {
-     "title": "Nintendo Switch スーパーマリオブラザーズ ワンダー ソフト",
-     "price": 2700,
-     "url": "https://jp.mercari.com/item/m71448096335",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "Nintendo Switch スーパーマリオブラザーズ ワンダー",
-     "price": 2800,
-     "url": "https://jp.mercari.com/item/m77331995146",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "Nintendo Switch スーパーマリオブラザーズ ワンダー ソフト",
-     "price": 2800,
-     "url": "https://jp.mercari.com/item/m27234464016",
-     "shop": "メルカリ",
-     "used": true
-    }
-   ]
   }
  ],
  "newSummary": {
@@ -251,12 +258,12 @@
  },
  "usedSummary": {
   "min": 2500,
-  "minSite": "yahoo_auction",
-  "minLabel": "Yahoo!オークション",
-  "minTitle": "Nintendo Switch スーパーマリオブラザーズ ワンダー ソフト",
-  "median": 2855,
+  "minSite": "mercari",
+  "minLabel": "メルカリ",
+  "minTitle": "Nintendo Switch スーパーマリオブラザーズ ワンダー ソフトのみ",
+  "median": 3060,
   "siteCount": 2,
-  "itemCount": 29
+  "itemCount": 27
  },
  "history": [
   {
@@ -883,6 +890,23 @@
     "biccamera": 6240,
     "yahoo_auction": 2500,
     "mercari": 2700
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "newMin": 3390,
+   "newMedian": 6973,
+   "usedMin": 2500,
+   "usedMedian": 3060,
+   "sites": {
+    "rakuten": 3390,
+    "yahoo_shopping": 3390,
+    "yodobashi": 5550,
+    "edion": 5780,
+    "joshin": 5880,
+    "biccamera": 6240,
+    "mercari": 2500,
+    "yahoo_auction": 2500
    }
   }
  ]

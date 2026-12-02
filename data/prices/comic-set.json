@@ -1,18 +1,25 @@
 {
  "slug": "comic-set",
  "term": "コミック 全巻セット",
- "date": "2026-12-02",
- "capturedAt": "2026-12-01T20:10:02.943Z",
+ "date": "2026-12-03",
+ "capturedAt": "2026-12-02T20:10:02.225Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 7,
-   "min": 5750,
-   "median": 19118,
+   "count": 9,
+   "min": 4950,
+   "median": 10200,
    "max": 43868,
    "items": [
+    {
+     "title": "新宿スワン ＜1〜38巻完結＞ 和久井健",
+     "price": 4950,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomicset%2F10000681%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcomicset%2Fi%2F10000681%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "もったいない本舗 楽天市場店",
+     "used": false
+    },
     {
      "title": "封神演義 ＜1〜23巻完結＞ 藤崎竜",
      "price": 5750,
@@ -26,13 +33,6 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomicset%2F10000341%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcomicset%2Fi%2F10000341%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "もったいない本舗 楽天市場店",
      "used": false
-    },
-    {
-     "title": "MAJOR（メジャー） ＜1〜78巻完結＞ 満田拓也",
-     "price": 10200,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomicset%2F10000532%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcomicset%2Fi%2F10000532%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "もったいない本舗 楽天市場店",
-     "used": false
     }
    ]
   },
@@ -42,7 +42,7 @@
    "used": false,
    "count": 20,
    "min": 5940,
-   "median": 17798,
+   "median": 16080,
    "max": 41316,
    "items": [
     {
@@ -108,29 +108,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 8,
-   "min": 2200,
-   "median": 3100,
-   "max": 3333,
+   "count": 10,
+   "min": 2000,
+   "median": 2950,
+   "max": 4950,
    "items": [
     {
-     "title": "コンビニコミック ゴッドサイダー 上中下巻 巻来功士 -送料無料 コミックセット-",
+     "title": "完結セット 全巻セット エルフ・17 山本貴嗣",
+     "price": 2000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/1254476412",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "進撃の巨人 1巻～34巻 諫山創 -送料無料 コミックセット-",
      "price": 2200,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/l1253987066",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/s1254630488",
      "shop": "",
      "used": true
     },
     {
-     "title": "青の祓魔師 (エクソシスト) 1巻～34巻+3冊 加藤和恵 -送料無料 コミックセット-",
-     "price": 2750,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/e1253801096",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "鬼滅の刃 1巻～23巻+11冊 吾峠呼世晴 ジャンプコミックス -送料無料 コミックセット-",
-     "price": 2750,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/1253784026",
+     "title": "Q．E．D．証明終了 全巻セット 加藤元浩月刊少年マガジン",
+     "price": 2700,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/c1249323476",
      "shop": "",
      "used": true
     }
@@ -140,29 +140,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 13,
-   "min": 2300,
-   "median": 4000,
-   "max": 14000,
+   "count": 11,
+   "min": 2400,
+   "median": 4999,
+   "max": 16000,
    "items": [
     {
-     "title": "鬼滅の刃全巻セット",
-     "price": 2300,
-     "url": "https://jp.mercari.com/item/m82443821643",
+     "title": "でろでろ1-16 ハイスコアガール1-10 全巻セット 押切蓮介 26冊セット",
+     "price": 2400,
+     "url": "https://jp.mercari.com/item/m27350087921",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "YAIBA 全巻",
-     "price": 3000,
-     "url": "https://jp.mercari.com/item/m77180248895",
+     "title": "封神演義 全巻セット 藤崎竜 少年漫画",
+     "price": 2499,
+     "url": "https://jp.mercari.com/item/m26724609695",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "鬼滅の刃 全巻セット 1-23巻 外伝、公式キャラクターズブック3冊付き",
-     "price": 3200,
-     "url": "https://jp.mercari.com/item/m81159144415",
+     "title": "ニセコイ 全巻セット 1～25巻",
+     "price": 2500,
+     "url": "https://jp.mercari.com/item/m37796010759",
      "shop": "メルカリ",
      "used": true
     }
@@ -170,20 +170,20 @@
   }
  ],
  "newSummary": {
-  "min": 5750,
+  "min": 4950,
   "minSite": "rakuten",
   "minLabel": "楽天市場",
-  "minTitle": "封神演義 ＜1〜23巻完結＞ 藤崎竜",
-  "median": 20009,
+  "minTitle": "新宿スワン ＜1〜38巻完結＞ 和久井健",
+  "median": 18490,
   "siteCount": 4,
-  "itemCount": 29
+  "itemCount": 31
  },
  "usedSummary": {
-  "min": 2200,
+  "min": 2000,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "コンビニコミック ゴッドサイダー 上中下巻 巻来功士 -送料無料 コミックセット-",
-  "median": 3550,
+  "minTitle": "完結セット 全巻セット エルフ・17 山本貴嗣",
+  "median": 3975,
   "siteCount": 2,
   "itemCount": 21
  },
@@ -715,6 +715,21 @@
     "yodobashi": 24948,
     "yahoo_auction": 2200,
     "mercari": 2300
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "newMin": 4950,
+   "newMedian": 18490,
+   "usedMin": 2000,
+   "usedMedian": 3975,
+   "sites": {
+    "rakuten": 4950,
+    "yahoo_shopping": 5940,
+    "biccamera": 20900,
+    "yodobashi": 24948,
+    "yahoo_auction": 2000,
+    "mercari": 2400
    }
   }
  ]
