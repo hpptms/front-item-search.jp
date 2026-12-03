@@ -1,18 +1,25 @@
 {
  "slug": "robot-cleaner",
  "term": "ロボット掃除機",
- "date": "2026-12-03",
- "capturedAt": "2026-12-02T20:10:02.225Z",
+ "date": "2026-12-04",
+ "capturedAt": "2026-12-03T20:10:06.805Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 18,
-   "min": 19800,
-   "median": 139850,
-   "max": 469100,
+   "count": 17,
+   "min": 16610,
+   "median": 129900,
+   "max": 240000,
    "items": [
+    {
+     "title": "ILIFE アイライフ V3s Pro ロボット掃除機 ペットの毛に効果 強力吸引 落下防止と衝突防止 静音 自動充電 (ホワイト)",
+     "price": 16610,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frusion%2Fsdth_0608119649310%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frusion%2Fi%2F10000676%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "RUSION 楽天市場店",
+     "used": false
+    },
     {
      "title": "ロボット掃除機 yeedi mop station / yeediモップステーション 吸引掃除もモップがけもこの1台で充分！全自動水拭き対応 K850+ 音声対応 アプリ対応 powered by ecovacs",
      "price": 19800,
@@ -21,16 +28,9 @@
      "used": false
     },
     {
-     "title": "公式 Roomba Mini + AutoEmpty ルンバ ミニ アイロボット ロボット掃除機 ルンバミニ お掃除ロボット 床拭き 拭き掃除 自動ゴミ収集 マッピング 小型 薄型 コードレス irobot roomba 日本 国内 正規品",
-     "price": 43780,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Firobotstore%2Ff15%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Firobotstore%2Fi%2F10000580%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "アイロボット公式 楽天市場店",
-     "used": false
-    },
-    {
-     "title": "ナーワル Narwal ロボット掃除機セット Freo Z10+お得なアクセサリーセット 強力吸引・水拭き両対応 自動ゴミ収集 AI障害物回避 壁際清掃 毛絡まりゼロ ペットの毛 可変温水洗浄 自動モップ洗浄・乾燥 マッピング アプリ",
-     "price": 63900,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnarwal%2Fcp-zd-a00129-00-00_rkt_jp-set%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnarwal%2Fi%2F10000074%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "title": "ナーワル Narwal ロボット掃除機 Freo Z10 お掃除ロボット 強力吸引 水拭き 可動式モップ圧力8N 可変温水 毛絡まりゼロ 自動洗浄乾燥 自動ゴミ収集 AI障害物回避 成分検知 壁際清掃 マッピング 静音 アプリ ペット メー",
+     "price": 59990,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnarwal%2Fyjcc012%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnarwal%2Fi%2F10000000%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "NARWAL楽天市場店",
      "used": false
     }
@@ -74,7 +74,7 @@
    "used": false,
    "count": 13,
    "min": 24178,
-   "median": 43780,
+   "median": 46180,
    "max": 142392,
    "items": [
     {
@@ -92,9 +92,9 @@
      "used": true
     },
     {
-     "title": "DREAME 〔展示品〕 ロボット掃除機 DreameBot D10s Pro ［吸引＋拭くタイプ（水拭き）］",
-     "price": 33371,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F2133072965835%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13154450%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "title": "iRobot 〔展示品〕 ロボット掃除機 「ルンバ」 j7 グラファイト j715860 ［吸引タイプ］",
+     "price": 33855,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F2133079840814%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13180211%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "ソフマップ楽天市場店",
      "used": false
     }
@@ -169,17 +169,10 @@
    "label": "ヨドバシ.com",
    "used": false,
    "count": 19,
-   "min": 35840,
+   "min": 39800,
    "median": 43780,
    "max": 249800,
    "items": [
-    {
-     "title": "ロボット掃除機 K11＋ W3003101",
-     "price": 35840,
-     "url": "https://www.yodobashi.com/product/100000001009218123/",
-     "shop": "",
-     "used": false
-    },
     {
      "title": "ロボット掃除機 Roomba Mini Slim 掃除機＆床拭きロボット＋SlimCharge 充電スタンド 白（SHIRO） F115260",
      "price": 39800,
@@ -191,6 +184,13 @@
      "title": "ロボット掃除機 Roomba Mini Slim 掃除機＆床拭きロボット＋SlimCharge 充電スタンド 黒（KURO） F115060",
      "price": 39800,
      "url": "https://www.yodobashi.com/product/100000001009713089/",
+     "shop": "",
+     "used": false
+    },
+    {
+     "title": "ロボット掃除機 Roomba Mini Slim 掃除機＆床拭きロボット＋SlimCharge 充電スタンド 白（SHIRO） F115260",
+     "price": 39800,
+     "url": "https://www.yodobashi.com/product/100000001009713090/",
      "shop": "",
      "used": false
     }
@@ -232,9 +232,9 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 5,
+   "count": 4,
    "min": 11000,
-   "median": 14500,
+   "median": 19650,
    "max": 27500,
    "items": [
     {
@@ -245,16 +245,16 @@
      "used": true
     },
     {
-     "title": "iRobot Roomba j9+ ロボット掃除機 クリーンベース付き 家電 アイロボット ルンバ 中古 W11868963",
-     "price": 12254,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/d1253576859",
+     "title": "Anker T2292521 Eufy Robot Vacuum Auto-Empty C10 ロボット掃除機 未使用 開封済 T11934540",
+     "price": 16500,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/d1254729539",
      "shop": "",
      "used": true
     },
     {
-     "title": "ILIFE A30 Pro ロボット掃除機 自動ゴミ収集ステーション付き",
-     "price": 14500,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z737680718",
+     "title": "良品 Roborock ロボット掃除機 Qrevo C QRRC52-04 集じん容積0.325L 吸引力12000Pa 全自動ドック付属 ロボロック",
+     "price": 22800,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/g1254355789",
      "shop": "",
      "used": true
     }
@@ -264,29 +264,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 7,
-   "min": 12500,
-   "median": 18000,
-   "max": 28000,
+   "count": 6,
+   "min": 11980,
+   "median": 17500,
+   "max": 23000,
    "items": [
     {
-     "title": "使用約5回 iRobot ルンバ j7+ 自動ゴミ収集 元箱付き",
-     "price": 12500,
-     "url": "https://jp.mercari.com/item/m24684255252",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
      "title": "iRobot Roomba J7➕ ロボット掃除機 本体 自動ゴミ収集機付き",
-     "price": 13000,
+     "price": 11980,
      "url": "https://jp.mercari.com/item/m44354935659",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Anker Eufy Clean X8 Pro ロボット掃除機",
-     "price": 16000,
-     "url": "https://jp.mercari.com/item/m22684736250",
+     "title": "SwitchBot ロボット掃除機 K10+ 自動ゴミ収集 付属品多数 元箱あり",
+     "price": 12980,
+     "url": "https://jp.mercari.com/item/m37636448896",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "[未使用に近い] Eufy Clean C10 ロボット掃除機",
+     "price": 17000,
+     "url": "https://jp.mercari.com/item/m94240148943",
      "shop": "メルカリ",
      "used": true
     }
@@ -294,22 +294,22 @@
   }
  ],
  "newSummary": {
-  "min": 19800,
+  "min": 16610,
   "minSite": "rakuten",
   "minLabel": "楽天市場",
-  "minTitle": "ロボット掃除機 yeedi mop station / yeediモップステーション 吸引掃除もモップがけもこの1台で充分！全自動水拭き対応 K850+ 音声対応 アプリ対応 powered by ecovacs",
-  "median": 43780,
+  "minTitle": "ILIFE アイライフ V3s Pro ロボット掃除機 ペットの毛に効果 強力吸引 落下防止と衝突防止 静音 自動充電 (ホワイト)",
+  "median": 46180,
   "siteCount": 7,
-  "itemCount": 108
+  "itemCount": 107
  },
  "usedSummary": {
   "min": 11000,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
   "minTitle": "訳有 Roborock ロボット掃除機 S8 Pro Ultra S8PU52-04 集じん容積0.35L 吸引力6000Pa 全自動ドック付属 ロボロック",
-  "median": 18000,
+  "median": 19650,
   "siteCount": 3,
-  "itemCount": 13
+  "itemCount": 11
  },
  "history": [
   {
@@ -991,6 +991,24 @@
     "joshin": 39800,
     "yahoo_auction": 11000,
     "mercari": 12500
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "newMin": 16610,
+   "newMedian": 46180,
+   "usedMin": 11000,
+   "usedMedian": 19650,
+   "sites": {
+    "rakuten": 16610,
+    "yahoo_shopping": 19800,
+    "sofmap": 24178,
+    "biccamera": 32580,
+    "edion": 32580,
+    "yodobashi": 39800,
+    "joshin": 39800,
+    "yahoo_auction": 11000,
+    "mercari": 11980
    }
   }
  ]

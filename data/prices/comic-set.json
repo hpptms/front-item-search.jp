@@ -1,18 +1,25 @@
 {
  "slug": "comic-set",
  "term": "コミック 全巻セット",
- "date": "2026-12-03",
- "capturedAt": "2026-12-02T20:10:02.225Z",
+ "date": "2026-12-04",
+ "capturedAt": "2026-12-03T20:10:06.805Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 9,
-   "min": 4950,
-   "median": 10200,
+   "count": 8,
+   "min": 4799,
+   "median": 8275,
    "max": 43868,
    "items": [
+    {
+     "title": "あひるの空 コミック 1-50巻セット（コミック） 全巻セット",
+     "price": 4799,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvaboo%2Fvasyx2kqyb07u30%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fvaboo%2Fi%2F16101764%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "VALUE BOOKS",
+     "used": false
+    },
     {
      "title": "新宿スワン ＜1〜38巻完結＞ 和久井健",
      "price": 4950,
@@ -26,13 +33,6 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomicset%2F10000309%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcomicset%2Fi%2F10000309%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "もったいない本舗 楽天市場店",
      "used": false
-    },
-    {
-     "title": "バガボンド ＜1〜37巻＞ 井上 雄彦",
-     "price": 6350,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomicset%2F10000341%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcomicset%2Fi%2F10000341%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "もったいない本舗 楽天市場店",
-     "used": false
     }
    ]
   },
@@ -42,8 +42,8 @@
    "used": false,
    "count": 20,
    "min": 5940,
-   "median": 16080,
-   "max": 41316,
+   "median": 15354,
+   "max": 41225,
    "items": [
     {
      "title": "青の花 器の森 1巻〜10巻 コミック全巻セット（新品）",
@@ -60,9 +60,9 @@
      "used": false
     },
     {
-     "title": "新品 / 天上の虹 持統天皇物語 [文庫版] (1-11巻 全巻) 全巻セット",
-     "price": 10890,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fte-61.html",
+     "title": "新品 / ドラゴンボール超 (1-24巻 最新刊) 全巻セット",
+     "price": 11902,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm8880471660.html",
      "shop": "漫画全巻ドットコム Yahoo!ショッピング店",
      "used": false
     }
@@ -109,28 +109,28 @@
    "label": "Yahoo!オークション",
    "used": true,
    "count": 10,
-   "min": 2000,
-   "median": 2950,
-   "max": 4950,
+   "min": 2200,
+   "median": 3400,
+   "max": 14300,
    "items": [
     {
-     "title": "完結セット 全巻セット エルフ・17 山本貴嗣",
-     "price": 2000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/1254476412",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "進撃の巨人 1巻～34巻 諫山創 -送料無料 コミックセット-",
+     "title": "バカボンド 1巻～37巻 井上雄彦 -送料無料 コミックセット-",
      "price": 2200,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/s1254630488",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/q1254617170",
      "shop": "",
      "used": true
     },
     {
-     "title": "Q．E．D．証明終了 全巻セット 加藤元浩月刊少年マガジン",
+     "title": "名前のない病気 宮川サトシ 1巻〜4巻 全巻セット",
      "price": 2700,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/c1249323476",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/w1254595811",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "H2 全巻セット あだち充 送料込み 少年サンデーコミックス",
+     "price": 2900,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/b1253851268",
      "shop": "",
      "used": true
     }
@@ -140,29 +140,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 11,
-   "min": 2400,
-   "median": 4999,
-   "max": 16000,
+   "count": 17,
+   "min": 2500,
+   "median": 4500,
+   "max": 10000,
    "items": [
-    {
-     "title": "でろでろ1-16 ハイスコアガール1-10 全巻セット 押切蓮介 26冊セット",
-     "price": 2400,
-     "url": "https://jp.mercari.com/item/m27350087921",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "封神演義 全巻セット 藤崎竜 少年漫画",
-     "price": 2499,
-     "url": "https://jp.mercari.com/item/m26724609695",
-     "shop": "メルカリ",
-     "used": true
-    },
     {
      "title": "ニセコイ 全巻セット 1～25巻",
      "price": 2500,
      "url": "https://jp.mercari.com/item/m37796010759",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "東京喰種 トーキョーグール 全巻セット 1-14巻＋zakki アニメ資料集",
+     "price": 3299,
+     "url": "https://jp.mercari.com/item/m89575201478",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "俺たちのフィールド 全巻セット",
+     "price": 3500,
+     "url": "https://jp.mercari.com/item/m96066506519",
      "shop": "メルカリ",
      "used": true
     }
@@ -170,22 +170,22 @@
   }
  ],
  "newSummary": {
-  "min": 4950,
+  "min": 4799,
   "minSite": "rakuten",
   "minLabel": "楽天市場",
-  "minTitle": "新宿スワン ＜1〜38巻完結＞ 和久井健",
-  "median": 18490,
+  "minTitle": "あひるの空 コミック 1-50巻セット（コミック） 全巻セット",
+  "median": 18127,
   "siteCount": 4,
-  "itemCount": 31
+  "itemCount": 30
  },
  "usedSummary": {
-  "min": 2000,
+  "min": 2200,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "完結セット 全巻セット エルフ・17 山本貴嗣",
-  "median": 3975,
+  "minTitle": "バカボンド 1巻～37巻 井上雄彦 -送料無料 コミックセット-",
+  "median": 3950,
   "siteCount": 2,
-  "itemCount": 21
+  "itemCount": 27
  },
  "history": [
   {
@@ -730,6 +730,21 @@
     "yodobashi": 24948,
     "yahoo_auction": 2000,
     "mercari": 2400
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "newMin": 4799,
+   "newMedian": 18127,
+   "usedMin": 2200,
+   "usedMedian": 3950,
+   "sites": {
+    "rakuten": 4799,
+    "yahoo_shopping": 5940,
+    "biccamera": 20900,
+    "yodobashi": 24948,
+    "yahoo_auction": 2200,
+    "mercari": 2500
    }
   }
  ]

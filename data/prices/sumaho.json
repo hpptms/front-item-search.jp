@@ -1,31 +1,31 @@
 {
  "slug": "sumaho",
  "term": "スマホ",
- "date": "2026-12-03",
- "capturedAt": "2026-12-02T20:10:02.225Z",
+ "date": "2026-12-04",
+ "capturedAt": "2026-12-03T20:10:06.805Z",
  "sites": [
   {
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
    "count": 5,
-   "min": 21080,
+   "min": 20498,
    "median": 43000,
    "max": 80980,
    "items": [
+    {
+     "title": "SIMフリー スマホ モトローラ motorola moto g06 PB9B0014JP スマートフォン Android メモリ 4GB 128GB タペストリーブルー",
+     "price": 20498,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftry3%2F4582239434185.html",
+     "shop": "トライスリー",
+     "used": false
+    },
     {
      "title": "F-52E arrows We2 ライトブルー SIMフリー ドコモ 中古 スマホ 本体 美品 7日間返品OK あすつく f52ebl8mtm",
      "price": 21000,
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgarakei%2Ff52ebl8mtm.html",
      "shop": "ニューズドテック Yahoo!店",
      "used": true
-    },
-    {
-     "title": "SIMフリー スマホ モトローラ motorola moto g06 PB9B0014JP スマートフォン Android メモリ 4GB 128GB タペストリーブルー",
-     "price": 21080,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftry3%2F4582239434185.html",
-     "shop": "トライスリー",
-     "used": false
     },
     {
      "title": "Google Pixel 7a 128GB Bランク スマホ 本体 SIMフリー 美品 にこスマ認定整備済み品(リファービッシュ 整備済品)",
@@ -40,10 +40,10 @@
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 15,
+   "count": 13,
    "min": 21280,
-   "median": 43000,
-   "max": 133980,
+   "median": 39980,
+   "max": 139800,
    "items": [
     {
      "title": "「未開封/未使用/国内版SIMフリー」Galaxy A25 5G 64GB docomo版 au/UQ版 ソフトバンク版 Yモバイル版 SIMフリー版 楽天版 ライトブルー ブルー ブラック 白ロム スマホ 本体 楽天モバイル対応",
@@ -72,9 +72,9 @@
    "site": "yodobashi",
    "label": "ヨドバシ.com",
    "used": false,
-   "count": 13,
+   "count": 14,
    "min": 54340,
-   "median": 251900,
+   "median": 243650,
    "max": 299200,
    "items": [
     {
@@ -122,10 +122,10 @@
    "site": "biccamera",
    "label": "ビックカメラ",
    "used": false,
-   "count": 10,
+   "count": 11,
    "min": 57981,
-   "median": 80975,
-   "max": 109800,
+   "median": 84070,
+   "max": 163455,
    "items": [
     {
      "title": "Xiaomi｜シャオミ REDMI（レッドミ） Note 15 Pro 5G Titanium Gray 8G+256G SIMフリースマートフォン Titanium Gray",
@@ -167,16 +167,16 @@
      "used": false
     },
     {
-     "title": "シャープ SIMフリースマホ[RAM6GB/ROM128GB] AQUOS sense9 シリーズ ブラック SH-M29A-B [SHM29AB]",
+     "title": "シャープ SIMフリースマホ[RAM6GB/ROM128GB] AQUOS sense9 シリーズ ホワイト SH-M29A-W [SHM29AW]",
      "price": 59300,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4550556144322%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10873025%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4550556144315%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10873027%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "エディオン 楽天市場店",
      "used": false
     },
     {
-     "title": "シャープ SIMフリースマホ[RAM6GB/ROM128GB] AQUOS sense9 シリーズ ホワイト SH-M29A-W [SHM29AW]",
+     "title": "シャープ SIMフリースマホ[RAM6GB/ROM128GB] AQUOS sense9 シリーズ ブラック SH-M29A-B [SHM29AB]",
      "price": 59300,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4550556144315%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10873027%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4550556144322%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10873025%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "エディオン 楽天市場店",
      "used": false
     }
@@ -204,11 +204,18 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 4,
-   "min": 11500,
-   "median": 17000,
-   "max": 90000,
+   "count": 6,
+   "min": 10000,
+   "median": 13240,
+   "max": 29900,
    "items": [
+    {
+     "title": "Android C25 Ultra スマートフォン SIMフリー ブラック タッチペン付き",
+     "price": 10000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z738045666",
+     "shop": "",
+     "used": true
+    },
     {
      "title": "OPPO Reno5 A 128GB SIMフリー スマートフォン 本体",
      "price": 11500,
@@ -217,16 +224,9 @@
      "used": true
     },
     {
-     "title": "Android スマートフォン 本体 SIMフリー",
-     "price": 13000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z738186720",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "SIMフリー iPhoneSE3 128GB Starlight シムフリー アイフォンSE iPhone SE 3 第3世代 第三世代 スターライト SIMロックなし A2782 87％",
-     "price": 21000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/d1254647767",
+     "title": "Samsung サムスン スマホ Galaxy A25 5G 64GB ブラック 未開封品 docomo SIMフリー",
+     "price": 12500,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/t1254630388",
      "shop": "",
      "used": true
     }
@@ -237,28 +237,28 @@
    "label": "メルカリ",
    "used": true,
    "count": 13,
-   "min": 18000,
-   "median": 32900,
-   "max": 115000,
+   "min": 10200,
+   "median": 33000,
+   "max": 73000,
    "items": [
     {
-     "title": "Galaxy A17 4G 128GB グレー",
-     "price": 18000,
-     "url": "https://jp.mercari.com/item/m57309166764",
+     "title": "iPhone 11 Pro Max 64GB",
+     "price": 10200,
+     "url": "https://jp.mercari.com/item/m79178358699",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Apple iPhone 12 本体 ホワイト 128GB SIMフリー",
-     "price": 20000,
-     "url": "https://jp.mercari.com/item/m69391173579",
+     "title": "iPhone 7 32GB ブラック SIMフリー ロック解除済み",
+     "price": 11000,
+     "url": "https://jp.mercari.com/item/m15923233576",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "AQUOS R7 本体",
-     "price": 21000,
-     "url": "https://jp.mercari.com/item/m24048359292",
+     "title": "iPhone SE 第3世代",
+     "price": 16500,
+     "url": "https://jp.mercari.com/item/m46360220968",
      "shop": "メルカリ",
      "used": true
     }
@@ -266,7 +266,7 @@
   }
  ],
  "newSummary": {
-  "min": 21080,
+  "min": 20498,
   "minSite": "yahoo_shopping",
   "minLabel": "Yahoo!ショッピング",
   "minTitle": "SIMフリー スマホ モトローラ motorola moto g06 PB9B0014JP スマートフォン Android メモリ 4GB 128GB タペストリーブルー",
@@ -275,13 +275,13 @@
   "itemCount": 60
  },
  "usedSummary": {
-  "min": 11500,
+  "min": 10000,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "OPPO Reno5 A 128GB SIMフリー スマートフォン 本体",
-  "median": 32900,
-  "siteCount": 3,
-  "itemCount": 30
+  "minTitle": "Android C25 Ultra スマートフォン SIMフリー ブラック タッチペン付き",
+  "median": 32650,
+  "siteCount": 4,
+  "itemCount": 34
  },
  "history": [
   {
@@ -958,6 +958,24 @@
     "joshin": 77880,
     "yahoo_auction": 11500,
     "mercari": 18000
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "newMin": 20498,
+   "newMedian": 66000,
+   "usedMin": 10000,
+   "usedMedian": 32650,
+   "sites": {
+    "yahoo_shopping": 20498,
+    "rakuten": 21280,
+    "yodobashi": 54340,
+    "sofmap": 57980,
+    "biccamera": 57981,
+    "edion": 59300,
+    "joshin": 77880,
+    "yahoo_auction": 10000,
+    "mercari": 10200
    }
   }
  ]

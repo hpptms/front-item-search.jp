@@ -1,8 +1,8 @@
 {
  "slug": "used-pc",
  "term": "中古PC",
- "date": "2026-12-03",
- "capturedAt": "2026-12-02T20:10:02.225Z",
+ "date": "2026-12-04",
+ "capturedAt": "2026-12-03T20:10:06.805Z",
  "sites": [
   {
    "site": "yahoo_shopping",
@@ -119,50 +119,25 @@
    ]
   },
   {
-   "site": "mercari",
-   "label": "メルカリ",
-   "used": true,
-   "count": 14,
-   "min": 10000,
-   "median": 18300,
-   "max": 70000,
-   "items": [
-    {
-     "title": "パナソニック CF-SV7 ※画面キズ有",
-     "price": 10000,
-     "url": "https://jp.mercari.com/item/m26958608154",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "ThinkPad X260 電池92% i5 8GB HDD500GB",
-     "price": 11800,
-     "url": "https://jp.mercari.com/item/m90635775225",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "Office搭載！dynabook ノートPC ブラック",
-     "price": 12100,
-     "url": "https://jp.mercari.com/item/m98142997161",
-     "shop": "メルカリ",
-     "used": true
-    }
-   ]
-  },
-  {
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 9,
-   "min": 11551,
-   "median": 34900,
+   "count": 8,
+   "min": 11000,
+   "median": 25000,
    "max": 65000,
    "items": [
     {
-     "title": "1円~ 美品 Wi-Fi有 HP 中古ノートパソコン 450 G9 2022年製 Core i7 1255U 16GB 1TB 高速SSD 無線LAN カメラ Windows11 Office済 即使用可",
-     "price": 11551,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/u1254254842",
+     "title": "秋セール 大赤字 Wi-Fi有 中古ノートパソコン パナソニック SV8RDCVS Core i5 8365U 8GB 256GB 高速SSD 無線LAN Windows11 Office 即使用可",
+     "price": 11000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/x1254726694",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "第10世代 中古品 富士通 ノートパソコン SSD256G office2021 ⑪",
+     "price": 14900,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/o1254355700",
      "shop": "",
      "used": true
     },
@@ -172,12 +147,37 @@
      "url": "https://auctions.yahoo.co.jp/jp/auction/r1254598308",
      "shop": "",
      "used": true
+    }
+   ]
+  },
+  {
+   "site": "mercari",
+   "label": "メルカリ",
+   "used": true,
+   "count": 15,
+   "min": 12000,
+   "median": 16000,
+   "max": 38500,
+   "items": [
+    {
+     "title": "Panasonic Let's note CF-RZ5 Windows11",
+     "price": 12000,
+     "url": "https://jp.mercari.com/item/m46757677813",
+     "shop": "メルカリ",
+     "used": true
     },
     {
-     "title": "中古パソコン hp pavilion laptop 15-cu1005TU i5第8世代 ノートPC Core i5-8250U メモリ8GB SSD240GB 15.6 フルHD i5 8th gen laptop",
-     "price": 23000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/e1253975934",
-     "shop": "",
+     "title": "HP 250 G7 Core i5 8GB SSD256GB Win11",
+     "price": 12800,
+     "url": "https://jp.mercari.com/item/m26746310271",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "NEC VersaPro VC-7/12.5型 Core i3 SSD512GB",
+     "price": 13000,
+     "url": "https://jp.mercari.com/item/m50768531802",
+     "shop": "メルカリ",
      "used": true
     }
    ]
@@ -187,19 +187,19 @@
   "min": 29800,
   "minSite": "rakuten",
   "minLabel": "楽天市場",
-  "minTitle": "本日10倍！デスクトップパソコンDELL HP NEC 第8〜10世代CoreI3I5選べる 22インチモニター付き アウトレット 新品SSD最大1TB メモリ32GB Windows11 office付き Microsoftoffice2",
+  "minTitle": "デスクトップパソコンDELL HP NEC 第8〜10世代CoreI3I5選べる 22インチモニター付き アウトレット 新品SSD最大1TB メモリ32GB Windows11 office付き Microsoftoffice2024可 中",
   "median": 47165,
   "siteCount": 3,
   "itemCount": 14
  },
  "usedSummary": {
-  "min": 10000,
-  "minSite": "mercari",
-  "minLabel": "メルカリ",
-  "minTitle": "パナソニック CF-SV7 ※画面キズ有",
-  "median": 32200,
+  "min": 11000,
+  "minSite": "yahoo_auction",
+  "minLabel": "Yahoo!オークション",
+  "minTitle": "秋セール 大赤字 Wi-Fi有 中古ノートパソコン パナソニック SV8RDCVS Core i5 8365U 8GB 256GB 高速SSD 無線LAN Windows11 Office 即使用可",
+  "median": 27250,
   "siteCount": 4,
-  "itemCount": 57
+  "itemCount": 58
  },
  "history": [
   {
@@ -756,6 +756,21 @@
     "yodobashi": 62640,
     "mercari": 10000,
     "yahoo_auction": 11551
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "newMin": 29800,
+   "newMedian": 47165,
+   "usedMin": 11000,
+   "usedMedian": 27250,
+   "sites": {
+    "yahoo_shopping": 13258,
+    "rakuten": 29800,
+    "sofmap": 47165,
+    "yodobashi": 62640,
+    "yahoo_auction": 11000,
+    "mercari": 12000
    }
   }
  ]
