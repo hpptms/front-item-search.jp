@@ -1,8 +1,8 @@
 {
  "slug": "pokemon-sv",
  "term": "ポケモン スカーレット・バイオレット",
- "date": "2026-12-04",
- "capturedAt": "2026-12-03T20:10:06.805Z",
+ "date": "2026-12-05",
+ "capturedAt": "2026-12-04T20:10:07.107Z",
  "sites": [
   {
    "site": "yodobashi",
@@ -76,29 +76,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 5,
+   "count": 6,
    "min": 3719,
-   "median": 7092,
+   "median": 7083,
    "max": 8098,
    "items": [
     {
      "title": "ポケットモンスター スカーレット・バイオレット 追加コンテンツ ゼロの秘宝",
      "price": 3719,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z738410304",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z739235350",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "多機能マクロコントローラー マイコン ポケットモンスター スカーレット バイオレット ポケモンSV",
+     "price": 4480,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z739336204",
      "shop": "",
      "used": true
     },
     {
      "title": "2点 ポケットモンスター バイオレット、スカーレット",
-     "price": 7078,
+     "price": 7076,
      "url": "https://auctions.yahoo.co.jp/jp/auction/z736565156",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "2点 ポケットモンスター スカーレット、バイオレット",
-     "price": 7092,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z731032214",
      "shop": "",
      "used": true
     }
@@ -108,29 +108,15 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 3,
+   "count": 1,
    "min": 4000,
-   "median": 7400,
-   "max": 7500,
+   "median": 4000,
+   "max": 4000,
    "items": [
     {
      "title": "ポケットモンスター スカーレット Nintendo Switch ソフト",
      "price": 4000,
      "url": "https://jp.mercari.com/item/m75776263773",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "ポケットモンスター スカーレット バイオレットSwitch",
-     "price": 7400,
-     "url": "https://jp.mercari.com/item/m59755913723",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "Nintendo Switch ポケットモンスター スカーレット・バイオレット",
-     "price": 7500,
-     "url": "https://jp.mercari.com/item/m81388339802",
      "shop": "メルカリ",
      "used": true
     }
@@ -151,9 +137,9 @@
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
   "minTitle": "ポケットモンスター スカーレット・バイオレット 追加コンテンツ ゼロの秘宝",
-  "median": 7246,
+  "median": 5542,
   "siteCount": 2,
-  "itemCount": 8
+  "itemCount": 7
  },
  "history": [
   {
@@ -688,6 +674,20 @@
    "newMedian": 5980,
    "usedMin": 3719,
    "usedMedian": 7246,
+   "sites": {
+    "yodobashi": 3460,
+    "rakuten": 3500,
+    "yahoo_shopping": 6052,
+    "yahoo_auction": 3719,
+    "mercari": 4000
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "newMin": 3460,
+   "newMedian": 5980,
+   "usedMin": 3719,
+   "usedMedian": 5542,
    "sites": {
     "yodobashi": 3460,
     "rakuten": 3500,

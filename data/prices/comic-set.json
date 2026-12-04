@@ -1,16 +1,16 @@
 {
  "slug": "comic-set",
  "term": "コミック 全巻セット",
- "date": "2026-12-04",
- "capturedAt": "2026-12-03T20:10:06.805Z",
+ "date": "2026-12-05",
+ "capturedAt": "2026-12-04T20:10:07.107Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 8,
+   "count": 9,
    "min": 4799,
-   "median": 8275,
+   "median": 10100,
    "max": 43868,
    "items": [
     {
@@ -22,14 +22,14 @@
     },
     {
      "title": "新宿スワン ＜1〜38巻完結＞ 和久井健",
-     "price": 4950,
+     "price": 4900,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomicset%2F10000681%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcomicset%2Fi%2F10000681%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "もったいない本舗 楽天市場店",
      "used": false
     },
     {
      "title": "封神演義 ＜1〜23巻完結＞ 藤崎竜",
-     "price": 5750,
+     "price": 5700,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomicset%2F10000309%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcomicset%2Fi%2F10000309%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "もったいない本舗 楽天市場店",
      "used": false
@@ -42,7 +42,7 @@
    "used": false,
    "count": 20,
    "min": 5940,
-   "median": 15354,
+   "median": 16410,
    "max": 41225,
    "items": [
     {
@@ -108,10 +108,10 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 10,
+   "count": 12,
    "min": 2200,
-   "median": 3400,
-   "max": 14300,
+   "median": 3755,
+   "max": 30000,
    "items": [
     {
      "title": "バカボンド 1巻～37巻 井上雄彦 -送料無料 コミックセット-",
@@ -121,16 +121,16 @@
      "used": true
     },
     {
-     "title": "名前のない病気 宮川サトシ 1巻〜4巻 全巻セット",
-     "price": 2700,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/w1254595811",
+     "title": "全巻初版 全巻帯付 全巻セット ザ・ファブル the second contact",
+     "price": 2250,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/1254353203",
      "shop": "",
      "used": true
     },
     {
-     "title": "H2 全巻セット あだち充 送料込み 少年サンデーコミックス",
-     "price": 2900,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/b1253851268",
+     "title": "鬼滅の刃 1巻～23巻+10冊 吾峠呼世晴 ジャンプコミックス -送料無料 コミックセット-",
+     "price": 2750,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/m1253980507",
      "shop": "",
      "used": true
     }
@@ -140,29 +140,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 17,
-   "min": 2500,
-   "median": 4500,
-   "max": 10000,
+   "count": 14,
+   "min": 2300,
+   "median": 3650,
+   "max": 7000,
    "items": [
     {
-     "title": "ニセコイ 全巻セット 1～25巻",
+     "title": "美品★爆弾 BAKUDAN 全5巻★完結全巻セット／さの隆",
+     "price": 2300,
+     "url": "https://jp.mercari.com/item/m65158359891",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "東京喰種 トーキョーグール 1〜14巻セット 石田スイ",
+     "price": 2390,
+     "url": "https://jp.mercari.com/item/m27981397312",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "圧勝 全巻完結セット 13巻セット 漫画 小虎 小学館",
      "price": 2500,
-     "url": "https://jp.mercari.com/item/m37796010759",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "東京喰種 トーキョーグール 全巻セット 1-14巻＋zakki アニメ資料集",
-     "price": 3299,
-     "url": "https://jp.mercari.com/item/m89575201478",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "俺たちのフィールド 全巻セット",
-     "price": 3500,
-     "url": "https://jp.mercari.com/item/m96066506519",
+     "url": "https://jp.mercari.com/item/m54505005276",
      "shop": "メルカリ",
      "used": true
     }
@@ -174,18 +174,18 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "あひるの空 コミック 1-50巻セット（コミック） 全巻セット",
-  "median": 18127,
+  "median": 18655,
   "siteCount": 4,
-  "itemCount": 30
+  "itemCount": 31
  },
  "usedSummary": {
   "min": 2200,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
   "minTitle": "バカボンド 1巻～37巻 井上雄彦 -送料無料 コミックセット-",
-  "median": 3950,
+  "median": 3703,
   "siteCount": 2,
-  "itemCount": 27
+  "itemCount": 26
  },
  "history": [
   {
@@ -745,6 +745,21 @@
     "yodobashi": 24948,
     "yahoo_auction": 2200,
     "mercari": 2500
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "newMin": 4799,
+   "newMedian": 18655,
+   "usedMin": 2200,
+   "usedMedian": 3703,
+   "sites": {
+    "rakuten": 4799,
+    "yahoo_shopping": 5940,
+    "biccamera": 20900,
+    "yodobashi": 24948,
+    "yahoo_auction": 2200,
+    "mercari": 2300
    }
   }
  ]

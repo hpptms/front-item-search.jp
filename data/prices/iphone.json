@@ -1,73 +1,9 @@
 {
  "slug": "iphone",
  "term": "iPhone",
- "date": "2026-12-04",
- "capturedAt": "2026-12-03T20:10:06.805Z",
+ "date": "2026-12-05",
+ "capturedAt": "2026-12-04T20:10:07.107Z",
  "sites": [
-  {
-   "site": "yahoo_shopping",
-   "label": "Yahoo!ショッピング",
-   "used": false,
-   "count": 2,
-   "min": 16800,
-   "median": 88510,
-   "max": 160220,
-   "items": [
-    {
-     "title": "iPhone SE(第2世代) 64GB ホワイト 本体 MX9T2J/A SIMフリー",
-     "price": 16800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjm-mobile%2F4549995194487abt90.html",
-     "shop": "JM-Mobile",
-     "used": false
-    },
-    {
-     "title": "iPhone SE 3 第3世代 64GB Aランク スマホ 本体 SIMフリー ミッドナイト レッド スターライト 美品",
-     "price": 26800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnicosuma%2Fiphonese3-64-a.html",
-     "shop": "にこスマ",
-     "used": true
-    },
-    {
-     "title": "iPhone SE 3 第3世代 128GB Bランク スマホ 本体 SIMフリー ミッドナイト レッド スターライト 美品",
-     "price": 30800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnicosuma%2Fiphonese3-128-b.html",
-     "shop": "にこスマ",
-     "used": true
-    }
-   ]
-  },
-  {
-   "site": "rakuten",
-   "label": "楽天市場",
-   "used": false,
-   "count": 8,
-   "min": 17800,
-   "median": 54800,
-   "max": 161979,
-   "items": [
-    {
-     "title": "アップルApple iPhone SE（第2世代）64GB ホワイト 4.7インチ SIMフリー",
-     "price": 17800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fchisaya%2Fse2-64gb-white%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fchisaya%2Fi%2F10003392%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "Select Opus",
-     "used": false
-    },
-    {
-     "title": "最大3000円オフクーポン iPhone SE 第3世代 2022 SE3 A2782 64GB 128GB スマホ スマートフォン SE3 本体 SIMフリー ミッドナイト レッド スターライト docomo au softbank 美品",
-     "price": 19800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnicosuma-store%2Fiphonese3-128-a%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnicosuma-store%2Fi%2F10000109%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "にこスマ",
-     "used": true
-    },
-    {
-     "title": "iPhone SE 3 第3世代 スマホ 本体 SIMフリー 64GB / 128GB / 256GB スターライト / ミッドナイト / レッド A2782",
-     "price": 19800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flikewize-japan%2Fiphonese3%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flikewize-japan%2Fi%2F10000073%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "Likewize Japan 楽天市場店",
-     "used": false
-    }
-   ]
-  },
   {
    "site": "sofmap",
    "label": "ソフマップ",
@@ -101,33 +37,65 @@
    ]
   },
   {
-   "site": "mercari",
-   "label": "メルカリ",
-   "used": true,
+   "site": "yahoo_shopping",
+   "label": "Yahoo!ショッピング",
+   "used": false,
    "count": 9,
-   "min": 18000,
-   "median": 26500,
-   "max": 71000,
+   "min": 26800,
+   "median": 50000,
+   "max": 144800,
    "items": [
     {
-     "title": "Apple iPhone 12 本体 ホワイト",
-     "price": 18000,
-     "url": "https://jp.mercari.com/item/m59423096394",
-     "shop": "メルカリ",
+     "title": "iPhone SE 3 第3世代 64GB Aランク スマホ 本体 SIMフリー ミッドナイト レッド スターライト 美品",
+     "price": 26800,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnicosuma%2Fiphonese3-64-a.html",
+     "shop": "にこスマ",
      "used": true
     },
     {
-     "title": "Apple iPhone12 ホワイト64G本体 SIMフリー",
+     "title": "iPhone SE 3 第3世代 128GB Bランク スマホ 本体 SIMフリー ミッドナイト レッド スターライト 美品",
+     "price": 30800,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnicosuma%2Fiphonese3-128-b.html",
+     "shop": "にこスマ",
+     "used": true
+    },
+    {
+     "title": "iPhone SE 3 第3世代 128GB Aランク スマホ 本体 SIMフリー ミッドナイト レッド スターライト 美品",
+     "price": 34800,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnicosuma%2Fiphonese3-128-a.html",
+     "shop": "にこスマ",
+     "used": true
+    }
+   ]
+  },
+  {
+   "site": "rakuten",
+   "label": "楽天市場",
+   "used": false,
+   "count": 7,
+   "min": 41800,
+   "median": 133400,
+   "max": 255900,
+   "items": [
+    {
+     "title": "SIMフリー iPhoneSE 第3世代 SE3 スターライト 64GB [Aランク] Apple アップル iPhone アイフォン ホワイト 白 本体 白ロム",
+     "price": 18700,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fecomo123%2F10010914310641002421d%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fecomo123%2Fi%2F10066298%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "ゴールドモバイル",
+     "used": true
+    },
+    {
+     "title": "iPhone SE3 第3世代 Cランク SIMフリー 中古 本体 スマホ スマートフォン 64GB 128GB 256GB ミッドナイト スターライト レッド",
+     "price": 19780,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fphonsul%2Fiphonese3-64-c%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fphonsul%2Fi%2F10001336%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "フォンサル 楽天市場店",
+     "used": true
+    },
+    {
+     "title": "最大8000円オフクーポン iPhone SE 第3世代 2022 SE3 A2782 64GB 128GB スマホ スマートフォン SE3 本体 SIMフリー ミッドナイト レッド スターライト docomo au softbank 美品",
      "price": 19800,
-     "url": "https://jp.mercari.com/item/m77772534031",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "Apple iPhone 12 128GBホワイト 本体",
-     "price": 20500,
-     "url": "https://jp.mercari.com/item/m26177491034",
-     "shop": "メルカリ",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnicosuma-store%2Fiphonese3-128-a%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnicosuma-store%2Fi%2F10000109%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "にこスマ",
      "used": true
     }
    ]
@@ -136,45 +104,84 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 2,
-   "min": 25000,
-   "median": 67500,
-   "max": 110000,
+   "count": 4,
+   "min": 15000,
+   "median": 16650,
+   "max": 19500,
    "items": [
     {
-     "title": "iPhone 12 Pro Max 128GB パシフィックブルー SIMフリー",
-     "price": 25000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/j1254743563",
+     "title": "Apple iPhone 12mini ブルー 64GB 本体 SIMフリー",
+     "price": 15000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/e1254536495",
      "shop": "",
      "used": true
     },
     {
-     "title": "Apple iPhone17 SIMフリー 256GB",
-     "price": 110000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/g1254782359",
+     "title": "iPhone15 SIMフリー 128GB 初期化済み ブルー",
+     "price": 15500,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/g1254566880",
      "shop": "",
+     "used": true
+    },
+    {
+     "title": "■中古■iphone12本体■ブラック■64GB■SIMフリー■箱/付属品/オマケあり■iOS27.2.1■",
+     "price": 17800,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/d1251783393",
+     "shop": "",
+     "used": true
+    }
+   ]
+  },
+  {
+   "site": "mercari",
+   "label": "メルカリ",
+   "used": true,
+   "count": 11,
+   "min": 18800,
+   "median": 38000,
+   "max": 140000,
+   "items": [
+    {
+     "title": "iPhone 12 128GB 本体 SIMフリー",
+     "price": 18800,
+     "url": "https://jp.mercari.com/item/m54267854032",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "iPhone 11 64GB ホワイト 本体",
+     "price": 22000,
+     "url": "https://jp.mercari.com/item/m63301008653",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "Apple iPhone 13 本体",
+     "price": 27000,
+     "url": "https://jp.mercari.com/item/m49936295682",
+     "shop": "メルカリ",
      "used": true
     }
    ]
   }
  ],
  "newSummary": {
-  "min": 16800,
-  "minSite": "yahoo_shopping",
-  "minLabel": "Yahoo!ショッピング",
-  "minTitle": "iPhone SE(第2世代) 64GB ホワイト 本体 MX9T2J/A SIMフリー",
-  "median": 54800,
-  "siteCount": 3,
-  "itemCount": 14
+  "min": 25990,
+  "minSite": "sofmap",
+  "minLabel": "ソフマップ",
+  "minTitle": "Apple(アップル) iPhoneX 256GB シルバー MQC22J／A SIMフリー",
+  "median": 89346,
+  "siteCount": 2,
+  "itemCount": 11
  },
  "usedSummary": {
-  "min": 18000,
-  "minSite": "mercari",
-  "minLabel": "メルカリ",
-  "minTitle": "Apple iPhone 12 本体 ホワイト",
-  "median": 39400,
+  "min": 15000,
+  "minSite": "yahoo_auction",
+  "minLabel": "Yahoo!オークション",
+  "minTitle": "Apple iPhone 12mini ブルー 64GB 本体 SIMフリー",
+  "median": 28895,
   "siteCount": 4,
-  "itemCount": 23
+  "itemCount": 28
  },
  "history": [
   {
@@ -709,6 +716,20 @@
     "sofmap": 25990,
     "mercari": 18000,
     "yahoo_auction": 25000
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "newMin": 25990,
+   "newMedian": 89346,
+   "usedMin": 15000,
+   "usedMedian": 28895,
+   "sites": {
+    "sofmap": 25990,
+    "yahoo_shopping": 26800,
+    "rakuten": 41800,
+    "yahoo_auction": 15000,
+    "mercari": 18800
    }
   }
  ]
