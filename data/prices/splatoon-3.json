@@ -1,17 +1,17 @@
 {
  "slug": "splatoon-3",
  "term": "スプラトゥーン3",
- "date": "2026-12-05",
- "capturedAt": "2026-12-04T20:10:07.107Z",
+ "date": "2026-12-06",
+ "capturedAt": "2026-12-05T20:10:06.175Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 12,
+   "count": 10,
    "min": 4970,
    "median": 5875,
-   "max": 13600,
+   "max": 6198,
    "items": [
     {
      "title": "Switch スプラトゥーン3 (ニンテンドースイッチ)",
@@ -28,10 +28,10 @@
      "used": false
     },
     {
-     "title": "スプラトゥーン3 Nintendo Switch ゲームソフト 任天堂 ニンテンドー",
-     "price": 4980,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcenterwave%2F11263%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcenterwave%2Fi%2F10001685%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "ゲームキャンプ 楽天市場店",
+     "title": "スプラトゥーン3／NintendoSwitch",
+     "price": 5203,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbookoffonline%2F0019877475%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbookoffonline%2Fi%2F15969800%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "ブックオフ 楽天市場店",
      "used": false
     }
    ]
@@ -58,9 +58,9 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 9,
-   "min": 5849,
-   "median": 6140,
+   "count": 4,
+   "min": 5950,
+   "median": 6190,
    "max": 12800,
    "items": [
     {
@@ -78,10 +78,10 @@
      "used": true
     },
     {
-     "title": "Nintendo Switch ニンテンドー スイッチ ソフト スプラトゥーン3[ラッピング不可] R-LOGI",
-     "price": 5849,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokuteikiya%2F4902370550337.html",
-     "shop": "測定の森Yahoo!ショッピング店",
+     "title": "任天堂 (Switch)スプラトゥーン3スプラトゥーン3 返品種別B",
+     "price": 5950,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4902370550337-54-40560.html",
+     "shop": "Joshin web",
      "used": false
     }
    ]
@@ -115,29 +115,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 10,
-   "min": 3000,
-   "median": 3190,
-   "max": 4199,
+   "count": 13,
+   "min": 2500,
+   "median": 3000,
+   "max": 4200,
    "items": [
     {
-     "title": "Nintendo Switch ソフト スプラトゥーン3 パッケージ版",
-     "price": 3000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/h1254911845",
+     "title": "Nintendo Switch Proコントローラー スプラトゥーン3エディション",
+     "price": 2500,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/m1255042585",
      "shop": "",
      "used": true
     },
     {
-     "title": "スイッチソフト◆任天堂 スイッチ ソフトのみ Nintendo Switch 動作確認済 中古品●Z2177■",
-     "price": 3000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/h1254884963",
+     "title": "中古品 ゲーム Nintendo switch ニンテンドースイッチ ソフト スプラトゥーン3 箱付き",
+     "price": 2530,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/e1254903976",
      "shop": "",
      "used": true
     },
     {
-     "title": "GN60 Nintendo Switch スプラトゥーン3 ソフトのみ",
-     "price": 3100,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/s1254899998",
+     "title": "Switch スプラトゥーン3 ゲームソフト スイッチ 1A0008-076hm/F8",
+     "price": 2860,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/n1254898203",
      "shop": "",
      "used": true
     }
@@ -147,29 +147,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 14,
-   "min": 3333,
-   "median": 4075,
-   "max": 5280,
+   "count": 15,
+   "min": 3599,
+   "median": 4000,
+   "max": 4900,
    "items": [
     {
-     "title": "Nintendo Switch スプラトゥーン3",
-     "price": 3333,
-     "url": "https://jp.mercari.com/item/m82707571439",
+     "title": "Switch スプラトゥーン3",
+     "price": 3599,
+     "url": "https://jp.mercari.com/item/m90509789530",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Nintendo Switch スプラトゥーン3 ソフト パッケージなし",
-     "price": 3500,
-     "url": "https://jp.mercari.com/item/m85598678449",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "Switch スプラトゥーン3 動作確認済",
+     "title": "Nintendo Switch スプラトゥーン3 ソフト",
      "price": 3700,
-     "url": "https://jp.mercari.com/item/m92026604974",
+     "url": "https://jp.mercari.com/item/m29566631406",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "Nintendo Switch スプラトゥーン3",
+     "price": 3900,
+     "url": "https://jp.mercari.com/item/m77078695440",
      "shop": "メルカリ",
      "used": true
     }
@@ -181,18 +181,18 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "Switch スプラトゥーン3 (ニンテンドースイッチ)",
-  "median": 6008,
+  "median": 6033,
   "siteCount": 4,
-  "itemCount": 24
+  "itemCount": 17
  },
  "usedSummary": {
-  "min": 3000,
+  "min": 2500,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "Nintendo Switch ソフト スプラトゥーン3 パッケージ版",
-  "median": 4075,
+  "minTitle": "Nintendo Switch Proコントローラー スプラトゥーン3エディション",
+  "median": 4000,
   "siteCount": 3,
-  "itemCount": 26
+  "itemCount": 30
  },
  "history": [
   {
@@ -820,6 +820,21 @@
     "yodobashi": 5980,
     "yahoo_auction": 3000,
     "mercari": 3333
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "newMin": 4970,
+   "newMedian": 6033,
+   "usedMin": 2500,
+   "usedMedian": 4000,
+   "sites": {
+    "rakuten": 4970,
+    "joshin": 5780,
+    "yahoo_shopping": 5950,
+    "yodobashi": 5980,
+    "yahoo_auction": 2500,
+    "mercari": 3599
    }
   }
  ]

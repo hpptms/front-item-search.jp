@@ -1,16 +1,16 @@
 {
  "slug": "gaming-monitor",
  "term": "ゲーミングモニター",
- "date": "2026-12-05",
- "capturedAt": "2026-12-04T20:10:07.107Z",
+ "date": "2026-12-06",
+ "capturedAt": "2026-12-05T20:10:06.175Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 19,
+   "count": 20,
    "min": 11990,
-   "median": 18480,
+   "median": 26586,
    "max": 220000,
    "items": [
     {
@@ -40,10 +40,10 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 19,
+   "count": 20,
    "min": 14270,
-   "median": 27800,
-   "max": 64800,
+   "median": 28300,
+   "max": 68209,
    "items": [
     {
      "title": "JAPANNEXT 23.8インチ IPSパネル搭載 144Hz/0.5ms(MPRT)対応 フルHD解像度 ゲーミングモニター JN-Ei238G144F ジャパンネクスト",
@@ -61,7 +61,7 @@
     },
     {
      "title": "ゲーミングモニター JAPANNEXT 23.8インチ IPSパネル搭載 180Hz対応 フルHD(1920x1080)解像度 JN-Ei238G180F 2年保証 ジャパンネクスト ECサイト限定",
-     "price": 15813,
+     "price": 17570,
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjapannext%2F4589511170045.html",
      "shop": "JAPANNEXTオンラインストア",
      "used": false
@@ -74,8 +74,8 @@
    "used": false,
    "count": 19,
    "min": 14300,
-   "median": 27800,
-   "max": 149800,
+   "median": 25200,
+   "max": 94740,
    "items": [
     {
      "title": "液晶モニター/ASUS Eye Care/24.5型/フルHD（1920×1080）/IPSパネル/ノングレア/120Hz/1ms（MPRT）/HDMI×1 VGA×1/スピーカー内蔵/国内正規品 VA259HGA",
@@ -96,6 +96,38 @@
      "price": 15980,
      "url": "https://www.yodobashi.com/product/100000001009352113/",
      "shop": "",
+     "used": false
+    }
+   ]
+  },
+  {
+   "site": "sofmap",
+   "label": "ソフマップ",
+   "used": false,
+   "count": 20,
+   "min": 16770,
+   "median": 35946,
+   "max": 217800,
+   "items": [
+    {
+     "title": "JAPANNEXT JN-IPS238G200F2 ゲーミングモニター ［23.8型 /フルHD(1920×1080) /ワイド /200Hz］ JNIPS238G200F2",
+     "price": 16770,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F4589511172353%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13136886%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "ソフマップ楽天市場店",
+     "used": false
+    },
+    {
+     "title": "BenQ(ベンキュー) EX251 ゲーミングモニター MOBIUZ ［24.5型 /フルHD(1920×1080) /ワイド /220Hz］ EX251",
+     "price": 22000,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F4544438016708%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13116687%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "ソフマップ楽天市場店",
+     "used": false
+    },
+    {
+     "title": "ASUS(エイスース) VG249QM5A ゲーミングモニター TUF Gaming ブラック ［23.8型 /フルHD(1920×1080) /ワイド /240Hz］ VG249QM5A",
+     "price": 23800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F4711387942864%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13138551%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "ソフマップ楽天市場店",
      "used": false
     }
    ]
@@ -165,38 +197,6 @@
    ]
   },
   {
-   "site": "sofmap",
-   "label": "ソフマップ",
-   "used": false,
-   "count": 20,
-   "min": 18980,
-   "median": 37800,
-   "max": 217800,
-   "items": [
-    {
-     "title": "JAPANNEXT JN-IPS238G200F2 ゲーミングモニター ［23.8型 /フルHD(1920×1080) /ワイド /200Hz］ JNIPS238G200F2",
-     "price": 18980,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F4589511172353%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13136886%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "ソフマップ楽天市場店",
-     "used": false
-    },
-    {
-     "title": "BenQ(ベンキュー) EX251 ゲーミングモニター MOBIUZ ［24.5型 /フルHD(1920×1080) /ワイド /220Hz］ EX251",
-     "price": 22000,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F4544438016708%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13116687%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "ソフマップ楽天市場店",
-     "used": false
-    },
-    {
-     "title": "ASUS(エイスース) VG249QM5A ゲーミングモニター TUF Gaming ブラック ［23.8型 /フルHD(1920×1080) /ワイド /240Hz］ VG249QM5A",
-     "price": 23800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F4711387942864%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13138551%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "ソフマップ楽天市場店",
-     "used": false
-    }
-   ]
-  },
-  {
    "site": "edion",
    "label": "エディオン",
    "used": false,
@@ -232,29 +232,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 10,
+   "count": 11,
    "min": 8000,
-   "median": 10250,
-   "max": 13800,
+   "median": 9800,
+   "max": 12800,
    "items": [
     {
-     "title": "ゲーミングモニター KTC 32インチ WQHD 100Hz",
+     "title": "JAPANNEXT 23.8インチ ゲーミングモニター",
      "price": 8000,
-     "url": "https://jp.mercari.com/item/m75654627014",
+     "url": "https://jp.mercari.com/item/m27873301491",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "ASUS ゲーミングモニター VG258QR-J 本体",
-     "price": 9000,
-     "url": "https://jp.mercari.com/item/m46308191648",
+     "title": "GigaCrysta ゲーミングモニター LCD-GC242HXB 値下げ中",
+     "price": 8500,
+     "url": "https://jp.mercari.com/item/m22535309108",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "XG2705 27型 IPS 144Hz&1ms ゲーミングモニター①",
-     "price": 9500,
-     "url": "https://jp.mercari.com/item/m14456368245",
+     "title": "ASUS ゲーミングモニター VG245 24インチ 75Hz 0.6ms",
+     "price": 8500,
+     "url": "https://jp.mercari.com/item/m23121382331",
      "shop": "メルカリ",
      "used": true
     }
@@ -264,29 +264,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 10,
-   "min": 8580,
-   "median": 12000,
-   "max": 17800,
+   "count": 12,
+   "min": 8000,
+   "median": 9990,
+   "max": 19800,
    "items": [
     {
-     "title": "在庫処分・未開封品 INNOCN ゲーミングモニター 24.5インチ 200Hz IPS 1ms(GTG) フルHD 非光沢 25G2G/B0DNKC8HXP-2210027",
-     "price": 8580,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/s1254632209",
+     "title": "在庫処分・極美品・動作保証品 INNOCN ゲーミングモニター 24.5インチ 200Hz IPS 1ms(GTG) フルHD 非光沢 25G2G/B0DNKC8HXP-2210217",
+     "price": 8000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/g1255013041",
      "shop": "",
      "used": true
     },
     {
-     "title": "FYHXele 27インチ ゲーミングモニター WQHD 2560×1440 180Hz IPSパネル FY27QHM2-2210112",
-     "price": 8800,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/e1254759105",
+     "title": "極美品・動作保証品 KOORUI ゲーミングモニター 23.8インチ 200Hz フルHD モニター IPSパネル G2411P MG24H3F/2210202",
+     "price": 8000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/j1255023155",
      "shop": "",
      "used": true
     },
     {
-     "title": "在庫処分・極美品・動作保証品 KOORUI ゲーミングモニター PCモニター 27インチ 湾曲 フルHD/180Hz 27E6CA MG27A12F-2210026",
+     "title": "在庫処分・極美品・動作保証品 KOORUI ゲーミングモニター PCモニター 27インチ 湾曲 フルHD/180Hz 27E6CA MG27A12F-2210218",
      "price": 9000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/b1254609837",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/1255000339",
      "shop": "",
      "used": true
     }
@@ -298,18 +298,18 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "黒/白 モニター 21.5 / 23.8 / 24.5 / 27型 240Hz/200Hz /180Hz/165Hz/100Hz ゲーミングモニター 1ms応答 pcモニター パソコン モニター 非光沢 スピーカー内蔵 HDR/Freesy",
-  "median": 37800,
+  "median": 35946,
   "siteCount": 7,
-  "itemCount": 123
+  "itemCount": 125
  },
  "usedSummary": {
   "min": 8000,
   "minSite": "mercari",
   "minLabel": "メルカリ",
-  "minTitle": "ゲーミングモニター KTC 32インチ WQHD 100Hz",
-  "median": 11125,
+  "minTitle": "JAPANNEXT 23.8インチ ゲーミングモニター",
+  "median": 9895,
   "siteCount": 2,
-  "itemCount": 20
+  "itemCount": 23
  },
  "history": [
   {
@@ -1027,6 +1027,24 @@
     "edion": 27280,
     "mercari": 8000,
     "yahoo_auction": 8580
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "newMin": 11990,
+   "newMedian": 35946,
+   "usedMin": 8000,
+   "usedMedian": 9895,
+   "sites": {
+    "rakuten": 11990,
+    "yahoo_shopping": 14270,
+    "yodobashi": 14300,
+    "sofmap": 16770,
+    "biccamera": 17980,
+    "joshin": 18867,
+    "edion": 27280,
+    "mercari": 8000,
+    "yahoo_auction": 8000
    }
   }
  ]

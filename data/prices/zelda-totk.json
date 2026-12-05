@@ -1,17 +1,17 @@
 {
  "slug": "zelda-totk",
  "term": "ゼルダの伝説 ティアーズ オブ ザ キングダム",
- "date": "2026-12-05",
- "capturedAt": "2026-12-04T20:10:07.107Z",
+ "date": "2026-12-06",
+ "capturedAt": "2026-12-05T20:10:06.175Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 19,
+   "count": 18,
    "min": 4730,
-   "median": 7100,
-   "max": 8100,
+   "median": 7717,
+   "max": 8179,
    "items": [
     {
      "title": "Nintendo Switchソフト ゼルダの伝説 ティアーズ オブ ザ キングダム",
@@ -40,9 +40,9 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 12,
+   "count": 11,
    "min": 4980,
-   "median": 7931,
+   "median": 7979,
    "max": 8470,
    "items": [
     {
@@ -60,10 +60,10 @@
      "used": false
     },
     {
-     "title": "Switch2／ゼルダの伝説 ティアーズ オブ ザ キングダム Nintendo Switch2 Edition",
-     "price": 7343,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnetoff%2F0014080328.html",
-     "shop": "ネットオフ ヤフー店",
+     "title": "任天堂 Nintendo Switchゲームソフト ゼルダの伝説 Tears of the Kingdom（ティアーズ オブ ザ キングダム） HAC-P-AXN7A",
+     "price": 7520,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4902370550979.html",
+     "shop": "コジマYahoo!店",
      "used": false
     }
    ]
@@ -89,31 +89,6 @@
      "price": 7810,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4902370553321-54-73632-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F14526065%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "Joshin web 家電とPCの大型専門店",
-     "used": false
-    }
-   ]
-  },
-  {
-   "site": "edion",
-   "label": "エディオン",
-   "used": false,
-   "count": 2,
-   "min": 6910,
-   "median": 7370,
-   "max": 7830,
-   "items": [
-    {
-     "title": "任天堂 ゼルダの伝説 ティアーズ オブ ザ キングダム HACPAXN7A [HACPAXN7A]",
-     "price": 6910,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4902370550979%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10809488%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "エディオン 楽天市場店",
-     "used": false
-    },
-    {
-     "title": "任天堂 ゼルダの伝説 ティアーズ オブ ザ キングダム Nintendo Switch 2 Edition NXSPAXN7B [NXSPAXN7B]",
-     "price": 7830,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4902370553321%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10873003%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "エディオン 楽天市場店",
      "used": false
     }
    ]
@@ -172,29 +147,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 11,
+   "count": 17,
    "min": 2860,
-   "median": 3600,
-   "max": 4500,
+   "median": 3080,
+   "max": 5480,
    "items": [
     {
      "title": "★中古★Nintendo Switchソフト ゼルダの伝説 ティアーズ オブ ザ キングダム (ティアキン)★",
      "price": 2860,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/u1254489961",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/n1254414771",
      "shop": "",
      "used": true
     },
     {
      "title": "★中古★Nintendo Switchソフト ゼルダの伝説 ティアーズ オブ ザ キングダム (ティアキン)★",
      "price": 2860,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/p1254408143",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/n1254408149",
      "shop": "",
      "used": true
     },
     {
-     "title": "Switch ゼルダの伝説 ティアーズ オブ ザ キングダム ゲームソフト ニンテンドースイッチ 1A0025-095hm/F8",
-     "price": 2970,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/v1254763822",
+     "title": "★中古★Nintendo Switchソフト ゼルダの伝説 ティアーズ オブ ザ キングダム (ティアキン)★",
+     "price": 2871,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/s1254622437",
      "shop": "",
      "used": true
     }
@@ -204,29 +179,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 7,
-   "min": 4000,
-   "median": 4300,
-   "max": 4500,
+   "count": 13,
+   "min": 3800,
+   "median": 4500,
+   "max": 6700,
    "items": [
     {
+     "title": "ゼルダの伝説 ティアーズ オブ ザ キングダム Switch ソフトのみ",
+     "price": 3800,
+     "url": "https://jp.mercari.com/item/m86795748892",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
      "title": "ゼルダの伝説 ティアーズ オブ ザ キングダム Switch",
+     "price": 3999,
+     "url": "https://jp.mercari.com/item/m19571427532",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "ゼルダの伝説 ティアーズ オブ ザ キングダム Switch ソフト",
      "price": 4000,
-     "url": "https://jp.mercari.com/item/m97500536975",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "ゼルダの伝説 ティアーズ オブ ザ キングダム Switch ソフト",
-     "price": 4100,
      "url": "https://jp.mercari.com/item/m16672409565",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "ゼルダの伝説 ティアーズ オブ ザ キングダム Switch ソフト",
-     "price": 4200,
-     "url": "https://jp.mercari.com/item/m84664553522",
      "shop": "メルカリ",
      "used": true
     }
@@ -238,18 +213,18 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "Nintendo Switchソフト ゼルダの伝説 ティアーズ オブ ザ キングダム",
-  "median": 7651,
-  "siteCount": 6,
-  "itemCount": 40
+  "median": 7979,
+  "siteCount": 5,
+  "itemCount": 36
  },
  "usedSummary": {
   "min": 2860,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
   "minTitle": "★中古★Nintendo Switchソフト ゼルダの伝説 ティアーズ オブ ザ キングダム (ティアキン)★",
-  "median": 3950,
+  "median": 3790,
   "siteCount": 2,
-  "itemCount": 18
+  "itemCount": 30
  },
  "history": [
   {
@@ -913,6 +888,22 @@
     "biccamera": 8470,
     "yahoo_auction": 2860,
     "mercari": 4000
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "newMin": 4730,
+   "newMedian": 7979,
+   "usedMin": 2860,
+   "usedMedian": 3790,
+   "sites": {
+    "rakuten": 4730,
+    "yahoo_shopping": 4980,
+    "joshin": 6890,
+    "yodobashi": 7290,
+    "biccamera": 8470,
+    "yahoo_auction": 2860,
+    "mercari": 3800
    }
   }
  ]

@@ -1,8 +1,8 @@
 {
  "slug": "pokemon-sv",
  "term": "ポケモン スカーレット・バイオレット",
- "date": "2026-12-05",
- "capturedAt": "2026-12-04T20:10:07.107Z",
+ "date": "2026-12-06",
+ "capturedAt": "2026-12-05T20:10:06.175Z",
  "sites": [
   {
    "site": "yodobashi",
@@ -76,29 +76,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 6,
+   "count": 3,
    "min": 3719,
-   "median": 7083,
+   "median": 7199,
    "max": 8098,
    "items": [
     {
      "title": "ポケットモンスター スカーレット・バイオレット 追加コンテンツ ゼロの秘宝",
      "price": 3719,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z739235350",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z740097186",
      "shop": "",
      "used": true
     },
     {
-     "title": "多機能マクロコントローラー マイコン ポケットモンスター スカーレット バイオレット ポケモンSV",
-     "price": 4480,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z739336204",
+     "title": "2点 ポケットモンスター スカーレット、バイオレット",
+     "price": 7199,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z731032214",
      "shop": "",
      "used": true
     },
     {
-     "title": "2点 ポケットモンスター バイオレット、スカーレット",
-     "price": 7076,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z736565156",
+     "title": "ポケットモンスター バイオレット スカーレット Switch",
+     "price": 8098,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/l1253765610",
      "shop": "",
      "used": true
     }
@@ -137,9 +137,9 @@
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
   "minTitle": "ポケットモンスター スカーレット・バイオレット 追加コンテンツ ゼロの秘宝",
-  "median": 5542,
+  "median": 5600,
   "siteCount": 2,
-  "itemCount": 7
+  "itemCount": 4
  },
  "history": [
   {
@@ -688,6 +688,20 @@
    "newMedian": 5980,
    "usedMin": 3719,
    "usedMedian": 5542,
+   "sites": {
+    "yodobashi": 3460,
+    "rakuten": 3500,
+    "yahoo_shopping": 6052,
+    "yahoo_auction": 3719,
+    "mercari": 4000
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "newMin": 3460,
+   "newMedian": 5980,
+   "usedMin": 3719,
+   "usedMedian": 5600,
    "sites": {
     "yodobashi": 3460,
     "rakuten": 3500,
