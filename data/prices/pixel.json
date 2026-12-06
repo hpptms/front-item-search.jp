@@ -1,48 +1,16 @@
 {
  "slug": "pixel",
  "term": "Google Pixel",
- "date": "2026-12-06",
- "capturedAt": "2026-12-05T20:10:06.175Z",
+ "date": "2026-12-07",
+ "capturedAt": "2026-12-06T20:10:05.480Z",
  "sites": [
-  {
-   "site": "rakuten",
-   "label": "楽天市場",
-   "used": false,
-   "count": 12,
-   "min": 27800,
-   "median": 81240,
-   "max": 153200,
-   "items": [
-    {
-     "title": "Google Pixel 7a 128GB チャコール スノー シー コーラル docomo au SIMフリー G82U8",
-     "price": 27800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fworldmobile%2Fpixel-7a-abc%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fworldmobile%2Fi%2F10016601%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "WORLDMOBILE",
-     "used": false
-    },
-    {
-     "title": "最大8000円オフクーポン Google Pixel 7a 128GB 256GB スマホ スマートフォン 本体 SIMフリー docomo au softbank 美品 にこスマ認定整備済み品(リファービッシュ 整備済品) 白ロム",
-     "price": 29800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnicosuma-store%2Fpixel7a%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnicosuma-store%2Fi%2F10000296%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "にこスマ",
-     "used": true
-    },
-    {
-     "title": "最大8000円オフクーポン Google Pixel 6a 128GB SIMフリー 整備済み品 本体 中古",
-     "price": 29800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnicosuma-store%2Fgoogle-refurbish-pixel6a%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnicosuma-store%2Fi%2F10000426%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "にこスマ",
-     "used": true
-    }
-   ]
-  },
   {
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 11,
+   "count": 14,
    "min": 43000,
-   "median": 81800,
+   "median": 81514,
    "max": 124800,
    "items": [
     {
@@ -60,9 +28,41 @@
      "used": true
     },
     {
-     "title": "Google Pixel 7a 128GB Aランク スマホ 本体 SIMフリー 美品 にこスマ認定整備済み品(リファービッシュ 整備済品)",
-     "price": 31800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnicosuma%2Fpxl-7a-128-a.html",
+     "title": "Google Pixel 8a 128GB Bランク スマホ 本体 SIMフリー 美品 リファービッシュ 認定整備済品 整備済み品 白ロム",
+     "price": 40800,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnicosuma%2Fpixel8a-128-b.html",
+     "shop": "にこスマ",
+     "used": true
+    }
+   ]
+  },
+  {
+   "site": "rakuten",
+   "label": "楽天市場",
+   "used": false,
+   "count": 11,
+   "min": 71800,
+   "median": 80680,
+   "max": 153200,
+   "items": [
+    {
+     "title": "最大8000円オフクーポン Google Pixel 7a 128GB 256GB スマホ スマートフォン 本体 SIMフリー docomo au softbank 美品 にこスマ認定整備済み品(リファービッシュ 整備済品) 白ロム",
+     "price": 29800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnicosuma-store%2Fpixel7a%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnicosuma-store%2Fi%2F10000296%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "にこスマ",
+     "used": true
+    },
+    {
+     "title": "最大8000円オフクーポン Google Pixel 6a 128GB SIMフリー 整備済み品 本体 中古",
+     "price": 29800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnicosuma-store%2Fgoogle-refurbish-pixel6a%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnicosuma-store%2Fi%2F10000426%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "にこスマ",
+     "used": true
+    },
+    {
+     "title": "最大8000円オフクーポン Google Pixel 8a 128GB スマホ スマートフォン 本体 SIMフリー docomo au softbank 美品 にこスマ認定整備済み品(リファービッシュ 整備済品) 白ロム",
+     "price": 38800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnicosuma-store%2Fpixel8a%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnicosuma-store%2Fi%2F10000301%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "にこスマ",
      "used": true
     }
@@ -72,29 +72,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 12,
-   "min": 18800,
-   "median": 26900,
-   "max": 90000,
+   "count": 14,
+   "min": 15600,
+   "median": 31300,
+   "max": 56800,
    "items": [
     {
-     "title": "Google Pixel 6a スマートフォン 本体",
-     "price": 18800,
-     "url": "https://jp.mercari.com/item/m17731331348",
+     "title": "Google Pixel 6a 本体",
+     "price": 15600,
+     "url": "https://jp.mercari.com/item/m31191562696",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Google Pixel 6a グーグルピクセル6a本体",
-     "price": 19000,
-     "url": "https://jp.mercari.com/item/m61216723787",
+     "title": "google pixel 6a 本体（128G）",
+     "price": 17000,
+     "url": "https://jp.mercari.com/item/m76348959065",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Google Pixel 本体",
-     "price": 19000,
-     "url": "https://jp.mercari.com/item/m50571088396",
+     "title": "Google Pixel 6a 本体 白 美品",
+     "price": 18000,
+     "url": "https://jp.mercari.com/item/m91138940707",
      "shop": "メルカリ",
      "used": true
     }
@@ -104,22 +104,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 2,
-   "min": 20900,
-   "median": 26400,
-   "max": 31900,
+   "count": 5,
+   "min": 17600,
+   "median": 28000,
+   "max": 37800,
    "items": [
     {
-     "title": "■大人気【Google グーグルピクセル Pixel7 128GB 6.3インチスマートフォン au購入品 スマホ本体 Tensor G2搭載 デュアルカメラ】SH-23542",
-     "price": 20900,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/w1252718867",
+     "title": "★ ジャンク SoftBank Google Pixel 7a スノウ 128GB 1円 ! 1スタ !",
+     "price": 17600,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/j1254900945",
      "shop": "",
      "used": true
     },
     {
-     "title": "Google Pixel 8a 128GB Bay SIMフリー",
-     "price": 31900,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/k1254901317",
+     "title": "新品未使用 スマートフォン 本体 Google Pixel 3 XL Pixel 3 XL Google SIMフリー SIMフリー 赤ロム保証 128GB ホワイト",
+     "price": 20800,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/1254869620",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "Google Pixel 8a 128GB 国内版SIMフリー",
+     "price": 28000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/w1254284184",
      "shop": "",
      "used": true
     }
@@ -127,22 +134,22 @@
   }
  ],
  "newSummary": {
-  "min": 27800,
-  "minSite": "rakuten",
-  "minLabel": "楽天市場",
-  "minTitle": "Google Pixel 7a 128GB チャコール スノー シー コーラル docomo au SIMフリー G82U8",
-  "median": 81520,
+  "min": 43000,
+  "minSite": "yahoo_shopping",
+  "minLabel": "Yahoo!ショッピング",
+  "minTitle": "レビューで3,000円クーポン Google Pixel 8a 128GB Porcelain グレードA SIMフリー スマホ 本体 動作確認済み android",
+  "median": 81097,
   "siteCount": 2,
-  "itemCount": 23
+  "itemCount": 25
  },
  "usedSummary": {
-  "min": 18800,
+  "min": 15600,
   "minSite": "mercari",
   "minLabel": "メルカリ",
-  "minTitle": "Google Pixel 6a スマートフォン 本体",
-  "median": 31600,
+  "minTitle": "Google Pixel 6a 本体",
+  "median": 36050,
   "siteCount": 4,
-  "itemCount": 26
+  "itemCount": 31
  },
  "history": [
   {
@@ -672,6 +679,19 @@
     "yahoo_shopping": 43000,
     "mercari": 18800,
     "yahoo_auction": 20900
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "newMin": 43000,
+   "newMedian": 81097,
+   "usedMin": 15600,
+   "usedMedian": 36050,
+   "sites": {
+    "yahoo_shopping": 43000,
+    "rakuten": 71800,
+    "mercari": 15600,
+    "yahoo_auction": 17600
    }
   }
  ]

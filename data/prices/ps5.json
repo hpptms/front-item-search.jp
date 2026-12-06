@@ -1,8 +1,8 @@
 {
  "slug": "ps5",
  "term": "PS5",
- "date": "2026-12-06",
- "capturedAt": "2026-12-05T20:10:06.175Z",
+ "date": "2026-12-07",
+ "capturedAt": "2026-12-06T20:10:05.480Z",
  "sites": [
   {
    "site": "rakuten",
@@ -10,8 +10,8 @@
    "used": false,
    "count": 20,
    "min": 54480,
-   "median": 60350,
-   "max": 158980,
+   "median": 60400,
+   "max": 178000,
    "items": [
     {
      "title": "SONY PS5 プレイステーション5 デジタル・エディション 日本語専用 Console Language： Japanese only CFI-2200B01 825GB 本体 SIE 送料無料",
@@ -21,17 +21,17 @@
      "used": false
     },
     {
-     "title": "PlayStation5 デジタル・エディション 日本語専用 Console Language: Japanese only(PlayStation Store で使える『モンスターハンターワイルズ(スタンダードエディション)』ダウンロード",
-     "price": 55000,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18440637%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F21800394%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "楽天ブックス",
-     "used": false
-    },
-    {
      "title": "ソニー・インタラクティブエンタテインメント｜SIE PlayStation5 デジタル・エディション 日本語専用 Console Language: Japanese only CFI-2200B01",
      "price": 55000,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4948872417419%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15315331%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "楽天ビック(ビックカメラ×楽天)",
+     "used": false
+    },
+    {
+     "title": "PlayStation5 デジタル・エディション 日本語専用 Console Language: Japanese only(PlayStation Store で使える『モンスターハンターワイルズ(スタンダードエディション)』ダウンロード",
+     "price": 55000,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18440637%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F21800394%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "楽天ブックス",
      "used": false
     }
    ]
@@ -87,12 +87,30 @@
    ]
   },
   {
+   "site": "sofmap",
+   "label": "ソフマップ",
+   "used": false,
+   "count": 1,
+   "min": 55000,
+   "median": 55000,
+   "max": 55000,
+   "items": [
+    {
+     "title": "ソニー・インタラクティブエンタテインメント PlayStation5 デジタル・エディション 日本語専用 Console Language: Japanese only PS5_DEJapanese [CFI-2200B01][ゲーム機本体",
+     "price": 55000,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F4948872417419%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13146629%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "ソフマップ楽天市場店",
+     "used": false
+    }
+   ]
+  },
+  {
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 12,
+   "count": 10,
    "min": 58069,
-   "median": 61000,
+   "median": 60329,
    "max": 268780,
    "items": [
     {
@@ -122,29 +140,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 14,
-   "min": 44550,
-   "median": 51025,
-   "max": 100000,
+   "count": 17,
+   "min": 40000,
+   "median": 54000,
+   "max": 75900,
    "items": [
     {
-     "title": "展示品 PlayStation5 PlayStation5 デジタル・エディション 日本語専用",
-     "price": 44550,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/o1254323493",
+     "title": "PlayStation5 デジタルエディション 本体 CFI-1200B 825GB 動作確認/初期化済 ソニー PS5 プレステ5 ゲーム機 現状品 玩具",
+     "price": 40000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/f1254895554",
      "shop": "",
      "used": true
     },
     {
-     "title": "SONY PS5本体、PlayStation5 ディスクドライブ搭載モデル [CFI-1200A01]",
-     "price": 44550,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/n1254414527",
+     "title": "伊13949 SONY PlayStation5 PS5 デジタル・エディション 日本語専用 CFI-2200B01 本体 825GB 通電確認済み",
+     "price": 46000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/d1255023419",
      "shop": "",
      "used": true
     },
     {
-     "title": "SONY PS5本体、PlayStation5 ディスクドライブ搭載モデル [CFI-1200A01]",
-     "price": 47300,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/d1254428067",
+     "title": "SONY/ソニー Playstation5 PS5/プレイステーション5 デジタルエディション CFI-2200 B025/825GB ブラック 簡易動作確認済み /100",
+     "price": 46200,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/t1254910309",
      "shop": "",
      "used": true
     }
@@ -154,29 +172,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 17,
-   "min": 45000,
-   "median": 55000,
-   "max": 87800,
+   "count": 19,
+   "min": 41200,
+   "median": 54000,
+   "max": 64500,
    "items": [
     {
-     "title": "PlayStation 5 デジタル・エディション 本体",
-     "price": 45000,
-     "url": "https://jp.mercari.com/item/m40800070291",
+     "title": "SONY☆PS5 CFI-1000A",
+     "price": 41200,
+     "url": "https://jp.mercari.com/item/m41978200553",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "ps5 本体",
+     "price": 50000,
+     "url": "https://jp.mercari.com/item/m65391313690",
      "shop": "メルカリ",
      "used": true
     },
     {
      "title": "PlayStation 5 デジタル・エディション 本体",
-     "price": 47100,
-     "url": "https://jp.mercari.com/item/m85557114543",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "PlayStation 5 デジタル エディション 日本語専用",
-     "price": 49000,
-     "url": "https://jp.mercari.com/item/m65862927708",
+     "price": 50000,
+     "url": "https://jp.mercari.com/item/m99224563595",
      "shop": "メルカリ",
      "used": true
     }
@@ -188,18 +206,18 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "SONY PS5 プレイステーション5 デジタル・エディション 日本語専用 Console Language： Japanese only CFI-2200B01 825GB 本体 SIE 送料無料",
-  "median": 57675,
-  "siteCount": 4,
-  "itemCount": 36
+  "median": 55000,
+  "siteCount": 5,
+  "itemCount": 35
  },
  "usedSummary": {
-  "min": 44550,
+  "min": 40000,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "展示品 PlayStation5 PlayStation5 デジタル・エディション 日本語専用",
-  "median": 55000,
+  "minTitle": "PlayStation5 デジタルエディション 本体 CFI-1200B 825GB 動作確認/初期化済 ソニー PS5 プレステ5 ゲーム機 現状品 玩具",
+  "median": 54000,
   "siteCount": 3,
-  "itemCount": 32
+  "itemCount": 37
  },
  "history": [
   {
@@ -834,6 +852,22 @@
     "yahoo_shopping": 58069,
     "yahoo_auction": 44550,
     "mercari": 45000
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "newMin": 54480,
+   "newMedian": 55000,
+   "usedMin": 40000,
+   "usedMedian": 54000,
+   "sites": {
+    "rakuten": 54480,
+    "yodobashi": 55000,
+    "biccamera": 55000,
+    "sofmap": 55000,
+    "yahoo_shopping": 58069,
+    "yahoo_auction": 40000,
+    "mercari": 41200
    }
   }
  ]

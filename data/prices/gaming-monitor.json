@@ -1,8 +1,8 @@
 {
  "slug": "gaming-monitor",
  "term": "ゲーミングモニター",
- "date": "2026-12-06",
- "capturedAt": "2026-12-05T20:10:06.175Z",
+ "date": "2026-12-07",
+ "capturedAt": "2026-12-06T20:10:05.480Z",
  "sites": [
   {
    "site": "rakuten",
@@ -10,7 +10,7 @@
    "used": false,
    "count": 20,
    "min": 11990,
-   "median": 26586,
+   "median": 23146,
    "max": 220000,
    "items": [
     {
@@ -40,10 +40,10 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 20,
+   "count": 19,
    "min": 14270,
-   "median": 28300,
-   "max": 68209,
+   "median": 27800,
+   "max": 64800,
    "items": [
     {
      "title": "JAPANNEXT 23.8インチ IPSパネル搭載 144Hz/0.5ms(MPRT)対応 フルHD解像度 ゲーミングモニター JN-Ei238G144F ジャパンネクスト",
@@ -72,10 +72,10 @@
    "site": "yodobashi",
    "label": "ヨドバシ.com",
    "used": false,
-   "count": 19,
+   "count": 20,
    "min": 14300,
-   "median": 25200,
-   "max": 94740,
+   "median": 33390,
+   "max": 188800,
    "items": [
     {
      "title": "液晶モニター/ASUS Eye Care/24.5型/フルHD（1920×1080）/IPSパネル/ノングレア/120Hz/1ms（MPRT）/HDMI×1 VGA×1/スピーカー内蔵/国内正規品 VA259HGA",
@@ -106,7 +106,7 @@
    "used": false,
    "count": 20,
    "min": 16770,
-   "median": 35946,
+   "median": 42946,
    "max": 217800,
    "items": [
     {
@@ -232,10 +232,10 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 11,
+   "count": 10,
    "min": 8000,
-   "median": 9800,
-   "max": 12800,
+   "median": 10300,
+   "max": 18800,
    "items": [
     {
      "title": "JAPANNEXT 23.8インチ ゲーミングモニター",
@@ -245,16 +245,16 @@
      "used": true
     },
     {
-     "title": "GigaCrysta ゲーミングモニター LCD-GC242HXB 値下げ中",
-     "price": 8500,
-     "url": "https://jp.mercari.com/item/m22535309108",
+     "title": "AOC C24G1 ゲーミングモニター 24インチ 弯曲 144Hz",
+     "price": 8900,
+     "url": "https://jp.mercari.com/item/m47633264284",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "ASUS ゲーミングモニター VG245 24インチ 75Hz 0.6ms",
-     "price": 8500,
-     "url": "https://jp.mercari.com/item/m23121382331",
+     "title": "cocopar 24.5インチ FHD IPS 200Hz ゲーミングモニター",
+     "price": 8900,
+     "url": "https://jp.mercari.com/item/m90342640956",
      "shop": "メルカリ",
      "used": true
     }
@@ -264,29 +264,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 12,
-   "min": 8000,
-   "median": 9990,
-   "max": 19800,
+   "count": 13,
+   "min": 8500,
+   "median": 11800,
+   "max": 21000,
    "items": [
     {
-     "title": "在庫処分・極美品・動作保証品 INNOCN ゲーミングモニター 24.5インチ 200Hz IPS 1ms(GTG) フルHD 非光沢 25G2G/B0DNKC8HXP-2210217",
-     "price": 8000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/g1255013041",
+     "title": "極美品・動作保証品 cocopar モニター 24.5インチ HDMI DP ゲーミングモニター1080p 非光沢IPSパネル VESA対応 200Hz HG-245HW-2210094",
+     "price": 8500,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/w1254744713",
      "shop": "",
      "used": true
     },
     {
-     "title": "極美品・動作保証品 KOORUI ゲーミングモニター 23.8インチ 200Hz フルHD モニター IPSパネル G2411P MG24H3F/2210202",
-     "price": 8000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/j1255023155",
+     "title": "極美品・動作保証品 Acer ゲーミングモニター 23.8インチ VA フルHD 非光沢 180Hz KG241YP3bmipx/4515777568319-2210169",
+     "price": 9080,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/c1254990037",
      "shop": "",
      "used": true
     },
     {
-     "title": "在庫処分・極美品・動作保証品 KOORUI ゲーミングモニター PCモニター 27インチ 湾曲 フルHD/180Hz 27E6CA MG27A12F-2210218",
-     "price": 9000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/1255000339",
+     "title": "未使用品 UPERFECT M185E04 モバイルモニター 18.5インチ 120Hz ゲーミングモニター FHD 1920 x 1080 広色域 IPS液晶パネル 2210059",
+     "price": 9580,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/r1254655611",
      "shop": "",
      "used": true
     }
@@ -298,7 +298,7 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "黒/白 モニター 21.5 / 23.8 / 24.5 / 27型 240Hz/200Hz /180Hz/165Hz/100Hz ゲーミングモニター 1ms応答 pcモニター パソコン モニター 非光沢 スピーカー内蔵 HDR/Freesy",
-  "median": 35946,
+  "median": 40437,
   "siteCount": 7,
   "itemCount": 125
  },
@@ -307,7 +307,7 @@
   "minSite": "mercari",
   "minLabel": "メルカリ",
   "minTitle": "JAPANNEXT 23.8インチ ゲーミングモニター",
-  "median": 9895,
+  "median": 11050,
   "siteCount": 2,
   "itemCount": 23
  },
@@ -1045,6 +1045,24 @@
     "edion": 27280,
     "mercari": 8000,
     "yahoo_auction": 8000
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "newMin": 11990,
+   "newMedian": 40437,
+   "usedMin": 8000,
+   "usedMedian": 11050,
+   "sites": {
+    "rakuten": 11990,
+    "yahoo_shopping": 14270,
+    "yodobashi": 14300,
+    "sofmap": 16770,
+    "biccamera": 17980,
+    "joshin": 18867,
+    "edion": 27280,
+    "mercari": 8000,
+    "yahoo_auction": 8500
    }
   }
  ]

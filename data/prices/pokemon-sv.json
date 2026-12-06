@@ -1,8 +1,8 @@
 {
  "slug": "pokemon-sv",
  "term": "ポケモン スカーレット・バイオレット",
- "date": "2026-12-06",
- "capturedAt": "2026-12-05T20:10:06.175Z",
+ "date": "2026-12-07",
+ "capturedAt": "2026-12-06T20:10:05.480Z",
  "sites": [
   {
    "site": "yodobashi",
@@ -58,10 +58,10 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 1,
+   "count": 2,
    "min": 6052,
-   "median": 6052,
-   "max": 6052,
+   "median": 7226,
+   "max": 8400,
    "items": [
     {
      "title": "Game Soft (Nintendo Switch) / ポケットモンスター バイオレット 〔GAME〕",
@@ -69,6 +69,38 @@
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhmv%2F13158416.html",
      "shop": "HMV&BOOKS online Yahoo!店",
      "used": false
+    },
+    {
+     "title": "ポケットモンスター バイオレット -Switch",
+     "price": 8400,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fscarlet2021%2F20240203005543-01747.html",
+     "shop": "スカーレット2021",
+     "used": false
+    }
+   ]
+  },
+  {
+   "site": "mercari",
+   "label": "メルカリ",
+   "used": true,
+   "count": 2,
+   "min": 3350,
+   "median": 3675,
+   "max": 4000,
+   "items": [
+    {
+     "title": "ポケットモンスター スカーレット Nintendo Switch",
+     "price": 3350,
+     "url": "https://jp.mercari.com/item/m39456323112",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "ポケットモンスター スカーレット Nintendo Switch ソフト",
+     "price": 4000,
+     "url": "https://jp.mercari.com/item/m75776263773",
+     "shop": "メルカリ",
+     "used": true
     }
    ]
   },
@@ -77,47 +109,29 @@
    "label": "Yahoo!オークション",
    "used": true,
    "count": 3,
-   "min": 3719,
+   "min": 7000,
    "median": 7199,
-   "max": 8098,
+   "max": 14000,
    "items": [
     {
-     "title": "ポケットモンスター スカーレット・バイオレット 追加コンテンツ ゼロの秘宝",
-     "price": 3719,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z740097186",
+     "title": "Switch ポケットモンスター バイオレット スカーレット",
+     "price": 7000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z741100586",
      "shop": "",
      "used": true
     },
     {
      "title": "2点 ポケットモンスター スカーレット、バイオレット",
      "price": 7199,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z731032214",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z741223710",
      "shop": "",
      "used": true
     },
     {
-     "title": "ポケットモンスター バイオレット スカーレット Switch",
-     "price": 8098,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/l1253765610",
+     "title": "新品 ニンテンドースイッチ ジョイコン ポケットモンスター スカーレット バイオレット エディション 正規品",
+     "price": 14000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/v1238045409",
      "shop": "",
-     "used": true
-    }
-   ]
-  },
-  {
-   "site": "mercari",
-   "label": "メルカリ",
-   "used": true,
-   "count": 1,
-   "min": 4000,
-   "median": 4000,
-   "max": 4000,
-   "items": [
-    {
-     "title": "ポケットモンスター スカーレット Nintendo Switch ソフト",
-     "price": 4000,
-     "url": "https://jp.mercari.com/item/m75776263773",
-     "shop": "メルカリ",
      "used": true
     }
    ]
@@ -130,16 +144,16 @@
   "minTitle": "ポケットモンスター スカーレット・バイオレット ゼロの秘宝 [Nintendo Switchソフト ダウンロード版]",
   "median": 5980,
   "siteCount": 3,
-  "itemCount": 7
+  "itemCount": 8
  },
  "usedSummary": {
-  "min": 3719,
-  "minSite": "yahoo_auction",
-  "minLabel": "Yahoo!オークション",
-  "minTitle": "ポケットモンスター スカーレット・バイオレット 追加コンテンツ ゼロの秘宝",
-  "median": 5600,
+  "min": 3350,
+  "minSite": "mercari",
+  "minLabel": "メルカリ",
+  "minTitle": "ポケットモンスター スカーレット Nintendo Switch",
+  "median": 5437,
   "siteCount": 2,
-  "itemCount": 4
+  "itemCount": 5
  },
  "history": [
   {
@@ -708,6 +722,20 @@
     "yahoo_shopping": 6052,
     "yahoo_auction": 3719,
     "mercari": 4000
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "newMin": 3460,
+   "newMedian": 5980,
+   "usedMin": 3350,
+   "usedMedian": 5437,
+   "sites": {
+    "yodobashi": 3460,
+    "rakuten": 3500,
+    "yahoo_shopping": 6052,
+    "mercari": 3350,
+    "yahoo_auction": 7000
    }
   }
  ]

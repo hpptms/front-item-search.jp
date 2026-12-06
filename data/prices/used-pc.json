@@ -1,16 +1,16 @@
 {
  "slug": "used-pc",
  "term": "中古PC",
- "date": "2026-12-06",
- "capturedAt": "2026-12-05T20:10:06.175Z",
+ "date": "2026-12-07",
+ "capturedAt": "2026-12-06T20:10:05.480Z",
  "sites": [
   {
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 18,
+   "count": 17,
    "min": 13258,
-   "median": 27800,
+   "median": 29800,
    "max": 59840,
    "items": [
     {
@@ -28,10 +28,10 @@
      "used": true
     },
     {
-     "title": "爆買 ノートPC パソコン 中古PC Windows11 MSoffice2024 第11世代CPU可 高速SSD メモリ16GB可 無線 テンキ可 カメラ可 HDMI 中古パソコン 大手メーカー 店長厳選",
-     "price": 13590,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-stp%2F003.html",
-     "shop": "パソコン専門店PCーSTP",
+     "title": "ノートパソコン 中古 Win11 第11世代CPU Corei7可 最大新品メモリ16GB 安心の大手メーカー Office搭載 中古ノートパソコン MS Office2024 HDMI 中古パソコン",
+     "price": 13800,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-m%2Fnec-vd-9-4-120-10-2010.html",
+     "shop": "パソコン専門店PC-M",
      "used": true
     }
    ]
@@ -40,18 +40,11 @@
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 1,
-   "min": 32800,
-   "median": 32800,
-   "max": 32800,
+   "count": 15,
+   "min": 19800,
+   "median": 39820,
+   "max": 92800,
    "items": [
-    {
-     "title": "初期設定済み｜充実機能 ノートパソコン 中古 第七世代/八世代Core i5 アウトレット 最大メモリ32GB 新品SSD2TB 大画面15.6型液晶 HDMI付き 中古パソコン オフィス付き MicrosoftOffice2024可 Wi",
-     "price": 19800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpc-eco2000%2F20213150%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpc-eco2000%2Fi%2F10000086%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "パソコン専門店pc-eco",
-     "used": true
-    },
     {
      "title": "ノートパソコン 15.6インチ SSD512GB メモリ16GB Celeron 第10世代 Microsoft Office付き Windows11 富士通 Lifebook A5510 ノートパソコン 中古 PC パソコン 中古ノート ",
      "price": 19800,
@@ -60,29 +53,18 @@
      "used": true
     },
     {
-     "title": "ノートパソコン 中古 パソコン 15.6インチ 最大SSD512GB 最大メモリ16GB Corei5 8世代 Microsoft Office付き Windows11 東芝 dynabook B55 office搭載 ノートPC パソコン",
-     "price": 22800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flelib%2Fsony-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flelib%2Fi%2F10000051%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "L.I.B",
+     "title": "レビュー投稿 5年保証｜MS Office 2024 H&B 搭載｜中古ノートパソコン Windows11 Core i5 第8世代 メモリ 8GB SSD 256GB 15.6型 HD液晶 テンキー DVDドライブ搭載｜店長厳選 LIFE",
+     "price": 29800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fupc1114%2Fcorei5-sale%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fupc1114%2Fi%2F10002905%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "中古パソコン 遼南商店",
      "used": true
-    }
-   ]
-  },
-  {
-   "site": "sofmap",
-   "label": "ソフマップ",
-   "used": false,
-   "count": 1,
-   "min": 47165,
-   "median": 47165,
-   "max": 47165,
-   "items": [
+    },
     {
-     "title": "MSI(エムエスアイ) 〔展示品〕 USB-C接続 PCモニター ウェブカメラ搭載 PRO MP275QPDG [27型 ／WQHD(2560×1440) ／ワイド ／60Hz]",
-     "price": 47165,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F2133074444864%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13178632%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "ソフマップ楽天市場店",
-     "used": false
+     "title": "SS限定クーポンで24800円 Win11正式対応Webカメラ&テンキー付き ノートパソコン 中古 パソコン メモリ 8GB 最大32GB SSD 250GB 高性能 第8世代 Core i5搭載 DVD 中古ノートパソコン Windows",
+     "price": 29800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmantubiz%2F10002103%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmantubiz%2Fi%2F10002537%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "マンツウオンラインショップ",
+     "used": true
     }
    ]
   },
@@ -92,8 +74,8 @@
    "used": false,
    "count": 12,
    "min": 62640,
-   "median": 119440,
-   "max": 286780,
+   "median": 182480,
+   "max": 340780,
    "items": [
     {
      "title": "Chromebook CX14/14.0型 /インテル N50/メモリ 8GB /eMMC 64GB/ChromeOS/ピュアグレー CX1405CTA-S60592",
@@ -110,9 +92,9 @@
      "used": false
     },
     {
-     "title": "Chromebook CM15/15.6型/Kompanio 540/メモリ 8GB/eMMC 128GB/ChromeOS/ミスティグリーン CM1505CM4A-8128GR",
-     "price": 80420,
-     "url": "https://www.yodobashi.com/product/100000001009946614/",
+     "title": "ノートパソコン/Dell 15 D15260/15.6型/Core Ultra 5 プロセッサー 225H/メモリ 16GB/SSD 512GB/Windows 11 Home/カーボンブラック ND65-GWBC",
+     "price": 157980,
+     "url": "https://www.yodobashi.com/product/100000001010020054/",
      "shop": "",
      "used": false
     }
@@ -122,29 +104,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 14,
-   "min": 10000,
-   "median": 14400,
-   "max": 44800,
+   "count": 11,
+   "min": 10500,
+   "median": 16000,
+   "max": 35000,
    "items": [
     {
-     "title": "LIFEBOOK S Series",
-     "price": 10000,
-     "url": "https://jp.mercari.com/item/m14782337573",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "ノートパソコン 14型 N4020 6GB SSD256GB Win11",
+     "title": "富士通 FUTRO MU937 Core i3 SSD128GB Win11",
      "price": 10500,
-     "url": "https://jp.mercari.com/item/m83178749795",
+     "url": "https://jp.mercari.com/item/m53798570565",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "ThinkPad X260 電池92% i5 8GB HDD500GB",
-     "price": 10800,
-     "url": "https://jp.mercari.com/item/m90635775225",
+     "title": "富士通 LIFEBOOK A574/M Core i3 SSD128GB メモリ",
+     "price": 11000,
+     "url": "https://jp.mercari.com/item/m78779916311",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "17.3型 ノートPC ドスパラCore i7 メモリ16GB SSD240GB",
+     "price": 13000,
+     "url": "https://jp.mercari.com/item/m49679419113",
      "shop": "メルカリ",
      "used": true
     }
@@ -154,29 +136,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 11,
-   "min": 13772,
-   "median": 33900,
+   "count": 13,
+   "min": 12100,
+   "median": 26500,
    "max": 65000,
    "items": [
     {
-     "title": "1円~ Wi-Fi有 タッチパネル 中古ノートパソコン Lenovo X13 Yoga Gen2 Core i5 1145G7 16GB 256GB SSD 無線 Windows11 Office バッテリ良好",
-     "price": 13772,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/m1254531407",
+     "title": "1円~ 美品 Wi-Fi有 HP 中古ノートパソコン 450 G9 2022年製 Core i7 1255U 16GB 1TB 高速SSD 無線LAN カメラ Windows11 Office済 即使用可",
+     "price": 12100,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/f1254779593",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "レノボ LENOVO IDEAPAD 330S-151KB 81F5 i7第8世代 ノートPC Core i7-8550U 中古パソコン メモリ8GB SSD256GB カメラ 15.6 フルHD laptop",
+     "price": 15000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/o1254757418",
      "shop": "",
      "used": true
     },
     {
      "title": "1円~ Wi-Fi有 中古ノートパソコン DELL 7320 タッチパネル Core i7 1185G7 16GB 512GB 高速SSD 無線LAN カメラ Windows11 Office 即使用可",
-     "price": 15962,
+     "price": 16512,
      "url": "https://auctions.yahoo.co.jp/jp/auction/d1254610521",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "軽量706g 中古パソコン FUJITSU LIFEBOOK U9311/F Core i5 1145G7 メモリ16GB SSD256GB Windows 11 Pro 13.3インチ フルHD",
-     "price": 19800,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/j1254907313",
      "shop": "",
      "used": true
     }
@@ -184,22 +166,22 @@
   }
  ],
  "newSummary": {
-  "min": 32800,
-  "minSite": "rakuten",
-  "minLabel": "楽天市場",
-  "minTitle": "デスクトップパソコンDELL HP NEC 第8〜10世代CoreI3I5選べる 22インチモニター付き アウトレット 新品SSD最大1TB メモリ32GB Windows11 office付き Microsoftoffice2024可 中",
-  "median": 47165,
-  "siteCount": 3,
-  "itemCount": 14
+  "min": 62640,
+  "minSite": "yodobashi",
+  "minLabel": "ヨドバシ.com",
+  "minTitle": "Chromebook CX14/14.0型 /インテル N50/メモリ 8GB /eMMC 64GB/ChromeOS/ピュアグレー CX1405CTA-S60592",
+  "median": 182480,
+  "siteCount": 1,
+  "itemCount": 12
  },
  "usedSummary": {
-  "min": 10000,
+  "min": 10500,
   "minSite": "mercari",
   "minLabel": "メルカリ",
-  "minTitle": "LIFEBOOK S Series",
-  "median": 30850,
+  "minTitle": "富士通 FUTRO MU937 Core i3 SSD128GB Win11",
+  "median": 28150,
   "siteCount": 4,
-  "itemCount": 59
+  "itemCount": 56
  },
  "history": [
   {
@@ -800,6 +782,20 @@
     "yodobashi": 62640,
     "mercari": 10000,
     "yahoo_auction": 13772
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "newMin": 62640,
+   "newMedian": 182480,
+   "usedMin": 10500,
+   "usedMedian": 28150,
+   "sites": {
+    "yahoo_shopping": 13258,
+    "rakuten": 19800,
+    "yodobashi": 62640,
+    "mercari": 10500,
+    "yahoo_auction": 12100
    }
   }
  ]

@@ -1,8 +1,8 @@
 {
  "slug": "kirby-discovery",
  "term": "星のカービィ ディスカバリー",
- "date": "2026-12-06",
- "capturedAt": "2026-12-05T20:10:06.175Z",
+ "date": "2026-12-07",
+ "capturedAt": "2026-12-06T20:10:05.480Z",
  "sites": [
   {
    "site": "rakuten",
@@ -40,9 +40,9 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 14,
+   "count": 13,
    "min": 5720,
-   "median": 7707,
+   "median": 7769,
    "max": 8577,
    "items": [
     {
@@ -154,29 +154,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 16,
-   "min": 2800,
-   "median": 3800,
-   "max": 7590,
+   "count": 15,
+   "min": 2586,
+   "median": 3900,
+   "max": 7280,
    "items": [
     {
-     "title": "箱無し ニンテンドースイッチ 星のカービィ ディスカバリー",
-     "price": 2800,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/h1253207985",
+     "title": "★中古★Nintendo Switchソフト 星のカービィ ディスカバリー★",
+     "price": 2586,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/w1254617316",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "ニンテンドースイッチ 星のカービィ ディスカバリー",
+     "price": 3190,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/x1255158182",
      "shop": "",
      "used": true
     },
     {
      "title": "Switch 星のカービィ ディスカバリー",
-     "price": 3377,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z740396166",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "Switch 星のカービィ ディスカバリー",
-     "price": 3490,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z738366704",
+     "price": 3380,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z741064698",
      "shop": "",
      "used": true
     }
@@ -186,15 +186,22 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 14,
-   "min": 3100,
-   "median": 4500,
-   "max": 7990,
+   "count": 17,
+   "min": 3300,
+   "median": 4490,
+   "max": 7500,
    "items": [
     {
-     "title": "星のカービィ ディスカバリー Switch ソフト",
-     "price": 3100,
-     "url": "https://jp.mercari.com/item/m41988355998",
+     "title": "Switch 星のカービィ ディスカバリー ソフトのみ",
+     "price": 3300,
+     "url": "https://jp.mercari.com/item/m89258557725",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "星のカービィ ディスカバリー Nintendo Switch",
+     "price": 3500,
+     "url": "https://jp.mercari.com/item/m43156388991",
      "shop": "メルカリ",
      "used": true
     },
@@ -202,13 +209,6 @@
      "title": "ニンテンドースイッチソフト 星のカービィ ディスカバリー",
      "price": 3577,
      "url": "https://jp.mercari.com/shops/product/2JYRQXT5UaL7tnwn6FP8rX",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "ニンテンドースイッチソフト 星のカービィ ディスカバリー",
-     "price": 3631,
-     "url": "https://jp.mercari.com/shops/product/2JYQjfrQ7p3hmaHUE8CHbn",
      "shop": "メルカリ",
      "used": true
     }
@@ -222,16 +222,16 @@
   "minTitle": "Switch 星のカービィ ディスカバリー (ニンテンドースイッチ)",
   "median": 7170,
   "siteCount": 5,
-  "itemCount": 39
+  "itemCount": 38
  },
  "usedSummary": {
-  "min": 2800,
+  "min": 2586,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "箱無し ニンテンドースイッチ 星のカービィ ディスカバリー",
-  "median": 4150,
+  "minTitle": "★中古★Nintendo Switchソフト 星のカービィ ディスカバリー★",
+  "median": 4195,
   "siteCount": 2,
-  "itemCount": 30
+  "itemCount": 32
  },
  "history": [
   {
@@ -922,6 +922,22 @@
     "biccamera": 6240,
     "yahoo_auction": 2800,
     "mercari": 3100
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "newMin": 4292,
+   "newMedian": 7170,
+   "usedMin": 2586,
+   "usedMedian": 4195,
+   "sites": {
+    "rakuten": 4292,
+    "yahoo_shopping": 5720,
+    "joshin": 5720,
+    "yodobashi": 5740,
+    "biccamera": 6240,
+    "yahoo_auction": 2586,
+    "mercari": 3300
    }
   }
  ]

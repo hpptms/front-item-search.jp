@@ -1,25 +1,50 @@
 {
  "slug": "dyson-cleaner",
  "term": "ダイソン 掃除機",
- "date": "2026-12-06",
- "capturedAt": "2026-12-05T20:10:06.175Z",
+ "date": "2026-12-07",
+ "capturedAt": "2026-12-06T20:10:05.480Z",
  "sites": [
+  {
+   "site": "rakuten",
+   "label": "楽天市場",
+   "used": false,
+   "count": 8,
+   "min": 29900,
+   "median": 47889,
+   "max": 69900,
+   "items": [
+    {
+     "title": "楽天スーパーSALE ダイソン Dyson Cyclone V10 Fluffy 掃除機 コードレス掃除機 dyson SV58 AD-A NKLCPR ダイソン公式 新品 ダイソン掃除機 スティック掃除機 ハンディクリーナー ハンディ掃除",
+     "price": 29900,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdyson%2F593813-01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdyson%2Fi%2F10002092%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "Dyson公式 楽天市場店",
+     "used": false
+    },
+    {
+     "title": "ダイソン 掃除機 Dyson V8 Slim Fluffy Extra SV10K EXT BU コードレススティッククリーナー SV10KEXTBU コードレス掃除機",
+     "price": 33980,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fakindo%2Fsv10kextbu%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fakindo%2Fi%2F10189728%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "安心家電販売 PCあきんど",
+     "used": false
+    },
+    {
+     "title": "ダイソン 掃除機 Dyson V8 Slim Fluffy Extra SV10K EXT BU コードレススティッククリーナー SV10KEXTBU コードレス掃除機",
+     "price": 33988,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Femon-shop%2Fsv10kextbu%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Femon-shop%2Fi%2F10039629%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "家電と雑貨のemon(えもん)",
+     "used": false
+    }
+   ]
+  },
   {
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 16,
-   "min": 29800,
-   "median": 48290,
+   "count": 17,
+   "min": 29900,
+   "median": 48180,
    "max": 82280,
    "items": [
-    {
-     "title": "ダイソン 掃除機 コードレス Dyson V8 SV25 FF NI2 シルバー ニッケル サイクロン スティックハンディ SV25FFNI2",
-     "price": 29800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fb-surprisep%2F2763020000259-621.html",
-     "shop": "B-サプライズ",
-     "used": false
-    },
     {
      "title": "掃除機 コードレス掃除機 ダイソン Dyson V8 Slim Fluffy ダイソン掃除機 dyson SV25SLM 軽量モデル",
      "price": 29900,
@@ -33,37 +58,12 @@
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdyson%2F447815-01.html",
      "shop": "Dyson公式Yahoo!ショッピング店",
      "used": false
-    }
-   ]
-  },
-  {
-   "site": "rakuten",
-   "label": "楽天市場",
-   "used": false,
-   "count": 9,
-   "min": 29900,
-   "median": 34650,
-   "max": 69900,
-   "items": [
-    {
-     "title": "楽天スーパーSALE ダイソン Dyson Cyclone V10 Fluffy 掃除機 コードレス掃除機 dyson SV58 AD-A NKLCPR ダイソン公式 新品 ダイソン掃除機 スティック掃除機 ハンディクリーナー ハンディ掃除",
-     "price": 29900,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdyson%2F593813-01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdyson%2Fi%2F10002092%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "Dyson公式 楽天市場店",
-     "used": false
     },
     {
-     "title": "ダイソン Dyson V8 Slim Fluffy 掃除機 コードレス掃除機 dyson SV25SLM ダイソン公式 新品 ダイソン掃除機 スティック掃除機 コードレス サイクロン ハンディクリーナー ハンディ掃除機 掃除機ダイソン",
-     "price": 29900,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdyson%2F631031-01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdyson%2Fi%2F10002134%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "Dyson公式 楽天市場店",
-     "used": false
-    },
-    {
-     "title": "ダイソン 掃除機 Dyson V8 Slim Fluffy Extra SV10K EXT BU コードレススティッククリーナー SV10KEXTBU コードレス掃除機",
-     "price": 33980,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fakindo%2Fsv10kextbu%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fakindo%2Fi%2F10189728%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "安心家電販売 PCあきんど",
+     "title": "掃除機 コードレス掃除機 ダイソン Dyson Omni-glide Complete dyson SV19OF2",
+     "price": 34650,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdyson%2F394095-01.html",
+     "shop": "Dyson公式Yahoo!ショッピング店",
      "used": false
     }
    ]
@@ -104,22 +104,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 2,
-   "min": 15500,
-   "median": 18750,
-   "max": 22000,
+   "count": 3,
+   "min": 16800,
+   "median": 22550,
+   "max": 23100,
    "items": [
     {
-     "title": "58 - dyson SV18 2023年製 コードレス掃除機",
-     "price": 15500,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z738449342",
+     "title": "ダイソン掃除機コードレス デジタルスリム SV18",
+     "price": 16800,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z740915274",
      "shop": "",
      "used": true
     },
     {
      "title": "Dyson ダイソン V12 Detect Slim Fluffy ディテクト スリム フラフィ コードレス スティック クリーナー 掃除機 サイクロン式 未開封",
-     "price": 22000,
+     "price": 22550,
      "url": "https://auctions.yahoo.co.jp/jp/auction/o1254908429",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "Dyson V8 Slim Fluffy ダイソン コードレスクリーナー SV25 SLM サイクロン 掃除機 家電 未開封 未使用 F11929797",
+     "price": 23100,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/t1254883557",
      "shop": "",
      "used": true
     }
@@ -130,21 +137,21 @@
    "label": "メルカリ",
    "used": true,
    "count": 2,
-   "min": 18700,
-   "median": 26850,
-   "max": 35000,
+   "min": 18000,
+   "median": 25000,
+   "max": 32000,
    "items": [
     {
-     "title": "Dyson DC35 MO コードレス掃除機 ダイソン",
-     "price": 18700,
-     "url": "https://jp.mercari.com/item/m32605439296",
+     "title": "ダイソン V8 fluffy SV25コードレスクリーナー",
+     "price": 18000,
+     "url": "https://jp.mercari.com/item/m42192007108",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Dyson v12 origin スティッククリーナー 本体",
-     "price": 35000,
-     "url": "https://jp.mercari.com/item/m88694715761",
+     "title": "ダイソン Dyson Micro コードレススティッククリーナー SV33",
+     "price": 32000,
+     "url": "https://jp.mercari.com/item/m12008794629",
      "shop": "メルカリ",
      "used": true
     }
@@ -152,22 +159,22 @@
   }
  ],
  "newSummary": {
-  "min": 29800,
-  "minSite": "yahoo_shopping",
-  "minLabel": "Yahoo!ショッピング",
-  "minTitle": "ダイソン 掃除機 コードレス Dyson V8 SV25 FF NI2 シルバー ニッケル サイクロン スティックハンディ SV25FFNI2",
-  "median": 48290,
+  "min": 29900,
+  "minSite": "rakuten",
+  "minLabel": "楽天市場",
+  "minTitle": "楽天スーパーSALE ダイソン Dyson Cyclone V10 Fluffy 掃除機 コードレス掃除機 dyson SV58 AD-A NKLCPR ダイソン公式 新品 ダイソン掃除機 スティック掃除機 ハンディクリーナー ハンディ掃除",
+  "median": 48180,
   "siteCount": 3,
   "itemCount": 39
  },
  "usedSummary": {
-  "min": 15500,
+  "min": 16800,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "58 - dyson SV18 2023年製 コードレス掃除機",
-  "median": 22800,
+  "minTitle": "ダイソン掃除機コードレス デジタルスリム SV18",
+  "median": 23775,
   "siteCount": 2,
-  "itemCount": 4
+  "itemCount": 5
  },
  "history": [
   {
@@ -722,6 +729,20 @@
     "yodobashi": 31000,
     "yahoo_auction": 15500,
     "mercari": 18700
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "newMin": 29900,
+   "newMedian": 48180,
+   "usedMin": 16800,
+   "usedMedian": 23775,
+   "sites": {
+    "rakuten": 29900,
+    "yahoo_shopping": 29900,
+    "yodobashi": 31000,
+    "yahoo_auction": 16800,
+    "mercari": 18000
    }
   }
  ]
