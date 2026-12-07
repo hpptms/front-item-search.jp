@@ -1,8 +1,8 @@
 {
  "slug": "pokemon-sv",
  "term": "ポケモン スカーレット・バイオレット",
- "date": "2026-12-07",
- "capturedAt": "2026-12-06T20:10:05.480Z",
+ "date": "2026-12-08",
+ "capturedAt": "2026-12-07T20:10:05.462Z",
  "sites": [
   {
    "site": "yodobashi",
@@ -83,22 +83,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 2,
-   "min": 3350,
-   "median": 3675,
-   "max": 4000,
+   "count": 3,
+   "min": 4000,
+   "median": 5580,
+   "max": 6899,
    "items": [
-    {
-     "title": "ポケットモンスター スカーレット Nintendo Switch",
-     "price": 3350,
-     "url": "https://jp.mercari.com/item/m39456323112",
-     "shop": "メルカリ",
-     "used": true
-    },
     {
      "title": "ポケットモンスター スカーレット Nintendo Switch ソフト",
      "price": 4000,
      "url": "https://jp.mercari.com/item/m75776263773",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "Nintendo Switch スイッチソフトポケットモンスター スカーレット(ポケモンSV / 朱紫) 任天堂",
+     "price": 5580,
+     "url": "https://jp.mercari.com/shops/product/6niaXYGki5FXhQfrBctQVc",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "Switch ポケットモンスター スカーレット バイオレット ソフト",
+     "price": 6899,
+     "url": "https://jp.mercari.com/item/m74289997447",
      "shop": "メルカリ",
      "used": true
     }
@@ -108,11 +115,18 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 3,
-   "min": 7000,
-   "median": 7199,
-   "max": 14000,
+   "count": 5,
+   "min": 4480,
+   "median": 7170,
+   "max": 8098,
    "items": [
+    {
+     "title": "多機能マクロコントローラー マイコン ポケットモンスター スカーレット バイオレット ポケモンSV",
+     "price": 4480,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z741767848",
+     "shop": "",
+     "used": true
+    },
     {
      "title": "Switch ポケットモンスター バイオレット スカーレット",
      "price": 7000,
@@ -122,15 +136,8 @@
     },
     {
      "title": "2点 ポケットモンスター スカーレット、バイオレット",
-     "price": 7199,
+     "price": 7170,
      "url": "https://auctions.yahoo.co.jp/jp/auction/z741223710",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "新品 ニンテンドースイッチ ジョイコン ポケットモンスター スカーレット バイオレット エディション 正規品",
-     "price": 14000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/v1238045409",
      "shop": "",
      "used": true
     }
@@ -147,13 +154,13 @@
   "itemCount": 8
  },
  "usedSummary": {
-  "min": 3350,
+  "min": 4000,
   "minSite": "mercari",
   "minLabel": "メルカリ",
-  "minTitle": "ポケットモンスター スカーレット Nintendo Switch",
-  "median": 5437,
+  "minTitle": "ポケットモンスター スカーレット Nintendo Switch ソフト",
+  "median": 6375,
   "siteCount": 2,
-  "itemCount": 5
+  "itemCount": 8
  },
  "history": [
   {
@@ -736,6 +743,20 @@
     "yahoo_shopping": 6052,
     "mercari": 3350,
     "yahoo_auction": 7000
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "newMin": 3460,
+   "newMedian": 5980,
+   "usedMin": 4000,
+   "usedMedian": 6375,
+   "sites": {
+    "yodobashi": 3460,
+    "rakuten": 3500,
+    "yahoo_shopping": 6052,
+    "mercari": 4000,
+    "yahoo_auction": 4480
    }
   }
  ]

@@ -1,16 +1,16 @@
 {
  "slug": "pixel",
  "term": "Google Pixel",
- "date": "2026-12-07",
- "capturedAt": "2026-12-06T20:10:05.480Z",
+ "date": "2026-12-08",
+ "capturedAt": "2026-12-07T20:10:05.462Z",
  "sites": [
   {
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 14,
+   "count": 12,
    "min": 43000,
-   "median": 81514,
+   "median": 69945,
    "max": 124800,
    "items": [
     {
@@ -28,9 +28,9 @@
      "used": true
     },
     {
-     "title": "Google Pixel 8a 128GB Bランク スマホ 本体 SIMフリー 美品 リファービッシュ 認定整備済品 整備済み品 白ロム",
-     "price": 40800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnicosuma%2Fpixel8a-128-b.html",
+     "title": "Google Pixel 7a 128GB Aランク スマホ 本体 SIMフリー 美品 にこスマ認定整備済み品(リファービッシュ 整備済品)",
+     "price": 31800,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnicosuma%2Fpxl-7a-128-a.html",
      "shop": "にこスマ",
      "used": true
     }
@@ -40,10 +40,10 @@
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 11,
+   "count": 9,
    "min": 71800,
-   "median": 80680,
-   "max": 153200,
+   "median": 80700,
+   "max": 156800,
    "items": [
     {
      "title": "最大8000円オフクーポン Google Pixel 7a 128GB 256GB スマホ スマートフォン 本体 SIMフリー docomo au softbank 美品 にこスマ認定整備済み品(リファービッシュ 整備済品) 白ロム",
@@ -69,50 +69,25 @@
    ]
   },
   {
-   "site": "mercari",
-   "label": "メルカリ",
-   "used": true,
-   "count": 14,
-   "min": 15600,
-   "median": 31300,
-   "max": 56800,
-   "items": [
-    {
-     "title": "Google Pixel 6a 本体",
-     "price": 15600,
-     "url": "https://jp.mercari.com/item/m31191562696",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "google pixel 6a 本体（128G）",
-     "price": 17000,
-     "url": "https://jp.mercari.com/item/m76348959065",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "Google Pixel 6a 本体 白 美品",
-     "price": 18000,
-     "url": "https://jp.mercari.com/item/m91138940707",
-     "shop": "メルカリ",
-     "used": true
-    }
-   ]
-  },
-  {
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 5,
-   "min": 17600,
-   "median": 28000,
-   "max": 37800,
+   "count": 8,
+   "min": 15000,
+   "median": 21750,
+   "max": 54100,
    "items": [
     {
-     "title": "★ ジャンク SoftBank Google Pixel 7a スノウ 128GB 1円 ! 1スタ !",
-     "price": 17600,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/j1254900945",
+     "title": "Google Pixel 6 128GB SIMフリー",
+     "price": 15000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/n1255021104",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "Google Pixel 6a スマートフォン 携帯電話 128GB KDDI 508回 2023 中古 T11719866",
+     "price": 15510,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/d1255125977",
      "shop": "",
      "used": true
     },
@@ -122,12 +97,37 @@
      "url": "https://auctions.yahoo.co.jp/jp/auction/1254869620",
      "shop": "",
      "used": true
+    }
+   ]
+  },
+  {
+   "site": "mercari",
+   "label": "メルカリ",
+   "used": true,
+   "count": 15,
+   "min": 16000,
+   "median": 28500,
+   "max": 75000,
+   "items": [
+    {
+     "title": "Google Pixel 3 128GB [G013B] SIMフリー",
+     "price": 16000,
+     "url": "https://jp.mercari.com/item/m63309961829",
+     "shop": "メルカリ",
+     "used": true
     },
     {
-     "title": "Google Pixel 8a 128GB 国内版SIMフリー",
-     "price": 28000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/w1254284184",
-     "shop": "",
+     "title": "google pixel 6a 本体（128G）",
+     "price": 17500,
+     "url": "https://jp.mercari.com/item/m76348959065",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "Google Pixel 6a 中古",
+     "price": 18000,
+     "url": "https://jp.mercari.com/item/m12488253479",
+     "shop": "メルカリ",
      "used": true
     }
    ]
@@ -138,18 +138,18 @@
   "minSite": "yahoo_shopping",
   "minLabel": "Yahoo!ショッピング",
   "minTitle": "レビューで3,000円クーポン Google Pixel 8a 128GB Porcelain グレードA SIMフリー スマホ 本体 動作確認済み android",
-  "median": 81097,
+  "median": 75323,
   "siteCount": 2,
-  "itemCount": 25
+  "itemCount": 21
  },
  "usedSummary": {
-  "min": 15600,
-  "minSite": "mercari",
-  "minLabel": "メルカリ",
-  "minTitle": "Google Pixel 6a 本体",
-  "median": 36050,
+  "min": 15000,
+  "minSite": "yahoo_auction",
+  "minLabel": "Yahoo!オークション",
+  "minTitle": "Google Pixel 6 128GB SIMフリー",
+  "median": 34650,
   "siteCount": 4,
-  "itemCount": 31
+  "itemCount": 38
  },
  "history": [
   {
@@ -692,6 +692,19 @@
     "rakuten": 71800,
     "mercari": 15600,
     "yahoo_auction": 17600
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "newMin": 43000,
+   "newMedian": 75323,
+   "usedMin": 15000,
+   "usedMedian": 34650,
+   "sites": {
+    "yahoo_shopping": 43000,
+    "rakuten": 71800,
+    "yahoo_auction": 15000,
+    "mercari": 16000
    }
   }
  ]

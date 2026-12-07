@@ -1,17 +1,17 @@
 {
  "slug": "used-pc",
  "term": "中古PC",
- "date": "2026-12-07",
- "capturedAt": "2026-12-06T20:10:05.480Z",
+ "date": "2026-12-08",
+ "capturedAt": "2026-12-07T20:10:05.462Z",
  "sites": [
   {
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 17,
+   "count": 18,
    "min": 13258,
-   "median": 29800,
-   "max": 59840,
+   "median": 27800,
+   "max": 65980,
    "items": [
     {
      "title": "中古パソコン ノート テンキー内蔵可 最大第10世代CPUCorei7可 最大メモリ16GB可 安心の大手メーカー 中古ノートパソコン windows11 office2024 ノートパソコン",
@@ -28,10 +28,10 @@
      "used": true
     },
     {
-     "title": "ノートパソコン 中古 Win11 第11世代CPU Corei7可 最大新品メモリ16GB 安心の大手メーカー Office搭載 中古ノートパソコン MS Office2024 HDMI 中古パソコン",
-     "price": 13800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-m%2Fnec-vd-9-4-120-10-2010.html",
-     "shop": "パソコン専門店PC-M",
+     "title": "爆買 ノートPC パソコン 中古PC Windows11 MSoffice2024 第11世代CPU可 高速SSD メモリ16GB可 無線 テンキ可 カメラ可 HDMI 中古パソコン 大手メーカー 店長厳選",
+     "price": 13590,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-stp%2F003.html",
+     "shop": "パソコン専門店PCーSTP",
      "used": true
     }
    ]
@@ -42,7 +42,7 @@
    "used": false,
    "count": 15,
    "min": 19800,
-   "median": 39820,
+   "median": 39800,
    "max": 92800,
    "items": [
     {
@@ -53,17 +53,17 @@
      "used": true
     },
     {
+     "title": "中古ノートパソコン 中古パソコン 13.3インチ SSD128GB メモリ8GB Core i5 第10世代 Microsoft Office付き Windows11 東芝 dynabook G83 PC パソコン ノートPC ダイナブック",
+     "price": 25800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flelib%2Fi5-6gen-13inch%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flelib%2Fi%2F10000011%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "L.I.B",
+     "used": true
+    },
+    {
      "title": "レビュー投稿 5年保証｜MS Office 2024 H&B 搭載｜中古ノートパソコン Windows11 Core i5 第8世代 メモリ 8GB SSD 256GB 15.6型 HD液晶 テンキー DVDドライブ搭載｜店長厳選 LIFE",
      "price": 29800,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fupc1114%2Fcorei5-sale%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fupc1114%2Fi%2F10002905%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "中古パソコン 遼南商店",
-     "used": true
-    },
-    {
-     "title": "SS限定クーポンで24800円 Win11正式対応Webカメラ&テンキー付き ノートパソコン 中古 パソコン メモリ 8GB 最大32GB SSD 250GB 高性能 第8世代 Core i5搭載 DVD 中古ノートパソコン Windows",
-     "price": 29800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmantubiz%2F10002103%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmantubiz%2Fi%2F10002537%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "マンツウオンラインショップ",
      "used": true
     }
    ]
@@ -72,9 +72,9 @@
    "site": "yodobashi",
    "label": "ヨドバシ.com",
    "used": false,
-   "count": 12,
+   "count": 10,
    "min": 62640,
-   "median": 182480,
+   "median": 179380,
    "max": 340780,
    "items": [
     {
@@ -104,15 +104,15 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 11,
-   "min": 10500,
-   "median": 16000,
-   "max": 35000,
+   "count": 15,
+   "min": 10000,
+   "median": 24800,
+   "max": 45000,
    "items": [
     {
-     "title": "富士通 FUTRO MU937 Core i3 SSD128GB Win11",
-     "price": 10500,
-     "url": "https://jp.mercari.com/item/m53798570565",
+     "title": "富士通 LIFEBOOK U939X/B i5 第8世代 256GB",
+     "price": 10000,
+     "url": "https://jp.mercari.com/item/m76624273756",
      "shop": "メルカリ",
      "used": true
     },
@@ -124,9 +124,9 @@
      "used": true
     },
     {
-     "title": "17.3型 ノートPC ドスパラCore i7 メモリ16GB SSD240GB",
-     "price": 13000,
-     "url": "https://jp.mercari.com/item/m49679419113",
+     "title": "Lenovo Ideapad 520 Core i7 16GB 512GB",
+     "price": 15000,
+     "url": "https://jp.mercari.com/item/m21399922994",
      "shop": "メルカリ",
      "used": true
     }
@@ -136,29 +136,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 13,
-   "min": 12100,
-   "median": 26500,
+   "count": 10,
+   "min": 13079,
+   "median": 26250,
    "max": 65000,
    "items": [
     {
+     "title": "nec versapro PC-VK540CZDB amd ryzen 5 5500U 中古パソコン メモリ8GB Win 11 NVMe SSD 256GB 13.3 フルHD LAPTOP",
+     "price": 13079,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/b1245618278",
+     "shop": "",
+     "used": true
+    },
+    {
      "title": "1円~ 美品 Wi-Fi有 HP 中古ノートパソコン 450 G9 2022年製 Core i7 1255U 16GB 1TB 高速SSD 無線LAN カメラ Windows11 Office済 即使用可",
-     "price": 12100,
+     "price": 15400,
      "url": "https://auctions.yahoo.co.jp/jp/auction/f1254779593",
      "shop": "",
      "used": true
     },
     {
-     "title": "レノボ LENOVO IDEAPAD 330S-151KB 81F5 i7第8世代 ノートPC Core i7-8550U 中古パソコン メモリ8GB SSD256GB カメラ 15.6 フルHD laptop",
-     "price": 15000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/o1254757418",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "1円~ Wi-Fi有 中古ノートパソコン DELL 7320 タッチパネル Core i7 1185G7 16GB 512GB 高速SSD 無線LAN カメラ Windows11 Office 即使用可",
-     "price": 16512,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/d1254610521",
+     "title": "FUJITSU LIFEBOOK A749/A FMVA61013 パソコン 中古 i5第8世代 ノートPC Core i5-8365U メモリ8GB SSD256GB 15.6 i5 8th gen laptop",
+     "price": 17500,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/p1255139988",
      "shop": "",
      "used": true
     }
@@ -170,18 +170,18 @@
   "minSite": "yodobashi",
   "minLabel": "ヨドバシ.com",
   "minTitle": "Chromebook CX14/14.0型 /インテル N50/メモリ 8GB /eMMC 64GB/ChromeOS/ピュアグレー CX1405CTA-S60592",
-  "median": 182480,
+  "median": 179380,
   "siteCount": 1,
-  "itemCount": 12
+  "itemCount": 10
  },
  "usedSummary": {
-  "min": 10500,
+  "min": 10000,
   "minSite": "mercari",
   "minLabel": "メルカリ",
-  "minTitle": "富士通 FUTRO MU937 Core i3 SSD128GB Win11",
-  "median": 28150,
+  "minTitle": "富士通 LIFEBOOK U939X/B i5 第8世代 256GB",
+  "median": 27025,
   "siteCount": 4,
-  "itemCount": 56
+  "itemCount": 58
  },
  "history": [
   {
@@ -796,6 +796,20 @@
     "yodobashi": 62640,
     "mercari": 10500,
     "yahoo_auction": 12100
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "newMin": 62640,
+   "newMedian": 179380,
+   "usedMin": 10000,
+   "usedMedian": 27025,
+   "sites": {
+    "yahoo_shopping": 13258,
+    "rakuten": 19800,
+    "yodobashi": 62640,
+    "mercari": 10000,
+    "yahoo_auction": 13079
    }
   }
  ]

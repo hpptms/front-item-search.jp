@@ -1,8 +1,8 @@
 {
  "slug": "iphone",
  "term": "iPhone",
- "date": "2026-12-07",
- "capturedAt": "2026-12-06T20:10:05.480Z",
+ "date": "2026-12-08",
+ "capturedAt": "2026-12-07T20:10:05.462Z",
  "sites": [
   {
    "site": "sofmap",
@@ -40,9 +40,9 @@
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 7,
-   "min": 40800,
-   "median": 139800,
+   "count": 8,
+   "min": 41800,
+   "median": 147700,
    "max": 255900,
    "items": [
     {
@@ -60,10 +60,10 @@
      "used": true
     },
     {
-     "title": "iPhone 13 スマホ 本体 SIMフリー 128GB / 256GB / 512GB スターライト / ミッドナイト / レッド / ブルー / グリーン / ピンク A2631",
-     "price": 40800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flikewize-japan%2Fiphone13%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flikewize-japan%2Fi%2F10000008%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "Likewize Japan 楽天市場店",
+     "title": "アップル iPhone 12 64GB ブラック SIM フリー",
+     "price": 41800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fchisaya%2F12-64gb-black%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fchisaya%2Fi%2F10003407%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "Select Opus",
      "used": false
     }
    ]
@@ -73,9 +73,9 @@
    "label": "Yahoo!ショッピング",
    "used": false,
    "count": 1,
-   "min": 91500,
-   "median": 91500,
-   "max": 91500,
+   "min": 97000,
+   "median": 97000,
+   "max": 97000,
    "items": [
     {
      "title": "iPhone SE 3 第3世代 64GB Bランク スマホ 本体 SIMフリー ミッドナイト レッド スターライト 美品",
@@ -101,65 +101,65 @@
    ]
   },
   {
+   "site": "mercari",
+   "label": "メルカリ",
+   "used": true,
+   "count": 13,
+   "min": 15500,
+   "median": 21800,
+   "max": 56000,
+   "items": [
+    {
+     "title": "Apple iPhone 12ホワイト 本体128GB",
+     "price": 15500,
+     "url": "https://jp.mercari.com/item/m11186514892",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "iPhone12 64GB ホワイト 本体",
+     "price": 18000,
+     "url": "https://jp.mercari.com/item/m72640140605",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "iPhone 11 64GB 本体",
+     "price": 18000,
+     "url": "https://jp.mercari.com/item/m94676816118",
+     "shop": "メルカリ",
+     "used": true
+    }
+   ]
+  },
+  {
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 3,
-   "min": 15000,
-   "median": 15000,
-   "max": 15500,
+   "count": 5,
+   "min": 15500,
+   "median": 22000,
+   "max": 119000,
    "items": [
-    {
-     "title": "Apple iPhone 13 Pro 256GB シルバー SIMフリー 本体 カメラ広角不良カメラ不良ジャンク品",
-     "price": 15000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/w1254786572",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "SIMフリー iPhoneX 64GB Silver シムフリー アイフォンX iPhone X シルバー 銀 docomo softbank au UQ 楽天 本体 SIMロックなし A1902",
-     "price": 15000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/d1255182572",
-     "shop": "",
-     "used": true
-    },
     {
      "title": "SIMフリー iPhoneX 256GB Silver シムフリー アイフォンX iPhone X シルバー 銀 au UQ docomo apple 本体 SIMロックなし A1902 NQC22J/A",
      "price": 15500,
      "url": "https://auctions.yahoo.co.jp/jp/auction/n1255174263",
      "shop": "",
      "used": true
-    }
-   ]
-  },
-  {
-   "site": "mercari",
-   "label": "メルカリ",
-   "used": true,
-   "count": 10,
-   "min": 17000,
-   "median": 30400,
-   "max": 59000,
-   "items": [
+    },
     {
-     "title": "iphone 11 パープル 本体のみ 128GB SIMフリー",
-     "price": 17000,
-     "url": "https://jp.mercari.com/item/m20278131023",
-     "shop": "メルカリ",
+     "title": "iPhone 12 mini SIMフリー",
+     "price": 16000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z742241366",
+     "shop": "",
      "used": true
     },
     {
-     "title": "iPhone 11 128GB 本体 初期化済み SIMフリー",
-     "price": 19800,
-     "url": "https://jp.mercari.com/item/m82423956690",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "美品！送料込！iPhone 本体 Xs Max 256G 100%フリー",
-     "price": 19999,
-     "url": "https://jp.mercari.com/item/m75388411530",
-     "shop": "メルカリ",
+     "title": "Apple iPhone12 SIMフリー ブラック 中古品",
+     "price": 22000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/h1255295532",
+     "shop": "",
      "used": true
     }
    ]
@@ -170,18 +170,18 @@
   "minSite": "sofmap",
   "minLabel": "ソフマップ",
   "minTitle": "Apple(アップル) iPhoneX 256GB シルバー MQC22J／A SIMフリー",
-  "median": 91500,
+  "median": 97000,
   "siteCount": 3,
-  "itemCount": 12
+  "itemCount": 13
  },
  "usedSummary": {
-  "min": 15000,
-  "minSite": "yahoo_auction",
-  "minLabel": "Yahoo!オークション",
-  "minTitle": "Apple iPhone 13 Pro 256GB シルバー SIMフリー 本体 カメラ広角不良カメラ不良ジャンク品",
-  "median": 29600,
+  "min": 15500,
+  "minSite": "mercari",
+  "minLabel": "メルカリ",
+  "minTitle": "Apple iPhone 12ホワイト 本体128GB",
+  "median": 25400,
   "siteCount": 4,
-  "itemCount": 29
+  "itemCount": 30
  },
  "history": [
   {
@@ -758,6 +758,20 @@
     "yahoo_shopping": 91500,
     "yahoo_auction": 15000,
     "mercari": 17000
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "newMin": 25990,
+   "newMedian": 97000,
+   "usedMin": 15500,
+   "usedMedian": 25400,
+   "sites": {
+    "sofmap": 25990,
+    "rakuten": 41800,
+    "yahoo_shopping": 97000,
+    "mercari": 15500,
+    "yahoo_auction": 15500
    }
   }
  ]

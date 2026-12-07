@@ -1,16 +1,48 @@
 {
  "slug": "sumaho",
  "term": "スマホ",
- "date": "2026-12-07",
- "capturedAt": "2026-12-06T20:10:05.480Z",
+ "date": "2026-12-08",
+ "capturedAt": "2026-12-07T20:10:05.462Z",
  "sites": [
+  {
+   "site": "yahoo_shopping",
+   "label": "Yahoo!ショッピング",
+   "used": false,
+   "count": 4,
+   "min": 20680,
+   "median": 43000,
+   "max": 81800,
+   "items": [
+    {
+     "title": "motorola モトローラ moto g05(I) フレッシュラベンダー 本体 SIMフリー PB6N0002JP イオンモバイル",
+     "price": 20680,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faeonmobile%2F2007943979439.html",
+     "shop": "イオンモバイルオンラインショップ",
+     "used": false
+    },
+    {
+     "title": "F-52E arrows We2 ライトブルー SIMフリー ドコモ 中古 スマホ 本体 美品 7日間返品OK あすつく f52ebl8mtm",
+     "price": 21000,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgarakei%2Ff52ebl8mtm.html",
+     "shop": "ニューズドテック Yahoo!店",
+     "used": true
+    },
+    {
+     "title": "Google Pixel 7a 128GB Bランク スマホ 本体 SIMフリー 美品 にこスマ認定整備済み品(リファービッシュ 整備済品)",
+     "price": 28800,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnicosuma%2Fpxl-7a-128-b.html",
+     "shop": "にこスマ",
+     "used": true
+    }
+   ]
+  },
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
    "count": 12,
    "min": 20980,
-   "median": 41490,
+   "median": 37940,
    "max": 139800,
    "items": [
     {
@@ -21,17 +53,17 @@
      "used": false
     },
     {
+     "title": "＼楽天ランキング入賞／ 「新品」SIMフリー Galaxy A25 5G スマホ 本体 simフリー スマホ本体 64GB au版/SoftBank版/ドコモ版/Y!Mobile版 SCG33 / SC-53F ブルー/ライトブルー/ブラッ",
+     "price": 21500,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ficockaden%2Fgalaxya25%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ficockaden%2Fi%2F10004918%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "家電問屋 楽天市場店",
+     "used": false
+    },
+    {
      "title": "★楽天ランキング1位獲得 FOSSiBOT S5 S5 Pro SIMフリースマホ 本体 Android 15 16GB+128GB 32GB+256GB/1TB拡張可能 オクタコアプロセッサ 6000mAh 6.88インチ大画面 アンドロ",
      "price": 21900,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fheystop%2Fs5s%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fheystop%2Fi%2F10000251%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "FOSSiBOT 楽天市場店",
-     "used": false
-    },
-    {
-     "title": "楽天スーパーSALE★P最大5倍 Samsung Galaxy A25 5G GalaxyA25 Galaxy-A25 サムスン ギャラクシー A25 本体 スマホ スマートフォン AU版/SoftBank版/ドコモ版 SIMフリー 4GB",
-     "price": 22900,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgojapanshop%2Fgalaxy-a25%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgojapanshop%2Fi%2F10002537%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "Go Japan 楽天市場店",
      "used": false
     }
    ]
@@ -40,9 +72,9 @@
    "site": "yodobashi",
    "label": "ヨドバシ.com",
    "used": false,
-   "count": 13,
+   "count": 14,
    "min": 31430,
-   "median": 235400,
+   "median": 176440,
    "max": 299200,
    "items": [
     {
@@ -65,38 +97,6 @@
      "url": "https://www.yodobashi.com/product/100000001010197976/",
      "shop": "",
      "used": false
-    }
-   ]
-  },
-  {
-   "site": "yahoo_shopping",
-   "label": "Yahoo!ショッピング",
-   "used": false,
-   "count": 4,
-   "min": 43000,
-   "median": 61950,
-   "max": 81800,
-   "items": [
-    {
-     "title": "F-52E arrows We2 ライトブルー SIMフリー ドコモ 中古 スマホ 本体 美品 7日間返品OK あすつく f52ebl8mtm",
-     "price": 21000,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgarakei%2Ff52ebl8mtm.html",
-     "shop": "ニューズドテック Yahoo!店",
-     "used": true
-    },
-    {
-     "title": "iPhone SE 3 第3世代 64GB Aランク スマホ 本体 SIMフリー ミッドナイト レッド スターライト 美品",
-     "price": 26800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnicosuma%2Fiphonese3-64-a.html",
-     "shop": "にこスマ",
-     "used": true
-    },
-    {
-     "title": "Google Pixel 7a 128GB Bランク スマホ 本体 SIMフリー 美品 にこスマ認定整備済み品(リファービッシュ 整備済品)",
-     "price": 28800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnicosuma%2Fpxl-7a-128-b.html",
-     "shop": "にこスマ",
-     "used": true
     }
    ]
   },
@@ -204,29 +204,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 3,
-   "min": 14400,
-   "median": 25000,
+   "count": 4,
+   "min": 12000,
+   "median": 16150,
    "max": 39000,
    "items": [
     {
-     "title": "Android moto g24 128GB SIMフリー",
-     "price": 14400,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/w1251117523",
+     "title": "超美品 富士通 arrows We FCG01 ローズゴールド 本体 箱・説明書付き SIMフリー スマホ 携帯電話",
+     "price": 12000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z742142886",
      "shop": "",
      "used": true
     },
     {
-     "title": "Xiaomi 12T pro Android SIMフリー本体のみ美品 8GB/256GB ブルー ソフトバンク おサイフケータイあり",
-     "price": 25000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/f1254934929",
+     "title": "Android M2101K6R Redmi Note 10 Pro 128GB SIMフリー",
+     "price": 14300,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/s1251827706",
      "shop": "",
      "used": true
     },
     {
-     "title": "未使用品 Android SH-M36 AQUOS wish6 128GB SIMフリー",
-     "price": 39000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/o1255142798",
+     "title": "FOSSiBOT S7 スマートフォン 本体 SIMフリー",
+     "price": 18000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z741484452",
      "shop": "",
      "used": true
     }
@@ -236,29 +236,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 10,
-   "min": 17000,
-   "median": 32950,
-   "max": 85000,
+   "count": 11,
+   "min": 12800,
+   "median": 23000,
+   "max": 39000,
    "items": [
     {
-     "title": "iphone 11 パープル 本体のみ 128GB SIMフリー",
-     "price": 17000,
-     "url": "https://jp.mercari.com/item/m20278131023",
+     "title": "iPhone 256GB スペースグレイ 本体 動作品 美品",
+     "price": 12800,
+     "url": "https://jp.mercari.com/item/m56759465734",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "iPhone 11 128GB 本体 初期化済み SIMフリー",
-     "price": 19800,
-     "url": "https://jp.mercari.com/item/m82423956690",
+     "title": "Xiaomi Redmi 12 5G 8GB/256GB SIMフリー",
+     "price": 15100,
+     "url": "https://jp.mercari.com/item/m18325736401",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "iPhone11 Proスペースグレー256GB 美品 simフリー",
-     "price": 25555,
-     "url": "https://jp.mercari.com/item/m74354317504",
+     "title": "iPhone12 64GB ホワイト 本体",
+     "price": 18000,
+     "url": "https://jp.mercari.com/item/m72640140605",
      "shop": "メルカリ",
      "used": true
     }
@@ -266,22 +266,22 @@
   }
  ],
  "newSummary": {
-  "min": 20980,
-  "minSite": "rakuten",
-  "minLabel": "楽天市場",
-  "minTitle": "「未開封/未使用/国内版SIMフリー」Galaxy A25 5G 64GB docomo版 au/UQ版 ソフトバンク版 Yモバイル版 SIMフリー版 楽天版 ライトブルー ブルー ブラック 白ロム スマホ 本体 楽天モバイル対応",
+  "min": 20680,
+  "minSite": "yahoo_shopping",
+  "minLabel": "Yahoo!ショッピング",
+  "minTitle": "motorola モトローラ moto g05(I) フレッシュラベンダー 本体 SIMフリー PB6N0002JP イオンモバイル",
   "median": 66000,
   "siteCount": 7,
-  "itemCount": 57
+  "itemCount": 58
  },
  "usedSummary": {
-  "min": 14400,
+  "min": 12000,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "Android moto g24 128GB SIMフリー",
-  "median": 35875,
+  "minTitle": "超美品 富士通 arrows We FCG01 ローズゴールド 本体 箱・説明書付き SIMフリー スマホ 携帯電話",
+  "median": 30150,
   "siteCount": 4,
-  "itemCount": 28
+  "itemCount": 30
  },
  "history": [
   {
@@ -1030,6 +1030,24 @@
     "joshin": 77880,
     "yahoo_auction": 14400,
     "mercari": 17000
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "newMin": 20680,
+   "newMedian": 66000,
+   "usedMin": 12000,
+   "usedMedian": 30150,
+   "sites": {
+    "yahoo_shopping": 20680,
+    "rakuten": 20980,
+    "yodobashi": 31430,
+    "sofmap": 57980,
+    "biccamera": 57981,
+    "edion": 59300,
+    "joshin": 77880,
+    "yahoo_auction": 12000,
+    "mercari": 12800
    }
   }
  ]
