@@ -1,8 +1,8 @@
 {
  "slug": "gaming-monitor",
  "term": "ゲーミングモニター",
- "date": "2026-12-08",
- "capturedAt": "2026-12-07T20:10:05.462Z",
+ "date": "2026-12-09",
+ "capturedAt": "2026-12-08T20:10:03.760Z",
  "sites": [
   {
    "site": "rakuten",
@@ -10,7 +10,7 @@
    "used": false,
    "count": 20,
    "min": 11990,
-   "median": 23146,
+   "median": 22221,
    "max": 220000,
    "items": [
     {
@@ -40,7 +40,7 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 19,
+   "count": 18,
    "min": 13980,
    "median": 29980,
    "max": 64980,
@@ -74,8 +74,8 @@
    "used": false,
    "count": 19,
    "min": 14300,
-   "median": 38980,
-   "max": 149800,
+   "median": 31980,
+   "max": 94740,
    "items": [
     {
      "title": "液晶モニター/ASUS Eye Care/24.5型/フルHD（1920×1080）/IPSパネル/ノングレア/120Hz/1ms（MPRT）/HDMI×1 VGA×1/スピーカー内蔵/国内正規品 VA259HGA",
@@ -133,38 +133,6 @@
    ]
   },
   {
-   "site": "biccamera",
-   "label": "ビックカメラ",
-   "used": false,
-   "count": 20,
-   "min": 17980,
-   "median": 39007,
-   "max": 139800,
-   "items": [
-    {
-     "title": "JAPANNEXT｜ジャパンネクスト ゲーミングモニター JN-T215FLG144FHD [21.5型 /フルHD(1920×1080) /ワイド /144Hz]",
-     "price": 17980,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4589511182215%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F13771292%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "楽天ビック(ビックカメラ×楽天)",
-     "used": false
-    },
-    {
-     "title": "I-O DATA｜アイオーデータ ゲーミングモニター GigaCrysta 5年保証 ブラック LCD-GD251SH [24.5型 /フルHD(1920×1080) /ワイド /120Hz]",
-     "price": 19070,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4957180174013%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F14833257%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "楽天ビック(ビックカメラ×楽天)",
-     "used": false
-    },
-    {
-     "title": "ACER｜エイサー ゲーミングモニター Nitro VG240YP6bmipx [23.8型 /フルHD(1920×1080) /ワイド /144Hz]",
-     "price": 20800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4515777587839%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15368573%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "楽天ビック(ビックカメラ×楽天)",
-     "used": false
-    }
-   ]
-  },
-  {
    "site": "joshin",
    "label": "ジョーシン",
    "used": false,
@@ -197,21 +165,46 @@
    ]
   },
   {
+   "site": "biccamera",
+   "label": "ビックカメラ",
+   "used": false,
+   "count": 20,
+   "min": 19070,
+   "median": 39007,
+   "max": 139800,
+   "items": [
+    {
+     "title": "I-O DATA｜アイオーデータ ゲーミングモニター GigaCrysta 5年保証 ブラック LCD-GD251SH [24.5型 /フルHD(1920×1080) /ワイド /120Hz]",
+     "price": 19070,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4957180174013%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F14833257%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "楽天ビック(ビックカメラ×楽天)",
+     "used": false
+    },
+    {
+     "title": "ACER｜エイサー ゲーミングモニター Nitro VG240YP6bmipx [23.8型 /フルHD(1920×1080) /ワイド /144Hz]",
+     "price": 20800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4515777587839%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15368573%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "楽天ビック(ビックカメラ×楽天)",
+     "used": false
+    },
+    {
+     "title": "AOC｜エーオーシー ゲーミングモニター ブラック & レッド 27G11ZE2/11 [27型 /フルHD(1920×1080) /ワイド /240Hz]",
+     "price": 22800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F6973985233029%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15170313%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "楽天ビック(ビックカメラ×楽天)",
+     "used": false
+    }
+   ]
+  },
+  {
    "site": "edion",
    "label": "エディオン",
    "used": false,
    "count": 19,
-   "min": 27280,
+   "min": 37091,
    "median": 66514,
    "max": 349200,
    "items": [
-    {
-     "title": "I・Oデータ 240Hz対応 23．8型ゲーミングモニター GigaCrysta ブラック LCD-GD243UDB [LCDGD243UDB]",
-     "price": 27280,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4957180188591%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10912841%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "エディオン 楽天市場店",
-     "used": false
-    },
     {
      "title": "ASUS 27型液晶ディスプレイ VG279QR [VG279QR]",
      "price": 37091,
@@ -225,6 +218,13 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4570177941346%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10902491%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "エディオン 楽天市場店",
      "used": false
+    },
+    {
+     "title": "TVS REGZA ゲーミングモニター REGZA GAMING MONITOR RM-27G5SR(K) [RM27G5SRK]",
+     "price": 44000,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4570177942862%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10930458%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "エディオン 楽天市場店",
+     "used": false
     }
    ]
   },
@@ -232,15 +232,15 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 12,
-   "min": 8000,
-   "median": 11148,
-   "max": 19980,
+   "count": 11,
+   "min": 8052,
+   "median": 11308,
+   "max": 16500,
    "items": [
     {
-     "title": "DELL ゲーミングモニター 23.8インチ ブラック",
-     "price": 8000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z741981760",
+     "title": "MSI G32CQ4 Optix 32インチ 湾曲 ゲーミング モニター 液晶 ディスプレイ 2021年製 中古 O11897012",
+     "price": 8052,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/u1253954194",
      "shop": "",
      "used": true
     },
@@ -264,22 +264,15 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 10,
-   "min": 8999,
-   "median": 10900,
-   "max": 19880,
+   "count": 9,
+   "min": 8500,
+   "median": 11000,
+   "max": 13500,
    "items": [
     {
-     "title": "BenQ MOBIUZ EX2510 ゲーミングモニター",
-     "price": 8999,
-     "url": "https://jp.mercari.com/item/m36934224186",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "MAXZEN ゲーミングモニター MGM25IC03 24.5インチ",
-     "price": 9200,
-     "url": "https://jp.mercari.com/item/m69923057829",
+     "title": "GREEN HOUSE GAMINGゲーミングモニター23.8インチ 144Hz",
+     "price": 8500,
+     "url": "https://jp.mercari.com/item/m29809253009",
      "shop": "メルカリ",
      "used": true
     },
@@ -287,6 +280,13 @@
      "title": "DELL S2522HG 24.5インチ ゲーミングモニター 240Hz 1ms",
      "price": 9900,
      "url": "https://jp.mercari.com/item/m29270264861",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "JAPANNEXT 27インチ ゲーミングモニター",
+     "price": 10000,
+     "url": "https://jp.mercari.com/item/m10391462425",
      "shop": "メルカリ",
      "used": true
     }
@@ -300,16 +300,16 @@
   "minTitle": "黒/白 モニター 21.5 / 23.8 / 24.5 / 27型 240Hz/200Hz /180Hz/165Hz/100Hz ゲーミングモニター 1ms応答 pcモニター パソコン モニター 非光沢 スピーカー内蔵 HDR/Freesy",
   "median": 39007,
   "siteCount": 7,
-  "itemCount": 124
+  "itemCount": 123
  },
  "usedSummary": {
-  "min": 8000,
+  "min": 8052,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "DELL ゲーミングモニター 23.8インチ ブラック",
-  "median": 11024,
+  "minTitle": "MSI G32CQ4 Optix 32インチ 湾曲 ゲーミング モニター 液晶 ディスプレイ 2021年製 中古 O11897012",
+  "median": 11154,
   "siteCount": 2,
-  "itemCount": 22
+  "itemCount": 20
  },
  "history": [
   {
@@ -1081,6 +1081,24 @@
     "edion": 27280,
     "yahoo_auction": 8000,
     "mercari": 8999
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "newMin": 11990,
+   "newMedian": 39007,
+   "usedMin": 8052,
+   "usedMedian": 11154,
+   "sites": {
+    "rakuten": 11990,
+    "yahoo_shopping": 13980,
+    "yodobashi": 14300,
+    "sofmap": 16770,
+    "joshin": 18867,
+    "biccamera": 19070,
+    "edion": 37091,
+    "yahoo_auction": 8052,
+    "mercari": 8500
    }
   }
  ]

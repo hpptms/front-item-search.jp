@@ -1,30 +1,23 @@
 {
  "slug": "ps5",
  "term": "PS5",
- "date": "2026-12-08",
- "capturedAt": "2026-12-07T20:10:05.462Z",
+ "date": "2026-12-09",
+ "capturedAt": "2026-12-08T20:10:03.760Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 20,
-   "min": 54979,
-   "median": 59800,
+   "count": 19,
+   "min": 54980,
+   "median": 60300,
    "max": 178000,
    "items": [
     {
      "title": "プレイステーション5 デジタル・エディション 日本語専用 CFI-2200B01",
-     "price": 54979,
+     "price": 54980,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flcs-live%2F10020291%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flcs-live%2Fi%2F10020193%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "らいぶshop",
-     "used": false
-    },
-    {
-     "title": "SONY PlayStation 5 デジタル・エディション 日本語専用 CFI-2200B01 [825GB]",
-     "price": 54999,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmobileshop1%2Fw948872417419%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmobileshop1%2Fi%2F10010342%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "モバイル販売",
      "used": false
     },
     {
@@ -32,6 +25,13 @@
      "price": 55000,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4948872417419%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15315331%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "楽天ビック(ビックカメラ×楽天)",
+     "used": false
+    },
+    {
+     "title": "PlayStation5 デジタル・エディション 日本語専用 Console Language: Japanese only(PlayStation Store で使える『モンスターハンターワイルズ(スタンダードエディション)』ダウンロード",
+     "price": 55000,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18440637%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F21800394%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "楽天ブックス",
      "used": false
     }
    ]
@@ -87,6 +87,24 @@
    ]
   },
   {
+   "site": "joshin",
+   "label": "ジョーシン",
+   "used": false,
+   "count": 1,
+   "min": 55000,
+   "median": 55000,
+   "max": 55000,
+   "items": [
+    {
+     "title": "ソニー・インタラクティブエンタテインメント PlayStation 5 デジタル・エディション 日本語専用 Console Language: Japanese only（CFI-2200B01） [CFI-2200B01 PS5 デジタル",
+     "price": 55000,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4948872417419-54-56666-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F14906162%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "Joshin web 家電とPCの大型専門店",
+     "used": false
+    }
+   ]
+  },
+  {
    "site": "sofmap",
    "label": "ソフマップ",
    "used": false,
@@ -108,63 +126,31 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 12,
-   "min": 58090,
-   "median": 60216,
+   "count": 13,
+   "min": 59050,
+   "median": 61700,
    "max": 268780,
    "items": [
     {
-     "title": "『中古即納』{PS5} (本体)(未使用) PlayStation 5(プレイステーション5) デジタル・エディション 日本語専用(Console Language: Japanese only) SIE(20251121)",
-     "price": 56212,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmediaworld-plus%2F10013149001.html",
-     "shop": "メディアワールドプラス",
-     "used": true
-    },
-    {
-     "title": "『中古即納』{PS5} (本体)(未使用) PlayStation 5(プレイステーション5) デジタル・エディション 日本語専用(Console Language: Japanese only) SIE(20251121)",
-     "price": 56780,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmedia-world%2F10013149001.html",
-     "shop": "メディアワールド",
-     "used": true
-    },
-    {
      "title": "「訳あり品-外装箱傷あり」新品 プレイステーション5 デジタル・エディション 日本語専用 CFI-2200B01 ※量販店舗印付の場合があります、商品情報ご覧ください。",
-     "price": 58090,
+     "price": 59050,
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flight-hikari%2F4948872417419-y.html",
      "shop": "らいぶshop",
      "used": false
-    }
-   ]
-  },
-  {
-   "site": "mercari",
-   "label": "メルカリ",
-   "used": true,
-   "count": 19,
-   "min": 45100,
-   "median": 58200,
-   "max": 88000,
-   "items": [
-    {
-     "title": "PlayStation 5 本体 多国語 とコントローラー CF1 1016A",
-     "price": 45100,
-     "url": "https://jp.mercari.com/item/m49888008346",
-     "shop": "メルカリ",
-     "used": true
     },
     {
-     "title": "PS5 デジタルエディション 日本語版",
-     "price": 49000,
-     "url": "https://jp.mercari.com/item/m55931745050",
-     "shop": "メルカリ",
-     "used": true
+     "title": "PlayStation 5 デジタル・エディション 日本語専用 Console Language: Japanese only（CFI-2200B01）",
+     "price": 59200,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdensidonya%2F4948872417419-a.html",
+     "shop": "電子問屋",
+     "used": false
     },
     {
-     "title": "E*R様 SONY☆PS5 CFI-1000A",
-     "price": 51900,
-     "url": "https://jp.mercari.com/item/m41978200553",
-     "shop": "メルカリ",
-     "used": true
+     "title": "PlayStation 5 デジタル・エディション 日本語専用 CFI-2200B01 [825GB]",
+     "price": 59940,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaikyou%2F4948872417419.html",
+     "shop": "モバイル販売",
+     "used": false
     }
    ]
   },
@@ -172,52 +158,84 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 14,
-   "min": 45100,
-   "median": 52250,
-   "max": 83900,
+   "count": 17,
+   "min": 41250,
+   "median": 51700,
+   "max": 64500,
    "items": [
     {
-     "title": "１円スタート PS5 プレイステーション5 デジタルエディション 本体 CFI-1200B01 動作確認済 ◇6791",
-     "price": 45100,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/1255001548",
+     "title": "SONY ソニー PlayStation5 PS5本体 CFI-2200 F56B011S910968794 通電〇 付属品/箱付き 初期化済",
+     "price": 41250,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/d1255278738",
      "shop": "",
      "used": true
     },
     {
-     "title": "PS5 PlayStation5 日本語専用 CFI-2200B01 825gb",
-     "price": 46000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/1255142159",
+     "title": "HON SONY PlayStation5 デジタルエディション 日本語専用モデル CFI-2200B01 PS5 プレステ5〈032-261208-AS-06-IWA〉",
+     "price": 43100,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/c1255421843",
      "shop": "",
      "used": true
     },
     {
-     "title": "動作確認済 PlayStation 5 デジタル・エディション 日本語専用 Console Language: Japanese only(CFI-2200B01)",
-     "price": 47550,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/k1255236771",
+     "title": "PlayStation 5 CFI-1200A 本体 ゲーミングモニター キーボード マウス セット プレステ5 一式",
+     "price": 45500,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/1255181789",
      "shop": "",
+     "used": true
+    }
+   ]
+  },
+  {
+   "site": "mercari",
+   "label": "メルカリ",
+   "used": true,
+   "count": 17,
+   "min": 46500,
+   "median": 55000,
+   "max": 155200,
+   "items": [
+    {
+     "title": "PS5 本体ディスクドライブ搭載(CFI-1200A)セット+オマケ",
+     "price": 46500,
+     "url": "https://jp.mercari.com/item/m30032839628",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "太*哉様 PS5 デジタルエディション 日本語版",
+     "price": 50200,
+     "url": "https://jp.mercari.com/item/m55931745050",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "PlayStation 5 デジタル・エディション 本体 CFI-2200 美品",
+     "price": 50200,
+     "url": "https://jp.mercari.com/item/m34639546976",
+     "shop": "メルカリ",
      "used": true
     }
    ]
   }
  ],
  "newSummary": {
-  "min": 54979,
+  "min": 54980,
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "プレイステーション5 デジタル・エディション 日本語専用 CFI-2200B01",
   "median": 55000,
-  "siteCount": 5,
-  "itemCount": 37
+  "siteCount": 6,
+  "itemCount": 38
  },
  "usedSummary": {
-  "min": 45100,
-  "minSite": "mercari",
-  "minLabel": "メルカリ",
-  "minTitle": "PlayStation 5 本体 多国語 とコントローラー CF1 1016A",
-  "median": 56496,
-  "siteCount": 3,
-  "itemCount": 35
+  "min": 41250,
+  "minSite": "yahoo_auction",
+  "minLabel": "Yahoo!オークション",
+  "minTitle": "SONY ソニー PlayStation5 PS5本体 CFI-2200 F56B011S910968794 通電〇 付属品/箱付き 初期化済",
+  "median": 53350,
+  "siteCount": 2,
+  "itemCount": 34
  },
  "history": [
   {
@@ -884,6 +902,23 @@
     "yahoo_shopping": 58090,
     "mercari": 45100,
     "yahoo_auction": 45100
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "newMin": 54980,
+   "newMedian": 55000,
+   "usedMin": 41250,
+   "usedMedian": 53350,
+   "sites": {
+    "rakuten": 54980,
+    "yodobashi": 55000,
+    "biccamera": 55000,
+    "joshin": 55000,
+    "sofmap": 55000,
+    "yahoo_shopping": 59050,
+    "yahoo_auction": 41250,
+    "mercari": 46500
    }
   }
  ]
