@@ -1,8 +1,8 @@
 {
  "slug": "dyson-cleaner",
  "term": "ダイソン 掃除機",
- "date": "2026-12-09",
- "capturedAt": "2026-12-08T20:10:03.760Z",
+ "date": "2026-12-10",
+ "capturedAt": "2026-12-09T20:10:07.786Z",
  "sites": [
   {
    "site": "yodobashi",
@@ -10,7 +10,7 @@
    "used": false,
    "count": 15,
    "min": 19800,
-   "median": 58730,
+   "median": 62800,
    "max": 135600,
    "items": [
     {
@@ -22,14 +22,14 @@
     },
     {
      "title": "掃除機 コードレススティッククリーナー Dyson V8 Slim Fluffy（ダイソンV8 スリムフラフィ） サイクロン式 2.15kg SV25 SLM",
-     "price": 31000,
+     "price": 37180,
      "url": "https://www.yodobashi.com/product/100000001010108865/",
      "shop": "",
      "used": false
     },
     {
      "title": "掃除機 コードレススティッククリーナー Dyson V8 Cyclone（ダイソンV8サイクロン） サイクロン式 SV55 FF BK2",
-     "price": 36550,
+     "price": 41800,
      "url": "https://www.yodobashi.com/product/100000001010124377/",
      "shop": "",
      "used": false
@@ -86,7 +86,7 @@
     },
     {
      "title": "掃除機 ハンディクリーナー ダイソン Dyson V8 Focus Clean コードレス掃除機 サイクロン式掃除機 HH15",
-     "price": 32142,
+     "price": 33765,
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdyson%2F447815-01.html",
      "shop": "Dyson公式Yahoo!ショッピング店",
      "used": false
@@ -104,15 +104,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 1,
+   "count": 4,
    "min": 17000,
-   "median": 17000,
-   "max": 17000,
+   "median": 19500,
+   "max": 31990,
    "items": [
     {
      "title": "Dyson スティッククリーナー V11 sv15",
      "price": 17000,
      "url": "https://jp.mercari.com/item/m37302530438",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "ダイソン コードレススティッククリーナー V12 ORIGIN SV49 OR",
+     "price": 19000,
+     "url": "https://jp.mercari.com/item/m57124101924",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "Dyson micro plus スティッククリーナー 本体SV33FFPL",
+     "price": 20000,
+     "url": "https://jp.mercari.com/item/m25309352763",
      "shop": "メルカリ",
      "used": true
     }
@@ -122,9 +136,9 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 3,
+   "count": 4,
    "min": 18000,
-   "median": 21945,
+   "median": 22473,
    "max": 25000,
    "items": [
     {
@@ -142,9 +156,9 @@
      "used": true
     },
     {
-     "title": "Dyson Micro コードレス掃除機 新品未開封",
-     "price": 25000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/p1255278045",
+     "title": "ダイソン Dyson Cyclone DS20 SV55 FF BK コードレス掃除機 サイクロン式 ブラック A22119RZZ",
+     "price": 23001,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/v1255525438",
      "shop": "",
      "used": true
     }
@@ -165,9 +179,9 @@
   "minSite": "mercari",
   "minLabel": "メルカリ",
   "minTitle": "Dyson スティッククリーナー V11 sv15",
-  "median": 19473,
+  "median": 20987,
   "siteCount": 2,
-  "itemCount": 4
+  "itemCount": 8
  },
  "history": [
   {
@@ -758,6 +772,20 @@
    "newMedian": 48290,
    "usedMin": 17000,
    "usedMedian": 19473,
+   "sites": {
+    "yodobashi": 19800,
+    "rakuten": 29900,
+    "yahoo_shopping": 32080,
+    "mercari": 17000,
+    "yahoo_auction": 18000
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "newMin": 19800,
+   "newMedian": 48290,
+   "usedMin": 17000,
+   "usedMedian": 20987,
    "sites": {
     "yodobashi": 19800,
     "rakuten": 29900,

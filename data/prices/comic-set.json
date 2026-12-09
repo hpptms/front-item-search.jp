@@ -1,17 +1,17 @@
 {
  "slug": "comic-set",
  "term": "コミック 全巻セット",
- "date": "2026-12-09",
- "capturedAt": "2026-12-08T20:10:03.760Z",
+ "date": "2026-12-10",
+ "capturedAt": "2026-12-09T20:10:07.786Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 8,
+   "count": 6,
    "min": 4799,
    "median": 8150,
-   "max": 43868,
+   "max": 21912,
    "items": [
     {
      "title": "あひるの空 コミック 1-50巻セット（コミック） 全巻セット",
@@ -21,16 +21,16 @@
      "used": false
     },
     {
-     "title": "新宿スワン ＜1〜38巻完結＞ 和久井健",
-     "price": 4850,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomicset%2F10000681%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcomicset%2Fi%2F10000681%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "title": "封神演義 ＜1〜23巻完結＞ 藤崎竜",
+     "price": 5650,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomicset%2F10000309%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcomicset%2Fi%2F10000309%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "もったいない本舗 楽天市場店",
      "used": false
     },
     {
-     "title": "封神演義 ＜1〜23巻完結＞ 藤崎竜",
-     "price": 5650,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomicset%2F10000309%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcomicset%2Fi%2F10000309%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "title": "バガボンド ＜1〜37巻＞ 井上 雄彦",
+     "price": 6300,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomicset%2F10000341%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcomicset%2Fi%2F10000341%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "もったいない本舗 楽天市場店",
      "used": false
     }
@@ -42,7 +42,7 @@
    "used": false,
    "count": 20,
    "min": 5940,
-   "median": 14388,
+   "median": 15257,
    "max": 30844,
    "items": [
     {
@@ -53,16 +53,16 @@
      "used": false
     },
     {
-     "title": "新品 / 鬼の花嫁 (1-10巻 最新刊) 全巻セット",
-     "price": 7436,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm7318424216.html",
+     "title": "[12月下旬より発送予定]新品 / ドラゴンボール超 (1-24巻 最新刊) 全巻セット[入荷予約]",
+     "price": 11902,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm8880471660.html",
      "shop": "漫画全巻ドットコム Yahoo!ショッピング店",
      "used": false
     },
     {
-     "title": "[12月中旬より発送予定]新品 / フールナイト (1-14巻 最新刊) 全巻セット[入荷予約]",
-     "price": 10780,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm6890496680.html",
+     "title": "1月上旬より発送予定 / 新品 / ちいかわ なんか小さくてかわいいやつ (1-9巻 最新刊) 全巻セット / 入荷予約",
+     "price": 12595,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm2560436932.html",
      "shop": "漫画全巻ドットコム Yahoo!ショッピング店",
      "used": false
     }
@@ -105,65 +105,65 @@
    ]
   },
   {
-   "site": "mercari",
-   "label": "メルカリ",
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
    "used": true,
-   "count": 12,
+   "count": 9,
    "min": 2000,
-   "median": 4090,
-   "max": 14980,
+   "median": 3000,
+   "max": 4800,
    "items": [
     {
-     "title": "RAVE レイヴ 1〜35巻 完結",
+     "title": "泌尿器科医 一本木守！ 全巻セット",
      "price": 2000,
-     "url": "https://jp.mercari.com/item/m10801153396",
-     "shop": "メルカリ",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/k1254974233",
+     "shop": "",
      "used": true
     },
     {
-     "title": "カケグルイ 全巻",
-     "price": 2500,
-     "url": "https://jp.mercari.com/item/m22624012788",
-     "shop": "メルカリ",
+     "title": "キャッツアイ 全巻セット 北条司",
+     "price": 2475,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/k1255583545",
+     "shop": "",
      "used": true
     },
     {
-     "title": "ニセコイ 全巻セット 1～25巻",
+     "title": "H2 全巻セット あだち充 送料込み 少年サンデーコミックス",
      "price": 2500,
-     "url": "https://jp.mercari.com/item/m37796010759",
-     "shop": "メルカリ",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/b1253851268",
+     "shop": "",
      "used": true
     }
    ]
   },
   {
-   "site": "yahoo_auction",
-   "label": "Yahoo!オークション",
+   "site": "mercari",
+   "label": "メルカリ",
    "used": true,
-   "count": 16,
-   "min": 2200,
-   "median": 3050,
-   "max": 5813,
+   "count": 15,
+   "min": 3500,
+   "median": 6000,
+   "max": 14200,
    "items": [
     {
-     "title": "空手小公子 小日向海流 1巻～50巻 馬場康誌 -送料無料 コミックセット-",
-     "price": 2200,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/c1254772990",
-     "shop": "",
+     "title": "ダイヤのA 全巻セット 1～47巻",
+     "price": 3500,
+     "url": "https://jp.mercari.com/item/m52278544260",
+     "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "聖☆おにいさん 1巻～23巻 中村光 -送料無料 コミックセット-",
-     "price": 2200,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/d1254788852",
-     "shop": "",
+     "title": "暗殺教室 全21巻 全巻セット 完結 初版16冊 帯付き5冊 松井優征",
+     "price": 3980,
+     "url": "https://jp.mercari.com/item/m33059190631",
+     "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "全巻初版 全巻帯付 全巻セット ザ・ファブル the second contact",
-     "price": 2250,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/1254353203",
-     "shop": "",
+     "title": "DEATH NOTE デスノート 全巻セット1-13巻 初版あり・帯付き多数",
+     "price": 4000,
+     "url": "https://jp.mercari.com/item/m68476563131",
+     "shop": "メルカリ",
      "used": true
     }
    ]
@@ -174,18 +174,18 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "あひるの空 コミック 1-50巻セット（コミック） 全巻セット",
-  "median": 17644,
+  "median": 18079,
   "siteCount": 4,
-  "itemCount": 30
+  "itemCount": 28
  },
  "usedSummary": {
   "min": 2000,
-  "minSite": "mercari",
-  "minLabel": "メルカリ",
-  "minTitle": "RAVE レイヴ 1〜35巻 完結",
-  "median": 3570,
+  "minSite": "yahoo_auction",
+  "minLabel": "Yahoo!オークション",
+  "minTitle": "泌尿器科医 一本木守！ 全巻セット",
+  "median": 4500,
   "siteCount": 2,
-  "itemCount": 28
+  "itemCount": 24
  },
  "history": [
   {
@@ -820,6 +820,21 @@
     "yodobashi": 24948,
     "mercari": 2000,
     "yahoo_auction": 2200
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "newMin": 4799,
+   "newMedian": 18079,
+   "usedMin": 2000,
+   "usedMedian": 4500,
+   "sites": {
+    "rakuten": 4799,
+    "yahoo_shopping": 5940,
+    "biccamera": 20900,
+    "yodobashi": 24948,
+    "yahoo_auction": 2000,
+    "mercari": 3500
    }
   }
  ]

@@ -1,8 +1,8 @@
 {
  "slug": "nike-sneakers",
  "term": "スニーカー ナイキ",
- "date": "2026-12-09",
- "capturedAt": "2026-12-08T20:10:03.760Z",
+ "date": "2026-12-10",
+ "capturedAt": "2026-12-09T20:10:07.786Z",
  "sites": [
   {
    "site": "rakuten",
@@ -10,7 +10,7 @@
    "used": false,
    "count": 19,
    "min": 3980,
-   "median": 6589,
+   "median": 7304,
    "max": 16390,
    "items": [
     {
@@ -21,17 +21,17 @@
      "used": false
     },
     {
-     "title": "ナイキ（NIKE）（メンズ）ランニングシューズ トレーニングシューズ レボリューション 8 ワイド ブラック HQ1996-001 スニーカー",
-     "price": 4390,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsupersportsxebio%2F108888883011%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsupersportsxebio%2Fi%2F21252543%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "SuperSportsXEBIO楽天市場支店",
+     "title": "抽選で最大100％Pバック ナイキ スター ランナー 5 GS HF7004-002 ジュニア キッズ 子供 スニーカー : ブラック×ホワイト キッズスニーカー 子どもの靴 運動靴 NIKE HF7004 002",
+     "price": 3990,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falpen%2F4921566145%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Falpen%2Fi%2F10496805%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "アルペン楽天市場店",
      "used": false
     },
     {
-     "title": "抽選で最大100％Pバック ナイキ ウィメンズ コート ヴィジョン LO COURT VISION コートビジョン NN DH3158 100 レディース スニーカー : ホワイト×ホワイト 白 NIKE 白靴 通学靴",
-     "price": 4999,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falpen%2F4023566921%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Falpen%2Fi%2F10377790%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "アルペン楽天市場店",
+     "title": "ナイキ AIRMAX FIRE エア マックス ファイア MIF2621 ABC-MART限定",
+     "price": 5489,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fabc-mart%2F6957850001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fabc-mart%2Fi%2F10143380%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "ABC-MART楽天市場店",
      "used": false
     }
    ]
@@ -42,7 +42,7 @@
    "used": false,
    "count": 20,
    "min": 4790,
-   "median": 7459,
+   "median": 6959,
    "max": 24200,
    "items": [
     {
@@ -101,25 +101,50 @@
    ]
   },
   {
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
+   "used": true,
+   "count": 14,
+   "min": 3300,
+   "median": 7315,
+   "max": 11226,
+   "items": [
+    {
+     "title": "◆608436 NIKE ナイキ スニーカー ◇AIR JORDAN 19 XIX SE 308492-071 サイズ28.0cm 2004年製 メンズ ブラック",
+     "price": 3300,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/b1254745100",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "NIKE AIR JORDAN 1 LOW Cement Red 553558-060 ブラック/レッド/セメント 32.0cm ナイキ エアジョーダンロー スニーカー 中古品 [C151H834]",
+     "price": 3410,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/q1255276896",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "ナイキ ハイカットスニーカー CK3312-001 メンズ SIZE 27.0 NIKE",
+     "price": 3630,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/t1252621754",
+     "shop": "",
+     "used": true
+    }
+   ]
+  },
+  {
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
    "count": 15,
-   "min": 3000,
-   "median": 5000,
-   "max": 11000,
+   "min": 3400,
+   "median": 4800,
+   "max": 12800,
    "items": [
     {
-     "title": "NIKE ナイキ エバノン ロー 26.5cm スニーカー ホワイト",
-     "price": 3000,
-     "url": "https://jp.mercari.com/item/m94913990329",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "ナイキ NIKE FREE 5.0 スニーカー ランニングシューズ",
+     "title": "NIKE(ナイキ)テックヘラウィーメンズスニーカー 22.5cm",
      "price": 3400,
-     "url": "https://jp.mercari.com/shops/product/2JZd7McHbuZqfFgy3ELSeZ",
+     "url": "https://jp.mercari.com/item/m29108584463",
      "shop": "メルカリ",
      "used": true
     },
@@ -129,37 +154,12 @@
      "url": "https://jp.mercari.com/item/m95742164135",
      "shop": "メルカリ",
      "used": true
-    }
-   ]
-  },
-  {
-   "site": "yahoo_auction",
-   "label": "Yahoo!オークション",
-   "used": true,
-   "count": 14,
-   "min": 3000,
-   "median": 6270,
-   "max": 12320,
-   "items": [
-    {
-     "title": "NIKE AIR MAX 97 ナイキ エアマックス 97 OA グァン・シン ネオン ソウル",
-     "price": 3000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/d1255403218",
-     "shop": "",
-     "used": true
     },
     {
-     "title": "NIKE/ スニーカー／880848-001 Z00M FLYブラック",
-     "price": 3850,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/f1249009966",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "NIKE ナイキ FZ3055-101 サイズ31cm エア モア アップテンポ LOW ホワイト×ブルー スニーカー",
-     "price": 4400,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/b1255415570",
-     "shop": "",
+     "title": "スニーカー NIKE ナイキ レボリューション 8（25cm）",
+     "price": 3790,
+     "url": "https://jp.mercari.com/item/m23965730182",
+     "shop": "メルカリ",
      "used": true
     }
    ]
@@ -170,16 +170,16 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "ナイキ（NIKE）（キッズ）ジュニア キッズ スポーツシューズ ベルクロ ベルト付き スニーカー スター ランナー 5 PS ブラック HF7005-002",
-  "median": 7459,
+  "median": 7304,
   "siteCount": 3,
   "itemCount": 46
  },
  "usedSummary": {
-  "min": 3000,
-  "minSite": "mercari",
-  "minLabel": "メルカリ",
-  "minTitle": "NIKE ナイキ エバノン ロー 26.5cm スニーカー ホワイト",
-  "median": 5635,
+  "min": 3300,
+  "minSite": "yahoo_auction",
+  "minLabel": "Yahoo!オークション",
+  "minTitle": "◆608436 NIKE ナイキ スニーカー ◇AIR JORDAN 19 XIX SE 308492-071 サイズ28.0cm 2004年製 メンズ ブラック",
+  "median": 6058,
   "siteCount": 2,
   "itemCount": 29
  },
@@ -795,6 +795,20 @@
     "joshin": 5980,
     "mercari": 3000,
     "yahoo_auction": 3000
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "newMin": 3980,
+   "newMedian": 7304,
+   "usedMin": 3300,
+   "usedMedian": 6058,
+   "sites": {
+    "rakuten": 3980,
+    "yahoo_shopping": 4790,
+    "joshin": 5980,
+    "yahoo_auction": 3300,
+    "mercari": 3400
    }
   }
  ]

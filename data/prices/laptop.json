@@ -1,18 +1,25 @@
 {
  "slug": "laptop",
  "term": "ノートパソコン",
- "date": "2026-12-09",
- "capturedAt": "2026-12-08T20:10:03.760Z",
+ "date": "2026-12-10",
+ "capturedAt": "2026-12-09T20:10:07.786Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
    "count": 9,
-   "min": 54612,
-   "median": 136782,
+   "min": 39800,
+   "median": 129800,
    "max": 209980,
    "items": [
+    {
+     "title": "Windows11 ノートパソコン office付き 15.6インチワイド液晶 フルHD Intel Pentium GOLD 6500Y メモリ12GB 新品SSD256GB USB3.0 HDMI 日本語配列キーボード",
+     "price": 39800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkrdirect%2Fkr-cj4125%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkrdirect%2Fi%2F10001358%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "KRダイレクト",
+     "used": false
+    },
     {
      "title": "楽天スーパーSALE 半額！ 2026年モデル ノートパソコン Windows11 第14世代 Intel Core i3/i5/i7 15.6型/16型/17型 メモリ16GB/32GB SSD最大1TB 日本語キーボード フルHD 高性",
      "price": 54612,
@@ -21,17 +28,10 @@
      "used": false
     },
     {
-     "title": "ノートパソコン 15.6型 パソコン office付き Windows11 15.6インチ インテル コア ワイド液晶 フルHD Intel Core i3-6100U｜i5-6200U ｜i7-6500U メモリ8~32GB 新品SSD ",
-     "price": 59220,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Feightworld%2Fpasokon-t12%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Feightworld%2Fi%2F10000074%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "E-World パソコン専門店",
-     "used": false
-    },
-    {
-     "title": "ノートパソコン 14インチ Intel Celeron J5005搭載 Windows 11 フルHD 大画面 ノートPC パソコン 高性能 CPU メモリ SSD 在宅勤務 テレワーク ビジネス 学習用 初心者向け 家庭用 仕事用 動画視",
-     "price": 65980,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmerune88%2Fpc063%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmerune88%2Fi%2F10000526%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "MERUNE",
+     "title": "ノートパソコン パソコン Windows11 搭載 office付き 15.6インチ 15.6型 ワイド液晶 フルHD Intel Core i5 8250U メモリ 8GB 16GB 新品SSD 128GB 256GB 512GB 1TB",
+     "price": 65520,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frevia-select%2Fnotebookpc-d508a%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frevia-select%2Fi%2F10000102%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "REVi パソコン専門店",
      "used": false
     }
    ]
@@ -43,7 +43,7 @@
    "count": 20,
    "min": 62640,
    "median": 169800,
-   "max": 573010,
+   "max": 499800,
    "items": [
     {
      "title": "Chromebook CX14/14.0型 /インテル N50/メモリ 8GB /eMMC 64GB/ChromeOS/ピュアグレー CX1405CTA-S60592",
@@ -60,9 +60,9 @@
      "used": false
     },
     {
-     "title": "ミニノートパソコン/TENKU MOBILE S10 Plus/10.51型/Intel N150/メモリ 16GB/SSD 1TB/Windows 11Home TENKU-MOBILE-S10PLUS",
-     "price": 92800,
-     "url": "https://www.yodobashi.com/product/100000001009006331/",
+     "title": "ノートパソコン/15.6型/Intel N100/メモリ 8GB/SSD 256GB/Windows 11 Pro JA6-LPC1503",
+     "price": 94800,
+     "url": "https://www.yodobashi.com/product/100000001010252237/",
      "shop": "",
      "used": false
     }
@@ -104,9 +104,9 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 5,
+   "count": 6,
    "min": 71980,
-   "median": 119800,
+   "median": 129850,
    "max": 144980,
    "items": [
     {
@@ -138,7 +138,7 @@
    "used": false,
    "count": 7,
    "min": 89800,
-   "median": 179800,
+   "median": 209800,
    "max": 229800,
    "items": [
     {
@@ -182,7 +182,7 @@
     },
     {
      "title": "LG Electronics Japan ノートパソコン LG gram エッセンスホワイト 14Z90S-MA51J2 [14Z90SMA51J2]",
-     "price": 149800,
+     "price": 134800,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4989027028029%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10845033%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "エディオン 楽天市場店",
      "used": false
@@ -197,78 +197,85 @@
    ]
   },
   {
-   "site": "mercari",
-   "label": "メルカリ",
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
    "used": true,
-   "count": 6,
-   "min": 20000,
-   "median": 26350,
-   "max": 80000,
+   "count": 4,
+   "min": 22500,
+   "median": 29226,
+   "max": 36000,
    "items": [
     {
-     "title": "Microsoft Surface Laptop 2 外箱付き",
-     "price": 20000,
-     "url": "https://jp.mercari.com/item/m54546338520",
-     "shop": "メルカリ",
+     "title": "ノートパソコンメモリー SAMSUNG ／ DDR5 8GB 6400MHz × 2枚 = 16GB",
+     "price": 22500,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/b1255558242",
+     "shop": "",
      "used": true
     },
     {
-     "title": "希少なレッド ノートパソコン i7 Win11 オフィス付 SSD タッチパネル",
-     "price": 24500,
-     "url": "https://jp.mercari.com/item/m52117005761",
-     "shop": "メルカリ",
+     "title": "NEC VersaPro UltraLite VKT40C-9 Core i5 1130G7 1.1G/8GB/256GB/Windows11 Pro",
+     "price": 26000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/g1253868072",
+     "shop": "",
      "used": true
     },
     {
-     "title": "Lenovo ThinkPad L570 15.6インチ ノートパソコン",
-     "price": 25000,
-     "url": "https://jp.mercari.com/item/m68003817338",
-     "shop": "メルカリ",
+     "title": "1円~ Wi-Fi有 高スペック タッチパネル ノートパソコン 中古美品 DELL 7340 Core i7 1365U 16GB 512GB 高速SSD 無線LAN Windows11 Office済",
+     "price": 32451,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/c1255173139",
+     "shop": "",
      "used": true
     }
    ]
   },
   {
-   "site": "yahoo_auction",
-   "label": "Yahoo!オークション",
+   "site": "mercari",
+   "label": "メルカリ",
    "used": true,
-   "count": 2,
-   "min": 22000,
-   "median": 22900,
-   "max": 23800,
+   "count": 4,
+   "min": 22800,
+   "median": 25350,
+   "max": 29500,
    "items": [
     {
-     "title": "難あり NEC LAVIE ノートPC PC-N1550CAW AMD Ryzen5 5500U Radeon Graphics メモリ8GB 動作品 26l菊TK",
-     "price": 22000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/r1255427943",
-     "shop": "",
+     "title": "Windows11 i7 SSD ノートパソコン 富士通 PC",
+     "price": 22800,
+     "url": "https://jp.mercari.com/item/m17846539074",
+     "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "②IdeaPad L340-15API Ryzen 3 3200u メモリ8GB SSD256GB Ryzen5 ノートパソコンCorei5 Office2021 Corei7 Corei3 Ryzen7RyzenLenovoレノボ",
-     "price": 23800,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/j1254413485",
-     "shop": "",
+     "title": "Dell Inspiron 15 7559 ノートパソコン",
+     "price": 23000,
+     "url": "https://jp.mercari.com/item/m92111442078",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "Lenovo Ideapadノートパソコン",
+     "price": 27700,
+     "url": "https://jp.mercari.com/item/m47078754681",
+     "shop": "メルカリ",
      "used": true
     }
    ]
   }
  ],
  "newSummary": {
-  "min": 54612,
+  "min": 39800,
   "minSite": "rakuten",
   "minLabel": "楽天市場",
-  "minTitle": "楽天スーパーSALE 半額！ 2026年モデル ノートパソコン Windows11 第14世代 Intel Core i3/i5/i7 15.6型/16型/17型 メモリ16GB/32GB SSD最大1TB 日本語キーボード フルHD 高性",
-  "median": 153291,
+  "minTitle": "Windows11 ノートパソコン office付き 15.6インチワイド液晶 フルHD Intel Pentium GOLD 6500Y メモリ12GB 新品SSD256GB USB3.0 HDMI 日本語配列キーボード",
+  "median": 149825,
   "siteCount": 6,
-  "itemCount": 52
+  "itemCount": 53
  },
  "usedSummary": {
-  "min": 20000,
-  "minSite": "mercari",
-  "minLabel": "メルカリ",
-  "minTitle": "Microsoft Surface Laptop 2 外箱付き",
-  "median": 26350,
+  "min": 22500,
+  "minSite": "yahoo_auction",
+  "minLabel": "Yahoo!オークション",
+  "minTitle": "ノートパソコンメモリー SAMSUNG ／ DDR5 8GB 6400MHz × 2枚 = 16GB",
+  "median": 28300,
   "siteCount": 3,
   "itemCount": 10
  },
@@ -1050,6 +1057,23 @@
     "edion": 104280,
     "mercari": 20000,
     "yahoo_auction": 22000
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "newMin": 39800,
+   "newMedian": 149825,
+   "usedMin": 22500,
+   "usedMedian": 28300,
+   "sites": {
+    "rakuten": 39800,
+    "yodobashi": 62640,
+    "joshin": 66970,
+    "yahoo_shopping": 71980,
+    "biccamera": 89800,
+    "edion": 104280,
+    "yahoo_auction": 22500,
+    "mercari": 22800
    }
   }
  ]

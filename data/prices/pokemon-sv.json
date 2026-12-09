@@ -1,8 +1,8 @@
 {
  "slug": "pokemon-sv",
  "term": "ポケモン スカーレット・バイオレット",
- "date": "2026-12-09",
- "capturedAt": "2026-12-08T20:10:03.760Z",
+ "date": "2026-12-10",
+ "capturedAt": "2026-12-09T20:10:07.786Z",
  "sites": [
   {
    "site": "yodobashi",
@@ -80,32 +80,21 @@
    ]
   },
   {
-   "site": "mercari",
-   "label": "メルカリ",
-   "used": true,
-   "count": 1,
-   "min": 4000,
-   "median": 4000,
-   "max": 4000,
-   "items": [
-    {
-     "title": "ポケットモンスター スカーレット Nintendo Switch ソフト",
-     "price": 4000,
-     "url": "https://jp.mercari.com/item/m75776263773",
-     "shop": "メルカリ",
-     "used": true
-    }
-   ]
-  },
-  {
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 4,
-   "min": 7000,
-   "median": 7178,
-   "max": 7198,
+   "count": 5,
+   "min": 6666,
+   "median": 7164,
+   "max": 7194,
    "items": [
+    {
+     "title": "①Switch ジョイコン ポケモンSV 左右LR ポケットモンスター スカーレット・バイオレットエディション 赤 紫",
+     "price": 6666,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/k1254357154",
+     "shop": "",
+     "used": true
+    },
     {
      "title": "Switch ポケットモンスター バイオレット スカーレット",
      "price": 7000,
@@ -115,15 +104,8 @@
     },
     {
      "title": "2点 ポケットモンスター スカーレット、バイオレット",
-     "price": 7166,
+     "price": 7164,
      "url": "https://auctions.yahoo.co.jp/jp/auction/z741223710",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "2点 ポケットモンスター スカーレット、バイオレット",
-     "price": 7190,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z742617212",
      "shop": "",
      "used": true
     }
@@ -140,12 +122,12 @@
   "itemCount": 8
  },
  "usedSummary": {
-  "min": 4000,
-  "minSite": "mercari",
-  "minLabel": "メルカリ",
-  "minTitle": "ポケットモンスター スカーレット Nintendo Switch ソフト",
-  "median": 5589,
-  "siteCount": 2,
+  "min": 6666,
+  "minSite": "yahoo_auction",
+  "minLabel": "Yahoo!オークション",
+  "minTitle": "①Switch ジョイコン ポケモンSV 左右LR ポケットモンスター スカーレット・バイオレットエディション 赤 紫",
+  "median": 7164,
+  "siteCount": 1,
   "itemCount": 5
  },
  "history": [
@@ -757,6 +739,19 @@
     "yahoo_shopping": 6052,
     "mercari": 4000,
     "yahoo_auction": 7000
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "newMin": 3460,
+   "newMedian": 5980,
+   "usedMin": 6666,
+   "usedMedian": 7164,
+   "sites": {
+    "yodobashi": 3460,
+    "rakuten": 3500,
+    "yahoo_shopping": 6052,
+    "yahoo_auction": 6666
    }
   }
  ]
