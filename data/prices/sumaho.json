@@ -1,17 +1,17 @@
 {
  "slug": "sumaho",
  "term": "スマホ",
- "date": "2026-12-10",
- "capturedAt": "2026-12-09T20:10:07.786Z",
+ "date": "2026-12-11",
+ "capturedAt": "2026-12-10T20:10:04.789Z",
  "sites": [
   {
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 4,
+   "count": 8,
    "min": 20680,
-   "median": 43000,
-   "max": 81800,
+   "median": 39895,
+   "max": 82800,
    "items": [
     {
      "title": "motorola モトローラ moto g05(I) フレッシュラベンダー 本体 SIMフリー PB6N0002JP イオンモバイル",
@@ -21,18 +21,18 @@
      "used": false
     },
     {
-     "title": "iPhone SE 3 第3世代 128GB Cランク スマホ 本体 SIMフリー ミッドナイト レッド スターライト",
-     "price": 26800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnicosuma%2Fiphonese3-128-c.html",
-     "shop": "にこスマ",
-     "used": true
+     "title": "SIMフリー スマホ モトローラ motorola moto g06 PB9B0014JP スマートフォン Android メモリ 4GB 128GB タペストリーブルー",
+     "price": 22500,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftry3%2F4582239434185.html",
+     "shop": "トライスリー",
+     "used": false
     },
     {
-     "title": "iPhone SE 3 第3世代 64GB Aランク スマホ 本体 SIMフリー ミッドナイト レッド スターライト 美品",
-     "price": 26800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnicosuma%2Fiphonese3-64-a.html",
-     "shop": "にこスマ",
-     "used": true
+     "title": "新品未開封品 Ymobile版SIMフリー OPPO A5 5G A502OP グリーン 4549046155900",
+     "price": 24171,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpanda-mobile%2F4549046155900-n.html",
+     "shop": "panda mobile",
+     "used": false
     }
    ]
   },
@@ -40,10 +40,10 @@
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 13,
+   "count": 16,
    "min": 21900,
-   "median": 39980,
-   "max": 139800,
+   "median": 37940,
+   "max": 112800,
    "items": [
     {
      "title": "★楽天ランキング1位獲得 FOSSiBOT S5 S5 Pro SIMフリースマホ 本体 Android 15 16GB+128GB 32GB+256GB/1TB拡張可能 オクタコアプロセッサ 6000mAh 6.88インチ大画面 アンドロ",
@@ -54,7 +54,7 @@
     },
     {
      "title": "「未開封/未使用/国内版SIMフリー」Galaxy A25 5G 64GB docomo版 au/UQ版 ソフトバンク版 Yモバイル版 SIMフリー版 楽天版 ライトブルー ブルー ブラック 白ロム スマホ 本体 楽天モバイル対応",
-     "price": 21980,
+     "price": 22480,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbest1mobile%2Fgalaxya25%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbest1mobile%2Fi%2F10001575%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "デジタルトレーディング",
      "used": false
@@ -201,58 +201,51 @@
    ]
   },
   {
-   "site": "mercari",
-   "label": "メルカリ",
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
    "used": true,
-   "count": 14,
-   "min": 12000,
-   "median": 31800,
-   "max": 66000,
+   "count": 1,
+   "min": 12980,
+   "median": 12980,
+   "max": 12980,
    "items": [
     {
-     "title": "iPhone XR 64gb (PRODUCT)RED",
-     "price": 12000,
-     "url": "https://jp.mercari.com/item/m50486051090",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "SAMSUNG Galaxy A12 SiMフリー2台セット黒",
-     "price": 17000,
-     "url": "https://jp.mercari.com/item/m31657669270",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "iPhone 12 128GB SIMフリー",
-     "price": 19000,
-     "url": "https://jp.mercari.com/item/m23974470486",
-     "shop": "メルカリ",
+     "title": "docomo SIMフリー Xperia Ace III SO-53C",
+     "price": 12980,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/u1255630659",
+     "shop": "",
      "used": true
     }
    ]
   },
   {
-   "site": "yahoo_auction",
-   "label": "Yahoo!オークション",
+   "site": "mercari",
+   "label": "メルカリ",
    "used": true,
-   "count": 2,
-   "min": 16000,
-   "median": 21750,
-   "max": 27500,
+   "count": 13,
+   "min": 23500,
+   "median": 33000,
+   "max": 58900,
    "items": [
     {
-     "title": "Motorola moto g05 スマートフォン 本体 箱付き SIMフリー",
-     "price": 16000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z743632172",
-     "shop": "",
+     "title": "iPhone 12 128GB SIMフリー",
+     "price": 23500,
+     "url": "https://jp.mercari.com/item/m23974470486",
+     "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "AQUOS sense9 SH-53E ホワイト docomo 5G SIMフリー 6GB/128GB nanoSIM/eSIM スマホ本体 アンドロイド A1391",
-     "price": 27500,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/h1254315074",
-     "shop": "",
+     "title": "Apple iPhone SE 第3世代 128GB 本体",
+     "price": 23999,
+     "url": "https://jp.mercari.com/item/m52369295587",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "［美品］iPhone12 ホワイト 128GB SIMフリー 本体",
+     "price": 24600,
+     "url": "https://jp.mercari.com/item/m68869881051",
+     "shop": "メルカリ",
      "used": true
     }
    ]
@@ -265,16 +258,16 @@
   "minTitle": "motorola モトローラ moto g05(I) フレッシュラベンダー 本体 SIMフリー PB6N0002JP イオンモバイル",
   "median": 66000,
   "siteCount": 7,
-  "itemCount": 58
+  "itemCount": 65
  },
  "usedSummary": {
-  "min": 12000,
-  "minSite": "mercari",
-  "minLabel": "メルカリ",
-  "minTitle": "iPhone XR 64gb (PRODUCT)RED",
-  "median": 35300,
-  "siteCount": 4,
-  "itemCount": 30
+  "min": 12980,
+  "minSite": "yahoo_auction",
+  "minLabel": "Yahoo!オークション",
+  "minTitle": "docomo SIMフリー Xperia Ace III SO-53C",
+  "median": 33000,
+  "siteCount": 3,
+  "itemCount": 24
  },
  "history": [
   {
@@ -1077,6 +1070,24 @@
     "joshin": 77880,
     "mercari": 12000,
     "yahoo_auction": 16000
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "newMin": 20680,
+   "newMedian": 66000,
+   "usedMin": 12980,
+   "usedMedian": 33000,
+   "sites": {
+    "yahoo_shopping": 20680,
+    "rakuten": 21900,
+    "yodobashi": 31430,
+    "sofmap": 57980,
+    "biccamera": 57981,
+    "edion": 59300,
+    "joshin": 77880,
+    "yahoo_auction": 12980,
+    "mercari": 23500
    }
   }
  ]

@@ -1,8 +1,8 @@
 {
  "slug": "used-pc",
  "term": "中古PC",
- "date": "2026-12-10",
- "capturedAt": "2026-12-09T20:10:07.786Z",
+ "date": "2026-12-11",
+ "capturedAt": "2026-12-10T20:10:04.789Z",
  "sites": [
   {
    "site": "yahoo_shopping",
@@ -10,7 +10,7 @@
    "used": false,
    "count": 18,
    "min": 13258,
-   "median": 21900,
+   "median": 27800,
    "max": 69300,
    "items": [
     {
@@ -46,9 +46,16 @@
    "max": 32800,
    "items": [
     {
-     "title": "ノートパソコン 15.6インチ SSD512GB メモリ16GB Celeron 第10世代 Microsoft Office付き Windows11 富士通 Lifebook A5510 ノートパソコン 中古 PC パソコン 中古ノート ",
-     "price": 19800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flelib%2Foutlet-pc%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flelib%2Fi%2F10000000%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "title": "ノートパソコン 中古パソコン 15.6インチ SSD最大512GB メモリ最大16GB Core i5 第4世代 Microsoft Office付き Windows11 富士通 Lifebook A744 ノートパソコン PC パソコン ",
+     "price": 12800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flelib%2Foutlet-i5-3gen%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flelib%2Fi%2F10000006%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "L.I.B",
+     "used": true
+    },
+    {
+     "title": "ノートパソコン 中古 パソコン 15.6インチ 最大SSD512GB 最大メモリ16GB Corei5 8世代 Microsoft Office付き Windows11 東芝 dynabook B55 office搭載 ノートPC パソコン",
+     "price": 22800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flelib%2Fsony-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flelib%2Fi%2F10000051%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "L.I.B",
      "used": true
     },
@@ -57,13 +64,6 @@
      "price": 25800,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flelib%2Fi5-6gen-13inch%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flelib%2Fi%2F10000011%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "L.I.B",
-     "used": true
-    },
-    {
-     "title": "レビュー投稿 5年保証｜MS Office 2024 H&B 搭載｜中古ノートパソコン Windows11 Core i5 第8世代 メモリ 8GB SSD 256GB 15.6型 HD液晶 テンキー DVDドライブ搭載｜店長厳選 LIFE",
-     "price": 29800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fupc1114%2Fcorei5-sale%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fupc1114%2Fi%2F10002905%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "中古パソコン 遼南商店",
      "used": true
     }
    ]
@@ -93,7 +93,7 @@
    "count": 11,
    "min": 62640,
    "median": 164780,
-   "max": 340780,
+   "max": 296780,
    "items": [
     {
      "title": "Chromebook CX14/14.0型 /インテル N50/メモリ 8GB /eMMC 64GB/ChromeOS/ピュアグレー CX1405CTA-S60592",
@@ -111,7 +111,7 @@
     },
     {
      "title": "Chromebook CM15/15.6型/Kompanio 540/メモリ 8GB/eMMC 128GB/ChromeOS/ミスティグリーン CM1505CM4A-8128GR",
-     "price": 80420,
+     "price": 89800,
      "url": "https://www.yodobashi.com/product/100000001009946614/",
      "shop": "",
      "used": false
@@ -122,29 +122,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 12,
-   "min": 12000,
-   "median": 24000,
+   "count": 14,
+   "min": 10000,
+   "median": 23511,
    "max": 35000,
    "items": [
     {
-     "title": "富士通 LIFEBOOK AHシリーズ FMVA30E3W2 本体",
+     "title": "HP Laptop 15-db0xxx 中古品",
+     "price": 10000,
+     "url": "https://jp.mercari.com/item/m99701680533",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "ノートパソコンDynabook第六世代Core i5 SSD128G メモリ8G",
+     "price": 11800,
+     "url": "https://jp.mercari.com/item/m31607962831",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "富士通 LIFEBOOK U939/A ノートPC 本体",
      "price": 12000,
-     "url": "https://jp.mercari.com/item/m12678939329",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "2000円値引き中‼️Panasonic Let's note CF-SV9",
-     "price": 14000,
-     "url": "https://jp.mercari.com/item/m28973174874",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "高性能Windows11 Home お買い得中古ノートパソコン",
-     "price": 18000,
-     "url": "https://jp.mercari.com/item/m69479767525",
+     "url": "https://jp.mercari.com/item/m11652717886",
      "shop": "メルカリ",
      "used": true
     }
@@ -154,29 +154,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 10,
-   "min": 12000,
-   "median": 24000,
-   "max": 65000,
+   "count": 9,
+   "min": 11550,
+   "median": 23000,
+   "max": 35300,
    "items": [
     {
-     "title": "富士通 LIFEBOOK A5510/EX Core i5 10210U 1.6GHz/8GB/120GB(SSD)/Multi/15.6W",
-     "price": 12000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/l1255325715",
+     "title": "1円~ Wi-Fi有 中古ノートパソコン パナソニック LV78DKVS Core i7 8650U 16GB 512GB 高速SSD DVDマルチ 無線LAN Windows11 Office 即使用可",
+     "price": 11550,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/l1255189015",
      "shop": "",
      "used": true
     },
     {
-     "title": "秋セール WiFi有 中古ノートパソコン パナソニック SV9RFLVS Core i5 10310U 8GB 256GB 高速SSD 無線LAN カメラ Windows11 Office 即使用可",
-     "price": 14850,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/d1254742819",
+     "title": "nec versapro PC-VK540CZDB amd ryzen 5 5500U 中古パソコン メモリ8GB Win 11 NVMe SSD 256GB 13.3 フルHD LAPTOP",
+     "price": 12424,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/b1245618278",
      "shop": "",
      "used": true
     },
     {
-     "title": "FUJITSU LIFEBOOK A749/A FMVA61013 パソコン 中古 i5第8世代 ノートPC Core i5-8365U メモリ8GB SSD256GB 15.6 i5 8th gen laptop",
-     "price": 17500,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/p1255139988",
+     "title": "中古ノートパソコン ★Windows11★ hp Core i5-8265U/@1.60/8GB/M.2 256GB/13インチ以上★8128",
+     "price": 13000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/r1255431497",
      "shop": "",
      "used": true
     }
@@ -193,13 +193,13 @@
   "itemCount": 13
  },
  "usedSummary": {
-  "min": 12000,
+  "min": 10000,
   "minSite": "mercari",
   "minLabel": "メルカリ",
-  "minTitle": "富士通 LIFEBOOK AHシリーズ FMVA30E3W2 本体",
-  "median": 24000,
+  "minTitle": "HP Laptop 15-db0xxx 中古品",
+  "median": 25656,
   "siteCount": 4,
-  "itemCount": 55
+  "itemCount": 56
  },
  "history": [
   {
@@ -857,6 +857,21 @@
     "yodobashi": 62640,
     "mercari": 12000,
     "yahoo_auction": 12000
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "newMin": 32800,
+   "newMedian": 47165,
+   "usedMin": 10000,
+   "usedMedian": 25656,
+   "sites": {
+    "yahoo_shopping": 13258,
+    "rakuten": 32800,
+    "sofmap": 47165,
+    "yodobashi": 62640,
+    "mercari": 10000,
+    "yahoo_auction": 11550
    }
   }
  ]

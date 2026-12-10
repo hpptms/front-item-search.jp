@@ -1,16 +1,16 @@
 {
  "slug": "comic-set",
  "term": "コミック 全巻セット",
- "date": "2026-12-10",
- "capturedAt": "2026-12-09T20:10:07.786Z",
+ "date": "2026-12-11",
+ "capturedAt": "2026-12-10T20:10:04.789Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 6,
+   "count": 5,
    "min": 4799,
-   "median": 8150,
+   "median": 6300,
    "max": 21912,
    "items": [
     {
@@ -108,22 +108,22 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 9,
+   "count": 7,
    "min": 2000,
    "median": 3000,
-   "max": 4800,
+   "max": 6300,
    "items": [
     {
-     "title": "泌尿器科医 一本木守！ 全巻セット",
+     "title": "瞬きもせず 文庫版 全4巻完結セット",
      "price": 2000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/k1254974233",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/d1251436670",
      "shop": "",
      "used": true
     },
     {
-     "title": "キャッツアイ 全巻セット 北条司",
-     "price": 2475,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/k1255583545",
+     "title": "ヨコハマ物語 全８巻 大和和紀 全巻セット 講談社コミックスフレンド 5-8巻初版 少女マンガ",
+     "price": 2000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/s1255585592",
      "shop": "",
      "used": true
     },
@@ -140,29 +140,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 15,
-   "min": 3500,
-   "median": 6000,
-   "max": 14200,
+   "count": 11,
+   "min": 3000,
+   "median": 4900,
+   "max": 11500,
    "items": [
     {
-     "title": "ダイヤのA 全巻セット 1～47巻",
+     "title": "YAIBA 全巻",
+     "price": 3000,
+     "url": "https://jp.mercari.com/item/m26785562841",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "SLAM DUNK スラムダンク 全巻セット 井上雄彦",
      "price": 3500,
-     "url": "https://jp.mercari.com/item/m52278544260",
+     "url": "https://jp.mercari.com/item/m48570788809",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "暗殺教室 全21巻 全巻セット 完結 初版16冊 帯付き5冊 松井優征",
-     "price": 3980,
-     "url": "https://jp.mercari.com/item/m33059190631",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "DEATH NOTE デスノート 全巻セット1-13巻 初版あり・帯付き多数",
-     "price": 4000,
-     "url": "https://jp.mercari.com/item/m68476563131",
+     "title": "花より男子完全版全巻セット",
+     "price": 3500,
+     "url": "https://jp.mercari.com/item/m32956762836",
      "shop": "メルカリ",
      "used": true
     }
@@ -176,16 +176,16 @@
   "minTitle": "あひるの空 コミック 1-50巻セット（コミック） 全巻セット",
   "median": 18079,
   "siteCount": 4,
-  "itemCount": 28
+  "itemCount": 27
  },
  "usedSummary": {
   "min": 2000,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "泌尿器科医 一本木守！ 全巻セット",
-  "median": 4500,
+  "minTitle": "瞬きもせず 文庫版 全4巻完結セット",
+  "median": 3950,
   "siteCount": 2,
-  "itemCount": 24
+  "itemCount": 18
  },
  "history": [
   {
@@ -835,6 +835,21 @@
     "yodobashi": 24948,
     "yahoo_auction": 2000,
     "mercari": 3500
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "newMin": 4799,
+   "newMedian": 18079,
+   "usedMin": 2000,
+   "usedMedian": 3950,
+   "sites": {
+    "rakuten": 4799,
+    "yahoo_shopping": 5940,
+    "biccamera": 20900,
+    "yodobashi": 24948,
+    "yahoo_auction": 2000,
+    "mercari": 3000
    }
   }
  ]
