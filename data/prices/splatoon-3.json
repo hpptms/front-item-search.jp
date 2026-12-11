@@ -1,25 +1,18 @@
 {
  "slug": "splatoon-3",
  "term": "スプラトゥーン3",
- "date": "2026-12-11",
- "capturedAt": "2026-12-10T20:10:04.789Z",
+ "date": "2026-12-12",
+ "capturedAt": "2026-12-11T20:10:06.325Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 10,
-   "min": 4970,
-   "median": 5815,
+   "count": 9,
+   "min": 5080,
+   "median": 5780,
    "max": 6198,
    "items": [
-    {
-     "title": "Switch スプラトゥーン3 (ニンテンドースイッチ)",
-     "price": 4970,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frenet3%2F0013561730%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frenet3%2Fi%2F12849975%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "ネットオフ楽天市場支店",
-     "used": false
-    },
     {
      "title": "スプラトゥーン 3ソフト:ニンテンドーSwitchソフト／任天堂キャラクター・ゲーム",
      "price": 5080,
@@ -33,6 +26,13 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmediaworldkaitoriworld%2F10461398001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmediaworldkaitoriworld%2Fi%2F10400660%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "メディアワールド 販売&買取SHOP",
      "used": false
+    },
+    {
+     "title": "Switch スプラトゥーン3 (ニンテンドースイッチ)",
+     "price": 5196,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frenet3%2F0013561730%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frenet3%2Fi%2F12849975%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "ネットオフ楽天市場支店",
+     "used": false
     }
    ]
   },
@@ -40,7 +40,7 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 6,
+   "count": 7,
    "min": 5170,
    "median": 5950,
    "max": 6240,
@@ -115,10 +115,10 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 12,
+   "count": 11,
    "min": 2500,
-   "median": 3490,
-   "max": 4399,
+   "median": 3580,
+   "max": 4199,
    "items": [
     {
      "title": "Nintendo Switch Proコントローラー スプラトゥーン3エディション",
@@ -136,7 +136,7 @@
     },
     {
      "title": "Switch スプラトゥーン3 ゲームソフト ニンテンドースイッチ 1A0206-126hm/F8",
-     "price": 2530,
+     "price": 2640,
      "url": "https://auctions.yahoo.co.jp/jp/auction/1255691395",
      "shop": "",
      "used": true
@@ -147,29 +147,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 13,
-   "min": 3300,
-   "median": 4200,
-   "max": 5200,
+   "count": 15,
+   "min": 3800,
+   "median": 4000,
+   "max": 4300,
    "items": [
     {
-     "title": "Nintendo Switch Proコントローラー スプラトゥーン3",
-     "price": 3300,
-     "url": "https://jp.mercari.com/item/m63662785146",
+     "title": "Nintendo Switch スプラトゥーン3 ソフト",
+     "price": 3800,
+     "url": "https://jp.mercari.com/item/m47359992305",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "スプラトゥーン3 ソフト Switch",
-     "price": 3900,
-     "url": "https://jp.mercari.com/item/m57582977504",
+     "title": "スプラトゥーン3 Nintendo Switch",
+     "price": 3800,
+     "url": "https://jp.mercari.com/item/m47692473309",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "スプラトゥーン3 Switch ソフトのみ",
-     "price": 4000,
-     "url": "https://jp.mercari.com/item/m80131316876",
+     "title": "Nintendo スプラトゥーン3 switchソフト",
+     "price": 3800,
+     "url": "https://jp.mercari.com/item/m38207490101",
      "shop": "メルカリ",
      "used": true
     }
@@ -177,11 +177,11 @@
   }
  ],
  "newSummary": {
-  "min": 4970,
+  "min": 5080,
   "minSite": "rakuten",
   "minLabel": "楽天市場",
-  "minTitle": "Switch スプラトゥーン3 (ニンテンドースイッチ)",
-  "median": 5883,
+  "minTitle": "スプラトゥーン 3ソフト:ニンテンドーSwitchソフト／任天堂キャラクター・ゲーム",
+  "median": 5865,
   "siteCount": 4,
   "itemCount": 19
  },
@@ -190,9 +190,9 @@
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
   "minTitle": "Nintendo Switch Proコントローラー スプラトゥーン3エディション",
-  "median": 4200,
+  "median": 4000,
   "siteCount": 3,
-  "itemCount": 27
+  "itemCount": 29
  },
  "history": [
   {
@@ -912,6 +912,21 @@
     "yodobashi": 5980,
     "yahoo_auction": 2500,
     "mercari": 3300
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "newMin": 5080,
+   "newMedian": 5865,
+   "usedMin": 2500,
+   "usedMedian": 4000,
+   "sites": {
+    "rakuten": 5080,
+    "yahoo_shopping": 5170,
+    "joshin": 5780,
+    "yodobashi": 5980,
+    "yahoo_auction": 2500,
+    "mercari": 3800
    }
   }
  ]

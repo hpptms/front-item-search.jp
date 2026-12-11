@@ -1,16 +1,16 @@
 {
  "slug": "comic-set",
  "term": "コミック 全巻セット",
- "date": "2026-12-11",
- "capturedAt": "2026-12-10T20:10:04.789Z",
+ "date": "2026-12-12",
+ "capturedAt": "2026-12-11T20:10:06.325Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 5,
+   "count": 7,
    "min": 4799,
-   "median": 6300,
+   "median": 10000,
    "max": 21912,
    "items": [
     {
@@ -22,14 +22,14 @@
     },
     {
      "title": "封神演義 ＜1〜23巻完結＞ 藤崎竜",
-     "price": 5650,
+     "price": 5600,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomicset%2F10000309%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcomicset%2Fi%2F10000309%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "もったいない本舗 楽天市場店",
      "used": false
     },
     {
      "title": "バガボンド ＜1〜37巻＞ 井上 雄彦",
-     "price": 6300,
+     "price": 6250,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomicset%2F10000341%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcomicset%2Fi%2F10000341%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "もったいない本舗 楽天市場店",
      "used": false
@@ -53,16 +53,16 @@
      "used": false
     },
     {
-     "title": "[12月下旬より発送予定]新品 / ドラゴンボール超 (1-24巻 最新刊) 全巻セット[入荷予約]",
-     "price": 11902,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm8880471660.html",
+     "title": "[1月下旬より発送予定]新品 / 新装版 動物のお医者さん (1-12巻 全巻) 全巻セット[入荷予約]",
+     "price": 9240,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm6890481372.html",
      "shop": "漫画全巻ドットコム Yahoo!ショッピング店",
      "used": false
     },
     {
-     "title": "1月上旬より発送予定 / 新品 / ちいかわ なんか小さくてかわいいやつ (1-9巻 最新刊) 全巻セット / 入荷予約",
-     "price": 12595,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm2560436932.html",
+     "title": "[12月下旬より発送予定]新品 / ドラゴンボール超 (1-24巻 最新刊) 全巻セット[入荷予約]",
+     "price": 11902,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm8880471660.html",
      "shop": "漫画全巻ドットコム Yahoo!ショッピング店",
      "used": false
     }
@@ -105,65 +105,65 @@
    ]
   },
   {
-   "site": "yahoo_auction",
-   "label": "Yahoo!オークション",
+   "site": "mercari",
+   "label": "メルカリ",
    "used": true,
-   "count": 7,
+   "count": 12,
    "min": 2000,
-   "median": 3000,
-   "max": 6300,
+   "median": 4200,
+   "max": 13000,
    "items": [
     {
-     "title": "瞬きもせず 文庫版 全4巻完結セット",
+     "title": "北斗の拳 全巻セット",
      "price": 2000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/d1251436670",
-     "shop": "",
+     "url": "https://jp.mercari.com/item/m59584958854",
+     "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "ヨコハマ物語 全８巻 大和和紀 全巻セット 講談社コミックスフレンド 5-8巻初版 少女マンガ",
-     "price": 2000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/s1255585592",
-     "shop": "",
+     "title": "漫画 全巻セット まとめ売り",
+     "price": 2222,
+     "url": "https://jp.mercari.com/item/m97708698085",
+     "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "H2 全巻セット あだち充 送料込み 少年サンデーコミックス",
-     "price": 2500,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/b1253851268",
-     "shop": "",
+     "title": "GetBackers 奪還屋 (ゲットバッカーズ)全巻セット 1-39巻＋裏",
+     "price": 2600,
+     "url": "https://jp.mercari.com/item/m55304775506",
+     "shop": "メルカリ",
      "used": true
     }
    ]
   },
   {
-   "site": "mercari",
-   "label": "メルカリ",
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
    "used": true,
-   "count": 11,
-   "min": 3000,
-   "median": 4900,
-   "max": 11500,
+   "count": 14,
+   "min": 2200,
+   "median": 3450,
+   "max": 6800,
    "items": [
     {
-     "title": "YAIBA 全巻",
-     "price": 3000,
-     "url": "https://jp.mercari.com/item/m26785562841",
-     "shop": "メルカリ",
+     "title": "進撃の巨人 1巻～34巻+3冊 諫山創 -送料無料 コミックセット-",
+     "price": 2200,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/s1255863222",
+     "shop": "",
      "used": true
     },
     {
-     "title": "SLAM DUNK スラムダンク 全巻セット 井上雄彦",
-     "price": 3500,
-     "url": "https://jp.mercari.com/item/m48570788809",
-     "shop": "メルカリ",
+     "title": "完結セット 全巻初版 全巻帯付き 封神演義 集英社文庫 全12巻 藤崎竜",
+     "price": 2400,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/c1255145817",
+     "shop": "",
      "used": true
     },
     {
-     "title": "花より男子完全版全巻セット",
-     "price": 3500,
-     "url": "https://jp.mercari.com/item/m32956762836",
-     "shop": "メルカリ",
+     "title": "惑星ロボダンガードA 全2巻完結セット 松本零士 秋田書店サンデーコミックス 全巻初版",
+     "price": 2500,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/d1255681229",
+     "shop": "",
      "used": true
     }
    ]
@@ -176,16 +176,16 @@
   "minTitle": "あひるの空 コミック 1-50巻セット（コミック） 全巻セット",
   "median": 18079,
   "siteCount": 4,
-  "itemCount": 27
+  "itemCount": 29
  },
  "usedSummary": {
   "min": 2000,
-  "minSite": "yahoo_auction",
-  "minLabel": "Yahoo!オークション",
-  "minTitle": "瞬きもせず 文庫版 全4巻完結セット",
-  "median": 3950,
+  "minSite": "mercari",
+  "minLabel": "メルカリ",
+  "minTitle": "北斗の拳 全巻セット",
+  "median": 3825,
   "siteCount": 2,
-  "itemCount": 18
+  "itemCount": 26
  },
  "history": [
   {
@@ -850,6 +850,21 @@
     "yodobashi": 24948,
     "yahoo_auction": 2000,
     "mercari": 3000
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "newMin": 4799,
+   "newMedian": 18079,
+   "usedMin": 2000,
+   "usedMedian": 3825,
+   "sites": {
+    "rakuten": 4799,
+    "yahoo_shopping": 5940,
+    "biccamera": 20900,
+    "yodobashi": 24948,
+    "mercari": 2000,
+    "yahoo_auction": 2200
    }
   }
  ]

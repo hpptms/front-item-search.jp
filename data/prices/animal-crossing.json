@@ -1,28 +1,21 @@
 {
  "slug": "animal-crossing",
  "term": "あつまれ どうぶつの森",
- "date": "2026-12-11",
- "capturedAt": "2026-12-10T20:10:04.789Z",
+ "date": "2026-12-12",
+ "capturedAt": "2026-12-11T20:10:06.325Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
    "count": 18,
-   "min": 4100,
+   "min": 4280,
    "median": 5505,
    "max": 6770,
    "items": [
     {
-     "title": "● あつまれ どうぶつの森 Switch",
-     "price": 4100,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftreasure-eight%2F001-032-200514-0001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftreasure-eight%2Fi%2F10003382%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "お宝プラス",
-     "used": false
-    },
-    {
      "title": "[Switch] あつまれ どうぶつの森 任天堂 (20200320)",
-     "price": 4180,
+     "price": 4280,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmediaworldkaitoriworld%2F10460645001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmediaworldkaitoriworld%2Fi%2F10282351%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "メディアワールド 販売&買取SHOP",
      "used": false
@@ -33,6 +26,13 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frenet3%2F0013074975%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frenet3%2Fi%2F12225662%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "ネットオフ楽天市場支店",
      "used": false
+    },
+    {
+     "title": "Switch あつまれ どうぶつの森 (ニンテンドースイッチ)",
+     "price": 4292,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frenet20%2Fr0013074975%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frenet20%2Fi%2F10964688%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "ネットオフ 送料がお得店",
+     "used": false
     }
    ]
   },
@@ -40,7 +40,7 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 12,
+   "count": 14,
    "min": 4292,
    "median": 5710,
    "max": 6770,
@@ -61,7 +61,7 @@
     },
     {
      "title": "あつまれ どうぶつの森 Switch 用ソフト（パッケージ版）",
-     "price": 5275,
+     "price": 5249,
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flive2%2F4902370545319.html",
      "shop": "らいぶshop2号店",
      "used": false
@@ -172,29 +172,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 13,
-   "min": 2530,
-   "median": 3410,
+   "count": 10,
+   "min": 2900,
+   "median": 4190,
    "max": 5300,
    "items": [
     {
-     "title": "★中古★Nintendo Switchソフト あつまれ どうぶつの森 (あつ森)★",
-     "price": 2530,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/w1255402767",
+     "title": "Nintendo Switch あつまれ どうぶつの森",
+     "price": 2900,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/n1255101420",
      "shop": "",
      "used": true
     },
     {
-     "title": "★中古★Nintendo Switchソフト あつまれ どうぶつの森 (あつ森)★",
-     "price": 2535,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/w1255367660",
+     "title": "Nintendo Switch あつまれ どうぶつの森",
+     "price": 3200,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/b1255894710",
      "shop": "",
      "used": true
     },
     {
-     "title": "中古品 ゲーム Nintendo switch ニンテンドースイッチ ソフト あつまれどうぶつの森 箱付き",
-     "price": 2640,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/s1255554696",
+     "title": "あつまれ どうぶつの森 動作確認済み 中古",
+     "price": 3200,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/1255888518",
      "shop": "",
      "used": true
     }
@@ -204,29 +204,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 14,
-   "min": 3300,
-   "median": 4056,
-   "max": 5500,
+   "count": 18,
+   "min": 3000,
+   "median": 3800,
+   "max": 6200,
    "items": [
     {
-     "title": "w*様 Nintendo Switch あつまれ どうぶつの森 ソフトのみ",
-     "price": 3300,
-     "url": "https://jp.mercari.com/item/m79243261862",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "Nintendo Switch あつまれ どうぶつの森 ソフトのみ",
-     "price": 3500,
-     "url": "https://jp.mercari.com/item/m70366923879",
+     "title": "動作確認済 Switch あつまれ どうぶつの森 ソフト パッケージ版",
+     "price": 3000,
+     "url": "https://jp.mercari.com/item/m67940025197",
      "shop": "メルカリ",
      "used": true
     },
     {
      "title": "あつまれ どうぶつの森 Nintendo Switch ソフト",
-     "price": 3600,
-     "url": "https://jp.mercari.com/item/m65540654404",
+     "price": 3100,
+     "url": "https://jp.mercari.com/item/m47974773087",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "Nintendo Switch あつまれ どうぶつの森 ソフト",
+     "price": 3300,
+     "url": "https://jp.mercari.com/item/m18451373672",
      "shop": "メルカリ",
      "used": true
     }
@@ -234,22 +234,22 @@
   }
  ],
  "newSummary": {
-  "min": 4100,
+  "min": 4280,
   "minSite": "rakuten",
   "minLabel": "楽天市場",
-  "minTitle": "● あつまれ どうぶつの森 Switch",
+  "minTitle": "[Switch] あつまれ どうぶつの森 任天堂 (20200320)",
   "median": 5870,
   "siteCount": 6,
-  "itemCount": 39
+  "itemCount": 41
  },
  "usedSummary": {
-  "min": 2530,
+  "min": 2900,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "★中古★Nintendo Switchソフト あつまれ どうぶつの森 (あつ森)★",
-  "median": 3733,
+  "minTitle": "Nintendo Switch あつまれ どうぶつの森",
+  "median": 3995,
   "siteCount": 2,
-  "itemCount": 27
+  "itemCount": 28
  },
  "history": [
   {
@@ -1013,6 +1013,23 @@
     "biccamera": 6240,
     "yahoo_auction": 2530,
     "mercari": 3300
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "newMin": 4280,
+   "newMedian": 5870,
+   "usedMin": 2900,
+   "usedMedian": 3995,
+   "sites": {
+    "rakuten": 4280,
+    "yahoo_shopping": 4292,
+    "edion": 5730,
+    "joshin": 5750,
+    "yodobashi": 5920,
+    "biccamera": 6240,
+    "yahoo_auction": 2900,
+    "mercari": 3000
    }
   }
  ]
