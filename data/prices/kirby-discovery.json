@@ -1,16 +1,16 @@
 {
  "slug": "kirby-discovery",
  "term": "星のカービィ ディスカバリー",
- "date": "2026-12-12",
- "capturedAt": "2026-12-11T20:10:06.325Z",
+ "date": "2026-12-13",
+ "capturedAt": "2026-12-12T20:10:06.091Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 18,
+   "count": 17,
    "min": 4518,
-   "median": 5947,
+   "median": 5914,
    "max": 8140,
    "items": [
     {
@@ -21,10 +21,10 @@
      "used": false
     },
     {
-     "title": "星のカービィ ディスカバリー Switch ソフト",
+     "title": "Nintendo Switch 任天堂 ゲームソフト 星のカービィディスカバリー お祝い ギフト [ラッピング対応不可] R-LOGI",
      "price": 5639,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flcs-live%2F10009657%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flcs-live%2Fi%2F10009657%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "らいぶshop",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsokutei%2F4902370549454%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsokutei%2Fi%2F10130362%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "MoriMoriStore(測定の森)",
      "used": false
     },
     {
@@ -32,38 +32,6 @@
      "price": 5640,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-worldichi%2F4902370549454%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-worldichi%2Fi%2F10013038%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "電子問屋ワールドいち",
-     "used": false
-    }
-   ]
-  },
-  {
-   "site": "yahoo_shopping",
-   "label": "Yahoo!ショッピング",
-   "used": false,
-   "count": 14,
-   "min": 5660,
-   "median": 7628,
-   "max": 8280,
-   "items": [
-    {
-     "title": "任天堂 星のカービィ ディスカバリー Switch用ソフト（パッケージ版）",
-     "price": 5660,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flight-hikari%2F4902370549454.html",
-     "shop": "らいぶshop",
-     "used": false
-    },
-    {
-     "title": "任天堂 (Switch)星のカービィ ディスカバリー星のカービィ 返品種別B",
-     "price": 5850,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4902370549454-54-40560.html",
-     "shop": "Joshin web",
-     "used": false
-    },
-    {
-     "title": "星のカービィ ディスカバリー パッケージ版 Nintendo Switch ソフト ニンテンドー スイッチ 任天堂 ゲーム",
-     "price": 5850,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhsmtoys-p%2Fswitch-kabiidisc.html",
-     "shop": "みえるモバイル旧hsmtoys",
      "used": false
     }
    ]
@@ -126,6 +94,38 @@
    ]
   },
   {
+   "site": "yahoo_shopping",
+   "label": "Yahoo!ショッピング",
+   "used": false,
+   "count": 14,
+   "min": 5772,
+   "median": 7628,
+   "max": 8577,
+   "items": [
+    {
+     "title": "Nintendo Switch 任天堂 ゲームソフト 星のカービィディスカバリー[ラッピング不可] R-LOGI",
+     "price": 5772,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokutei%2F4902370549454.html",
+     "shop": "測定の森 2号店",
+     "used": false
+    },
+    {
+     "title": "Nintendo Switch 任天堂 ゲームソフト 星のカービィディスカバリー[ラッピング不可] R-LOGI",
+     "price": 5772,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokuteikiya%2F4902370549454.html",
+     "shop": "測定の森Yahoo!ショッピング店",
+     "used": false
+    },
+    {
+     "title": "任天堂 (Switch)星のカービィ ディスカバリー星のカービィ 返品種別B",
+     "price": 5850,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4902370549454-54-40560.html",
+     "shop": "Joshin web",
+     "used": false
+    }
+   ]
+  },
+  {
    "site": "biccamera",
    "label": "ビックカメラ",
    "used": false,
@@ -147,22 +147,15 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 16,
-   "min": 2750,
-   "median": 4451,
-   "max": 6900,
+   "count": 13,
+   "min": 2970,
+   "median": 4500,
+   "max": 6500,
    "items": [
     {
      "title": "星のカービィ ディスカバリー Nintendo Switch",
-     "price": 2750,
+     "price": 2970,
      "url": "https://auctions.yahoo.co.jp/jp/auction/1255684325",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "1円～⑥ Nintendo Switch 2 ソフト 星のカービィ ディスカバリー Switch 2 Edition スターリーワールド 任天堂 #④010",
-     "price": 2800,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/m1255435294",
      "shop": "",
      "used": true
     },
@@ -172,6 +165,13 @@
      "url": "https://auctions.yahoo.co.jp/jp/auction/p1255350078",
      "shop": "",
      "used": true
+    },
+    {
+     "title": "Nintendo Switch 星のカービィ ディスカバリー",
+     "price": 3400,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/t1254215028",
+     "shop": "",
+     "used": true
     }
    ]
   },
@@ -179,11 +179,18 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 10,
-   "min": 3729,
-   "median": 4240,
+   "count": 11,
+   "min": 3680,
+   "median": 4280,
    "max": 7990,
    "items": [
+    {
+     "title": "switch 星のカービィ ディスカバリー",
+     "price": 3680,
+     "url": "https://jp.mercari.com/item/m16297672893",
+     "shop": "メルカリ",
+     "used": true
+    },
     {
      "title": "ニンテンドースイッチソフト 星のカービィ ディスカバリー",
      "price": 3729,
@@ -192,16 +199,9 @@
      "used": true
     },
     {
-     "title": "switch 星のカービィ ディスカバリー",
-     "price": 3800,
-     "url": "https://jp.mercari.com/item/m16297672893",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "星のカービィ ディスカバリー Nintendo Switch",
-     "price": 4000,
-     "url": "https://jp.mercari.com/item/m66493388406",
+     "title": "ニンテンドースイッチソフト 星のカービィ ディスカバリー",
+     "price": 3817,
+     "url": "https://jp.mercari.com/shops/product/2JWkuRU44pnfrzE96k4D7W",
      "shop": "メルカリ",
      "used": true
     }
@@ -215,16 +215,16 @@
   "minTitle": "Switch 星のカービィ ディスカバリー (ニンテンドースイッチ)",
   "median": 7170,
   "siteCount": 5,
-  "itemCount": 39
+  "itemCount": 38
  },
  "usedSummary": {
-  "min": 2750,
+  "min": 2970,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
   "minTitle": "星のカービィ ディスカバリー Nintendo Switch",
-  "median": 4451,
+  "median": 4500,
   "siteCount": 3,
-  "itemCount": 28
+  "itemCount": 26
  },
  "history": [
   {
@@ -1012,6 +1012,22 @@
     "biccamera": 8140,
     "yahoo_auction": 2750,
     "mercari": 3729
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "newMin": 4518,
+   "newMedian": 7170,
+   "usedMin": 2970,
+   "usedMedian": 4500,
+   "sites": {
+    "rakuten": 4518,
+    "joshin": 5720,
+    "yodobashi": 5740,
+    "yahoo_shopping": 5772,
+    "biccamera": 8140,
+    "yahoo_auction": 2970,
+    "mercari": 3680
    }
   }
  ]

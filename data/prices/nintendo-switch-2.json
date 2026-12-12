@@ -1,21 +1,21 @@
 {
  "slug": "nintendo-switch-2",
  "term": "Nintendo Switch 2",
- "date": "2026-12-12",
- "capturedAt": "2026-12-11T20:10:06.325Z",
+ "date": "2026-12-13",
+ "capturedAt": "2026-12-12T20:10:06.091Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
    "count": 15,
-   "min": 52800,
-   "median": 60978,
+   "min": 46800,
+   "median": 60979,
    "max": 67805,
    "items": [
     {
      "title": "Nintendo Switch2（日本国内専用）",
-     "price": 52800,
+     "price": 46800,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fworldmobile%2Fnintendo-switch2-abc%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fworldmobile%2Fi%2F10021430%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "WORLDMOBILE",
      "used": false
@@ -28,10 +28,10 @@
      "used": false
     },
     {
-     "title": "Nintendo Switch2 日本語 国内専用 ニンテンドー スイッチ2 本体 任天堂 新型 送料無料 任天堂switch2 BEE-S-KB6CA",
-     "price": 59790,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Farianna%2F4902370553024%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Farianna%2Fi%2F10000263%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "arianna 楽天市場店",
+     "title": "[Switch2] (本体) Nintendo Switch 2(ニンテンドースイッチ2)(日本語・国内専用) 任天堂(BEE-S-KB6CA)(20250605)",
+     "price": 57800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmediaworldkaitoriworld%2F10013096001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmediaworldkaitoriworld%2Fi%2F10817652%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "メディアワールド 販売&買取SHOP",
      "used": false
     }
    ]
@@ -42,7 +42,7 @@
    "used": false,
    "count": 16,
    "min": 59590,
-   "median": 62593,
+   "median": 62504,
    "max": 64800,
    "items": [
     {
@@ -53,17 +53,17 @@
      "used": false
     },
     {
+     "title": "Nintendo Switch 2 国内版 BEE-S-KB6CA",
+     "price": 59784,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaikyou%2F4902370553024.html",
+     "shop": "モバイル販売",
+     "used": false
+    },
+    {
      "title": "Nintendo Switch 2 日本語・国内専用 BEE-S-KB6CA 本体 任天堂 スイッチ2 平日14時までのご注文で当日発送 全国送料無料（一部地域を除く）",
      "price": 59785,
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flight-hikari%2F4902370553024.html",
      "shop": "らいぶshop",
-     "used": false
-    },
-    {
-     "title": "Nintendo Switch 2 国内版 BEE-S-KB6CA",
-     "price": 59799,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaikyou%2F4902370553024.html",
-     "shop": "モバイル販売",
      "used": false
     }
    ]
@@ -133,85 +133,85 @@
    ]
   },
   {
-   "site": "mercari",
-   "label": "メルカリ",
-   "used": true,
-   "count": 13,
-   "min": 40000,
-   "median": 52800,
-   "max": 60000,
-   "items": [
-    {
-     "title": "⭐️Nintendo Switch 2 本体 日本語・国内専用版⭐️※新品未開封品※",
-     "price": 40000,
-     "url": "https://jp.mercari.com/item/m20571342404",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "⭐️Nintendo Switch 2 本体 日本語・国内専用版⭐️ 未使用未開封品",
-     "price": 40100,
-     "url": "https://jp.mercari.com/item/m71517787408",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "Nintendo Switch2本体（日本語/国内専用） 中古",
-     "price": 41000,
-     "url": "https://jp.mercari.com/item/m70479610951",
-     "shop": "メルカリ",
-     "used": true
-    }
-   ]
-  },
-  {
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 18,
-   "min": 41550,
-   "median": 50500,
-   "max": 58300,
+   "count": 16,
+   "min": 40000,
+   "median": 48750,
+   "max": 62000,
    "items": [
     {
-     "title": "MIN Nintendo Switch 2 ニンテンドー スイッチ2 ゲーム機 任天堂 マリオ〈035-261210-em-02-IWA〉",
-     "price": 41550,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/p1255679459",
+     "title": "任天堂 Nintendo Switch2 日本語・国内専用です",
+     "price": 40000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/w1255972086",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "Nintendo Switch2本体",
+     "price": 43800,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z745797570",
      "shop": "",
      "used": true
     },
     {
      "title": "任天堂 Nintendo Switch2/ニンテンドースイッチ2 日本語・国内専用 BEE-001 簡易動作確認済み /060",
-     "price": 42900,
+     "price": 44000,
      "url": "https://auctions.yahoo.co.jp/jp/auction/f1255714535",
      "shop": "",
      "used": true
+    }
+   ]
+  },
+  {
+   "site": "mercari",
+   "label": "メルカリ",
+   "used": true,
+   "count": 15,
+   "min": 45300,
+   "median": 49900,
+   "max": 56980,
+   "items": [
+    {
+     "title": "Nintendo Switch 2 国内版 本体",
+     "price": 45300,
+     "url": "https://jp.mercari.com/item/m53614115906",
+     "shop": "メルカリ",
+     "used": true
     },
     {
-     "title": "MIN Nintendo Switch 2 ニンテンドー スイッチ2 ゲーム機 任天堂 マリオ〈035-261210-em-03-IWA〉",
-     "price": 44900,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/j1255677747",
-     "shop": "",
+     "title": "Nintendo Switch 2 本体 国内専用",
+     "price": 47099,
+     "url": "https://jp.mercari.com/item/m40845849173",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "Nintendo Switch 2本体 (日本語/国内専用)",
+     "price": 48000,
+     "url": "https://jp.mercari.com/item/m93399037091",
+     "shop": "メルカリ",
      "used": true
     }
    ]
   }
  ],
  "newSummary": {
-  "min": 52800,
+  "min": 46800,
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "Nintendo Switch2（日本国内専用）",
-  "median": 62787,
+  "median": 62742,
   "siteCount": 4,
   "itemCount": 39
  },
  "usedSummary": {
   "min": 40000,
-  "minSite": "mercari",
-  "minLabel": "メルカリ",
-  "minTitle": "⭐️Nintendo Switch 2 本体 日本語・国内専用版⭐️※新品未開封品※",
-  "median": 51650,
+  "minSite": "yahoo_auction",
+  "minLabel": "Yahoo!オークション",
+  "minTitle": "任天堂 Nintendo Switch2 日本語・国内専用です",
+  "median": 49325,
   "siteCount": 2,
   "itemCount": 31
  },
@@ -934,6 +934,21 @@
     "joshin": 59980,
     "mercari": 40000,
     "yahoo_auction": 41550
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "newMin": 46800,
+   "newMedian": 62742,
+   "usedMin": 40000,
+   "usedMedian": 49325,
+   "sites": {
+    "rakuten": 46800,
+    "yahoo_shopping": 59590,
+    "yodobashi": 59980,
+    "joshin": 59980,
+    "yahoo_auction": 40000,
+    "mercari": 45300
    }
   }
  ]

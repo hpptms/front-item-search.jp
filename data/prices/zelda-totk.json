@@ -1,8 +1,8 @@
 {
  "slug": "zelda-totk",
  "term": "ゼルダの伝説 ティアーズ オブ ザ キングダム",
- "date": "2026-12-12",
- "capturedAt": "2026-12-11T20:10:06.325Z",
+ "date": "2026-12-13",
+ "capturedAt": "2026-12-12T20:10:06.091Z",
  "sites": [
   {
    "site": "rakuten",
@@ -10,7 +10,7 @@
    "used": false,
    "count": 18,
    "min": 4810,
-   "median": 7687,
+   "median": 7402,
    "max": 8159,
    "items": [
     {
@@ -40,14 +40,14 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 12,
-   "min": 6869,
-   "median": 8000,
-   "max": 12623,
+   "count": 11,
+   "min": 6859,
+   "median": 7980,
+   "max": 8470,
    "items": [
     {
      "title": "ゼルダの伝説 ティアーズ オブ ザ キングダム Switch用ソフト（パッケージ版）",
-     "price": 6869,
+     "price": 6859,
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flight-hikari%2F4902370550979.html",
      "shop": "らいぶshop",
      "used": false
@@ -147,29 +147,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 15,
-   "min": 2970,
-   "median": 3800,
-   "max": 7040,
+   "count": 12,
+   "min": 2750,
+   "median": 4200,
+   "max": 5203,
    "items": [
     {
-     "title": "Nintendo ゼルダの伝説 ティアーズ オブ ザ キングダム Nintendo SWITCH用 ゲームソフト 中古 W11901059",
-     "price": 2970,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/r1255387919",
+     "title": "Switch ゼルダの伝説 ティアーズ オブ ザ キングダム ゲームソフト ニンテンドースイッチ 1A0102-266mk/F8",
+     "price": 2750,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/x1255950949",
      "shop": "",
      "used": true
     },
     {
-     "title": "Nintendo Switch ゼルダの伝説 ティアーズ オブ ザ キングダム スイッチ",
-     "price": 3000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/g1255313453",
+     "title": "gd388 送料無料！未使用品 ニンテンドー Switch Proコントローラー ゼルダの伝説 ティアーズ オブ ザ キングダムエディション",
+     "price": 2999,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/1255436993",
      "shop": "",
      "used": true
     },
     {
-     "title": "Switch ゼルダの伝説 ティアーズ オブ ザ キングダム ゲームソフト ニンテンドースイッチ 1A0206-132hm/F8",
-     "price": 3300,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/q1255704317",
+     "title": "ゼルダの伝説 ティアーズ オブ ザ キングダム [通常版]",
+     "price": 3511,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/x1252849095",
      "shop": "",
      "used": true
     }
@@ -179,29 +179,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 13,
-   "min": 3300,
-   "median": 4440,
+   "count": 14,
+   "min": 3100,
+   "median": 4400,
    "max": 6500,
    "items": [
     {
-     "title": "ゼルダの伝説 ティアーズ オブ ザ キングダム Switch ソフト",
-     "price": 3300,
-     "url": "https://jp.mercari.com/item/m52858265923",
+     "title": "1ゼルダの伝説 ティアーズオブザキングダム Switch ソフトのみ",
+     "price": 3100,
+     "url": "https://jp.mercari.com/item/m60328820045",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "2ゼルダの伝説 ティアーズオブザキングダム Switch ソフトのみ",
+     "price": 3400,
+     "url": "https://jp.mercari.com/item/m99277480177",
      "shop": "メルカリ",
      "used": true
     },
     {
      "title": "ゼルダの伝説 ティアーズ オブ ザ キングダム Switch",
-     "price": 4200,
-     "url": "https://jp.mercari.com/item/m61814605589",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "ゼルダの伝説 ティアーズ オブ ザ キングダム Switch",
-     "price": 4300,
-     "url": "https://jp.mercari.com/item/m55227331409",
+     "price": 3980,
+     "url": "https://jp.mercari.com/item/m51519467514",
      "shop": "メルカリ",
      "used": true
     }
@@ -213,18 +213,18 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "ゼルダの伝説 ティアーズ オブ ザ キングダムソフト:ニンテンドーSwitchソフト／任天堂キャラクター・ゲーム",
-  "median": 8000,
+  "median": 7980,
   "siteCount": 5,
-  "itemCount": 37
+  "itemCount": 36
  },
  "usedSummary": {
-  "min": 2970,
+  "min": 2750,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "Nintendo ゼルダの伝説 ティアーズ オブ ザ キングダム Nintendo SWITCH用 ゲームソフト 中古 W11901059",
-  "median": 4120,
+  "minTitle": "Switch ゼルダの伝説 ティアーズ オブ ザ キングダム ゲームソフト ニンテンドースイッチ 1A0102-266mk/F8",
+  "median": 4300,
   "siteCount": 2,
-  "itemCount": 28
+  "itemCount": 26
  },
  "history": [
   {
@@ -1000,6 +1000,22 @@
     "biccamera": 8470,
     "yahoo_auction": 2970,
     "mercari": 3300
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "newMin": 4810,
+   "newMedian": 7980,
+   "usedMin": 2750,
+   "usedMedian": 4300,
+   "sites": {
+    "rakuten": 4810,
+    "yahoo_shopping": 6859,
+    "joshin": 6890,
+    "yodobashi": 7290,
+    "biccamera": 8470,
+    "yahoo_auction": 2750,
+    "mercari": 3100
    }
   }
  ]

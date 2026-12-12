@@ -1,8 +1,8 @@
 {
  "slug": "pokemon-sv",
  "term": "ポケモン スカーレット・バイオレット",
- "date": "2026-12-12",
- "capturedAt": "2026-12-11T20:10:06.325Z",
+ "date": "2026-12-13",
+ "capturedAt": "2026-12-12T20:10:06.091Z",
  "sites": [
   {
    "site": "yodobashi",
@@ -80,31 +80,13 @@
    ]
   },
   {
-   "site": "mercari",
-   "label": "メルカリ",
-   "used": true,
-   "count": 1,
-   "min": 4580,
-   "median": 4580,
-   "max": 4580,
-   "items": [
-    {
-     "title": "任天堂スイッチ ポケットモンスター スカーレット ポケモン",
-     "price": 4580,
-     "url": "https://jp.mercari.com/item/m33368102747",
-     "shop": "メルカリ",
-     "used": true
-    }
-   ]
-  },
-  {
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 4,
+   "count": 3,
    "min": 6666,
-   "median": 7187,
-   "max": 7470,
+   "median": 7998,
+   "max": 10998,
    "items": [
     {
      "title": "①Switch ジョイコン ポケモンSV 左右LR ポケットモンスター スカーレット・バイオレットエディション 赤 紫",
@@ -114,16 +96,16 @@
      "used": true
     },
     {
-     "title": "2点 ポケットモンスター スカーレット、バイオレット",
-     "price": 7184,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z744265794",
+     "title": "ポケットモンスター バイオレット スカーレット Switch",
+     "price": 7998,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/l1253765610",
      "shop": "",
      "used": true
     },
     {
-     "title": "2点 ポケットモンスター スカーレット、バイオレット",
-     "price": 7190,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z741633032",
+     "title": "ポケットモンスター バイオレット スカーレットSwitch 各イラストとスカーレットのトレイ",
+     "price": 10998,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/s1255971823",
      "shop": "",
      "used": true
     }
@@ -140,13 +122,13 @@
   "itemCount": 8
  },
  "usedSummary": {
-  "min": 4580,
-  "minSite": "mercari",
-  "minLabel": "メルカリ",
-  "minTitle": "任天堂スイッチ ポケットモンスター スカーレット ポケモン",
-  "median": 5884,
-  "siteCount": 2,
-  "itemCount": 5
+  "min": 6666,
+  "minSite": "yahoo_auction",
+  "minLabel": "Yahoo!オークション",
+  "minTitle": "①Switch ジョイコン ポケモンSV 左右LR ポケットモンスター スカーレット・バイオレットエディション 赤 紫",
+  "median": 7998,
+  "siteCount": 1,
+  "itemCount": 3
  },
  "history": [
   {
@@ -796,6 +778,19 @@
     "rakuten": 3500,
     "yahoo_shopping": 6052,
     "mercari": 4580,
+    "yahoo_auction": 6666
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "newMin": 3460,
+   "newMedian": 5980,
+   "usedMin": 6666,
+   "usedMedian": 7998,
+   "sites": {
+    "yodobashi": 3460,
+    "rakuten": 3500,
+    "yahoo_shopping": 6052,
     "yahoo_auction": 6666
    }
   }
