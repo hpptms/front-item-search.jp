@@ -1,8 +1,8 @@
 {
  "slug": "pokemon-sv",
  "term": "ポケモン スカーレット・バイオレット",
- "date": "2026-12-13",
- "capturedAt": "2026-12-12T20:10:06.091Z",
+ "date": "2026-12-14",
+ "capturedAt": "2026-12-13T20:10:06.382Z",
  "sites": [
   {
    "site": "yodobashi",
@@ -83,15 +83,15 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 3,
-   "min": 6666,
-   "median": 7998,
-   "max": 10998,
+   "count": 4,
+   "min": 7400,
+   "median": 9498,
+   "max": 13500,
    "items": [
     {
-     "title": "①Switch ジョイコン ポケモンSV 左右LR ポケットモンスター スカーレット・バイオレットエディション 赤 紫",
-     "price": 6666,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/k1254357154",
+     "title": "ポケットモンスター バイオレット スカーレット",
+     "price": 7400,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z746688272",
      "shop": "",
      "used": true
     },
@@ -110,6 +110,24 @@
      "used": true
     }
    ]
+  },
+  {
+   "site": "mercari",
+   "label": "メルカリ",
+   "used": true,
+   "count": 1,
+   "min": 8800,
+   "median": 8800,
+   "max": 8800,
+   "items": [
+    {
+     "title": "ポケットモンスター スカーレット・バイオレット Switch ソフト",
+     "price": 8800,
+     "url": "https://jp.mercari.com/item/m56209217862",
+     "shop": "メルカリ",
+     "used": true
+    }
+   ]
   }
  ],
  "newSummary": {
@@ -122,13 +140,13 @@
   "itemCount": 8
  },
  "usedSummary": {
-  "min": 6666,
+  "min": 7400,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "①Switch ジョイコン ポケモンSV 左右LR ポケットモンスター スカーレット・バイオレットエディション 赤 紫",
-  "median": 7998,
-  "siteCount": 1,
-  "itemCount": 3
+  "minTitle": "ポケットモンスター バイオレット スカーレット",
+  "median": 9149,
+  "siteCount": 2,
+  "itemCount": 5
  },
  "history": [
   {
@@ -792,6 +810,20 @@
     "rakuten": 3500,
     "yahoo_shopping": 6052,
     "yahoo_auction": 6666
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "newMin": 3460,
+   "newMedian": 5980,
+   "usedMin": 7400,
+   "usedMedian": 9149,
+   "sites": {
+    "yodobashi": 3460,
+    "rakuten": 3500,
+    "yahoo_shopping": 6052,
+    "yahoo_auction": 7400,
+    "mercari": 8800
    }
   }
  ]

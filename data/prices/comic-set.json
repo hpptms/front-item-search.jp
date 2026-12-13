@@ -1,17 +1,17 @@
 {
  "slug": "comic-set",
  "term": "コミック 全巻セット",
- "date": "2026-12-13",
- "capturedAt": "2026-12-12T20:10:06.091Z",
+ "date": "2026-12-14",
+ "capturedAt": "2026-12-13T20:10:06.382Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 7,
+   "count": 8,
    "min": 4799,
-   "median": 10000,
-   "max": 21912,
+   "median": 14559,
+   "max": 43868,
    "items": [
     {
      "title": "あひるの空 コミック 1-50巻セット（コミック） 全巻セット",
@@ -105,65 +105,65 @@
    ]
   },
   {
-   "site": "mercari",
-   "label": "メルカリ",
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
    "used": true,
-   "count": 14,
-   "min": 2100,
-   "median": 4850,
-   "max": 15000,
+   "count": 13,
+   "min": 2000,
+   "median": 3570,
+   "max": 8855,
    "items": [
     {
-     "title": "終わりのセラフ 全巻セット 1-27巻＋一瀬グレン 16歳の破滅1-5巻",
-     "price": 2100,
-     "url": "https://jp.mercari.com/item/m72488840091",
-     "shop": "メルカリ",
+     "title": "沖01 鬼滅の刃全巻セットミニフィギュア、缶バッジ付き 集英社 ジャンプコミックス 吾峠呼世晴",
+     "price": 2000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/d1252573899",
+     "shop": "",
      "used": true
     },
     {
-     "title": "圧勝 全巻完結セット 13巻セット 漫画 小虎 小学館",
-     "price": 2300,
-     "url": "https://jp.mercari.com/item/m54505005276",
-     "shop": "メルカリ",
+     "title": "マンガ 中古 銀の匙 荒川弘 全巻セット",
+     "price": 2000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/l1255770671",
+     "shop": "",
      "used": true
     },
     {
-     "title": "五等分の花嫁 全巻セット キャラクターブック付き",
-     "price": 3000,
-     "url": "https://jp.mercari.com/item/m96525718961",
-     "shop": "メルカリ",
+     "title": "風と木の詩 全巻セット",
+     "price": 2211,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/x1255393527",
+     "shop": "",
      "used": true
     }
    ]
   },
   {
-   "site": "yahoo_auction",
-   "label": "Yahoo!オークション",
+   "site": "mercari",
+   "label": "メルカリ",
    "used": true,
-   "count": 14,
-   "min": 2200,
-   "median": 2750,
-   "max": 6000,
+   "count": 10,
+   "min": 2500,
+   "median": 3740,
+   "max": 7490,
    "items": [
     {
-     "title": "地獄楽 1巻～13巻 賀來ゆうじ -送料無料 コミックセット-",
-     "price": 2200,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/f1255855365",
-     "shop": "",
+     "title": "WORST 全巻セット",
+     "price": 2500,
+     "url": "https://jp.mercari.com/item/m12795638353",
+     "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "3月のライオン 1巻～18巻+2冊 羽海野チカ -送料無料 コミックセット-",
-     "price": 2200,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/w1255858563",
-     "shop": "",
+     "title": "寄生獣 全巻セット",
+     "price": 2600,
+     "url": "https://jp.mercari.com/item/m43846051443",
+     "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "銀の匙 Silver Spoon 1巻～15巻 荒川弘 -送料無料 コミックセット-",
-     "price": 2200,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/w1255858916",
-     "shop": "",
+     "title": "マギ 全巻セット",
+     "price": 3500,
+     "url": "https://jp.mercari.com/item/m18661585850",
+     "shop": "メルカリ",
      "used": true
     }
    ]
@@ -176,16 +176,16 @@
   "minTitle": "あひるの空 コミック 1-50巻セット（コミック） 全巻セット",
   "median": 18303,
   "siteCount": 4,
-  "itemCount": 29
+  "itemCount": 30
  },
  "usedSummary": {
-  "min": 2100,
-  "minSite": "mercari",
-  "minLabel": "メルカリ",
-  "minTitle": "終わりのセラフ 全巻セット 1-27巻＋一瀬グレン 16歳の破滅1-5巻",
-  "median": 3800,
+  "min": 2000,
+  "minSite": "yahoo_auction",
+  "minLabel": "Yahoo!オークション",
+  "minTitle": "沖01 鬼滅の刃全巻セットミニフィギュア、缶バッジ付き 集英社 ジャンプコミックス 吾峠呼世晴",
+  "median": 3655,
   "siteCount": 2,
-  "itemCount": 28
+  "itemCount": 23
  },
  "history": [
   {
@@ -880,6 +880,21 @@
     "yodobashi": 24948,
     "mercari": 2100,
     "yahoo_auction": 2200
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "newMin": 4799,
+   "newMedian": 18303,
+   "usedMin": 2000,
+   "usedMedian": 3655,
+   "sites": {
+    "rakuten": 4799,
+    "yahoo_shopping": 5456,
+    "biccamera": 20900,
+    "yodobashi": 24948,
+    "yahoo_auction": 2000,
+    "mercari": 2500
    }
   }
  ]

@@ -1,16 +1,16 @@
 {
  "slug": "splatoon-3",
  "term": "スプラトゥーン3",
- "date": "2026-12-13",
- "capturedAt": "2026-12-12T20:10:06.091Z",
+ "date": "2026-12-14",
+ "capturedAt": "2026-12-13T20:10:06.382Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 11,
+   "count": 9,
    "min": 5080,
-   "median": 5779,
+   "median": 5849,
    "max": 6198,
    "items": [
     {
@@ -40,7 +40,7 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 7,
+   "count": 5,
    "min": 5170,
    "median": 5950,
    "max": 6240,
@@ -115,29 +115,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 13,
-   "min": 2750,
-   "median": 3880,
+   "count": 15,
+   "min": 2500,
+   "median": 3980,
    "max": 5800,
    "items": [
     {
-     "title": "Switch スプラトゥーン3 ゲームソフト スイッチ 1A0517-039kk/F8",
-     "price": 2750,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/q1255762812",
+     "title": "12111PNZ9◇Nintendo Switch ニンテンドー スイッチ スプラトゥーン 3 ソフトのみ◇中古",
+     "price": 2500,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/x1255636275",
      "shop": "",
      "used": true
     },
     {
-     "title": "Switch スプラトゥーン3 ゲームソフト スイッチ 1A0029-010am/F8",
-     "price": 2860,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/j1255857416",
+     "title": "HH149-261211-037 Nintendo switch ソフト スプラトゥーン3 ニンテンドースイッチ ゲーム 動作OK 任天堂",
+     "price": 2600,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/g1255874289",
      "shop": "",
      "used": true
     },
     {
-     "title": "スプラトゥーン3",
-     "price": 3005,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/b1255145708",
+     "title": "Ω 任天堂 ニンテンドースイッチソフト スプラトゥーン3 HAC-P-AV5JA S33175943965",
+     "price": 3000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/l1255400609",
      "shop": "",
      "used": true
     }
@@ -147,29 +147,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 10,
-   "min": 3200,
-   "median": 3928,
-   "max": 4600,
+   "count": 11,
+   "min": 3700,
+   "median": 4199,
+   "max": 4900,
    "items": [
     {
-     "title": "9スプラトゥーン3 Splatoon3 Switch ソフトのみ",
-     "price": 3200,
-     "url": "https://jp.mercari.com/item/m14564849444",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "5スプラトゥーン3 Splatoon3 Switch ソフトのみ",
-     "price": 3300,
-     "url": "https://jp.mercari.com/item/m69135421220",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "7スプラトゥーン3 Splatoon3 Switch ソフトのみ",
+     "title": "Nintendo Switch スプラトゥーン3 ソフト のみ 起動確認済",
      "price": 3700,
-     "url": "https://jp.mercari.com/item/m61354379900",
+     "url": "https://jp.mercari.com/item/m85236797476",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "じ*う様 NINTENDO SWITCH スプラトゥーン3",
+     "price": 4000,
+     "url": "https://jp.mercari.com/item/m63883647880",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "Nintendo Switch スプラトゥーン3 ソフト",
+     "price": 4000,
+     "url": "https://jp.mercari.com/item/m21254584465",
      "shop": "メルカリ",
      "used": true
     }
@@ -181,18 +181,18 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "スプラトゥーン 3ソフト:ニンテンドーSwitchソフト／任天堂キャラクター・ゲーム",
-  "median": 5865,
+  "median": 5900,
   "siteCount": 4,
-  "itemCount": 21
+  "itemCount": 17
  },
  "usedSummary": {
-  "min": 2750,
+  "min": 2500,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "Switch スプラトゥーン3 ゲームソフト スイッチ 1A0517-039kk/F8",
-  "median": 3928,
+  "minTitle": "12111PNZ9◇Nintendo Switch ニンテンドー スイッチ スプラトゥーン 3 ソフトのみ◇中古",
+  "median": 4199,
   "siteCount": 3,
-  "itemCount": 25
+  "itemCount": 28
  },
  "history": [
   {
@@ -942,6 +942,21 @@
     "yodobashi": 5980,
     "yahoo_auction": 2750,
     "mercari": 3200
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "newMin": 5080,
+   "newMedian": 5900,
+   "usedMin": 2500,
+   "usedMedian": 4199,
+   "sites": {
+    "rakuten": 5080,
+    "yahoo_shopping": 5170,
+    "joshin": 5780,
+    "yodobashi": 5980,
+    "yahoo_auction": 2500,
+    "mercari": 3700
    }
   }
  ]

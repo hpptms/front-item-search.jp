@@ -1,18 +1,25 @@
 {
  "slug": "zelda-botw",
  "term": "ゼルダの伝説 ブレス オブ ザ ワイルド",
- "date": "2026-12-13",
- "capturedAt": "2026-12-12T20:10:06.091Z",
+ "date": "2026-12-14",
+ "capturedAt": "2026-12-13T20:10:06.382Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
    "count": 18,
-   "min": 5480,
-   "median": 7090,
+   "min": 5422,
+   "median": 6980,
    "max": 8677,
    "items": [
+    {
+     "title": "Switch ゼルダの伝説 ブレス オブ ザ ワイルド (ニンテンドースイッチ)",
+     "price": 5422,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frenet3%2F0012538372%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frenet3%2Fi%2F11168106%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "ネットオフ楽天市場支店",
+     "used": false
+    },
     {
      "title": "[Switch] ゼルダの伝説 ブレス オブ ザ ワイルド 通常版 任天堂 (20170303)",
      "price": 5480,
@@ -25,13 +32,6 @@
      "price": 5808,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbookoffonline%2F0018826661%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbookoffonline%2Fi%2F15014365%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "ブックオフ 楽天市場店",
-     "used": false
-    },
-    {
-     "title": "ゼルダの伝説 ブレス オブ ザ ワイルド Nintendo Switch 任天堂 ニンテンドースイッチ お祝い ギフト [ラッピング対応不可] R-LOGI",
-     "price": 6599,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsokutei%2F4902370536058%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsokutei%2Fi%2F10002563%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "MoriMoriStore(測定の森)",
      "used": false
     }
    ]
@@ -147,29 +147,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 14,
-   "min": 2970,
-   "median": 4861,
-   "max": 6250,
+   "count": 15,
+   "min": 2600,
+   "median": 4299,
+   "max": 6350,
    "items": [
     {
-     "title": "Switch ゼルダの伝説 ブレス オブ ザ ワイルド ゲームソフト ニンテンドースイッチ 1A0102-272mk/F8",
-     "price": 2970,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/x1255955664",
+     "title": "◎ 任天堂 ゼルダの伝説 ブレス オブ ザ ワイルド LA-H-AAAAA-JPN Nintendo Switch用ソフト ゲームカード アクションアドベンチャー",
+     "price": 2600,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/e1255445315",
      "shop": "",
      "used": true
     },
     {
-     "title": "Nintendo Switch ゼルダの伝説 ブレス オブ ザ ワイルド 香港・台湾版 ソフトのみ 日本語対応 動作確認済 中古品",
-     "price": 3000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/k1255160461",
+     "title": "Nintendo Switch ゼルダの伝説 ブレスオブザワイルド ブレワイ",
+     "price": 2800,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/m1255875241",
      "shop": "",
      "used": true
     },
     {
-     "title": "59/R055★ゼルダの伝説 ブレス オブ ザ ワイルド Nintendo Switch 2 Edition★Nintendo Switch2 / ニンテンドースイッチ2★中古品 使用品",
+     "title": "f001 B 未開封 ゼルダの伝説 ブレス オブ ザ ワイルド Nintendo Switch 任天堂 スイッチ ソフト",
      "price": 3300,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/b1255823424",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/c1256080475",
      "shop": "",
      "used": true
     }
@@ -179,15 +179,15 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 17,
-   "min": 3980,
-   "median": 4500,
-   "max": 6500,
+   "count": 13,
+   "min": 4000,
+   "median": 4600,
+   "max": 9333,
    "items": [
     {
-     "title": "ゼルダの伝説 ブレス オブ ザ ワイルド Switch",
-     "price": 3980,
-     "url": "https://jp.mercari.com/item/m61680026196",
+     "title": "ゼルダの伝説 ブレス オブ ザ ワイルド Switch ソフト",
+     "price": 4000,
+     "url": "https://jp.mercari.com/item/m80584362991",
      "shop": "メルカリ",
      "used": true
     },
@@ -200,8 +200,8 @@
     },
     {
      "title": "ゼルダの伝説 ブレス オブ ザ ワイルド Switch",
-     "price": 4200,
-     "url": "https://jp.mercari.com/item/m77298866194",
+     "price": 4300,
+     "url": "https://jp.mercari.com/item/m61680026196",
      "shop": "メルカリ",
      "used": true
     }
@@ -209,22 +209,22 @@
   }
  ],
  "newSummary": {
-  "min": 5480,
+  "min": 5422,
   "minSite": "rakuten",
   "minLabel": "楽天市場",
-  "minTitle": "[Switch] ゼルダの伝説 ブレス オブ ザ ワイルド 通常版 任天堂 (20170303)",
+  "minTitle": "Switch ゼルダの伝説 ブレス オブ ザ ワイルド (ニンテンドースイッチ)",
   "median": 7778,
   "siteCount": 5,
   "itemCount": 38
  },
  "usedSummary": {
-  "min": 2970,
+  "min": 2600,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "Switch ゼルダの伝説 ブレス オブ ザ ワイルド ゲームソフト ニンテンドースイッチ 1A0102-272mk/F8",
-  "median": 4861,
+  "minTitle": "◎ 任天堂 ゼルダの伝説 ブレス オブ ザ ワイルド LA-H-AAAAA-JPN Nintendo Switch用ソフト ゲームカード アクションアドベンチャー",
+  "median": 4600,
   "siteCount": 3,
-  "itemCount": 32
+  "itemCount": 29
  },
  "history": [
   {
@@ -1014,6 +1014,22 @@
     "biccamera": 8240,
     "yahoo_auction": 2970,
     "mercari": 3980
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "newMin": 5422,
+   "newMedian": 7778,
+   "usedMin": 2600,
+   "usedMedian": 4600,
+   "sites": {
+    "rakuten": 5422,
+    "yahoo_shopping": 5808,
+    "joshin": 6600,
+    "yodobashi": 6910,
+    "biccamera": 8240,
+    "yahoo_auction": 2600,
+    "mercari": 4000
    }
   }
  ]

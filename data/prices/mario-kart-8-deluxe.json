@@ -1,8 +1,8 @@
 {
  "slug": "mario-kart-8-deluxe",
  "term": "マリオカート8 デラックス",
- "date": "2026-12-13",
- "capturedAt": "2026-12-12T20:10:06.091Z",
+ "date": "2026-12-14",
+ "capturedAt": "2026-12-13T20:10:06.382Z",
  "sites": [
   {
    "site": "rakuten",
@@ -10,8 +10,8 @@
    "used": false,
    "count": 16,
    "min": 4066,
-   "median": 5700,
-   "max": 6198,
+   "median": 5900,
+   "max": 6240,
    "items": [
     {
      "title": "Switch マリオカート8 デラックス (ニンテンドースイッチ)",
@@ -41,8 +41,8 @@
    "label": "Yahoo!ショッピング",
    "used": false,
    "count": 9,
-   "min": 5698,
-   "median": 5849,
+   "min": 5699,
+   "median": 5978,
    "max": 6240,
    "items": [
     {
@@ -61,7 +61,7 @@
     },
     {
      "title": "Nintendo switch マリオカート8 デラックス任天堂 ニンテンドースイッチ ソフト[ラッピング対応不可] R-LOGI",
-     "price": 5698,
+     "price": 5699,
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokuteikiya%2F4902370536485.html",
      "shop": "測定の森Yahoo!ショッピング店",
      "used": false
@@ -152,28 +152,28 @@
    "label": "Yahoo!オークション",
    "used": true,
    "count": 11,
-   "min": 2546,
-   "median": 3250,
+   "min": 2640,
+   "median": 3700,
    "max": 5450,
    "items": [
     {
-     "title": "「1円スタート」ニンテンドースイッチ マリオカート8 デラックス",
-     "price": 2546,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/k1255161442",
+     "title": "Switch マリオカート8 デラックス ゲームソフト ニンテンドースイッチ 1A0102-255mk/F8",
+     "price": 2640,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/j1255957699",
      "shop": "",
      "used": true
     },
     {
-     "title": "1円スタート マリオカート8デラックス ニンテンドースイッチ 送料無料",
-     "price": 2555,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/k1255173831",
+     "title": "Nintendo Switch マリオカート8 デラックス ソフト",
+     "price": 3000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/f1255975633",
      "shop": "",
      "used": true
     },
     {
-     "title": "1円スタート マリオカート8デラックス ニンテンドースイッチ 送料無料 3",
-     "price": 2555,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/n1255171479",
+     "title": "Switch マリオカート8 デラックス Nintendo ゲームソフト",
+     "price": 3000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/b1256087053",
      "shop": "",
      "used": true
     }
@@ -183,29 +183,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 16,
-   "min": 3500,
-   "median": 3800,
-   "max": 5000,
+   "count": 15,
+   "min": 3400,
+   "median": 3650,
+   "max": 4500,
    "items": [
     {
-     "title": "マリオカート8 デラックス Nintendo Switch ソフト",
-     "price": 3500,
-     "url": "https://jp.mercari.com/item/m61991970902",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "ニンテンドースイッチソフト マリオカート8 デラックス",
-     "price": 3544,
-     "url": "https://jp.mercari.com/shops/product/2JYV3DicdEJfMWdJgfEEAJ",
+     "title": "マリオカート8 デラックス Nintendo Switch",
+     "price": 3400,
+     "url": "https://jp.mercari.com/item/m23154254888",
      "shop": "メルカリ",
      "used": true
     },
     {
      "title": "マリオカート8 デラックス Switch ソフト",
-     "price": 3600,
-     "url": "https://jp.mercari.com/item/m45976642500",
+     "price": 3400,
+     "url": "https://jp.mercari.com/item/m87914282953",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "Nintendo Switch マリオカート8 デラックス ソフトのみ",
+     "price": 3499,
+     "url": "https://jp.mercari.com/item/m68181865893",
      "shop": "メルカリ",
      "used": true
     }
@@ -217,18 +217,18 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "Switch マリオカート8 デラックス (ニンテンドースイッチ)",
-  "median": 5895,
+  "median": 5939,
   "siteCount": 6,
   "itemCount": 30
  },
  "usedSummary": {
-  "min": 2546,
+  "min": 2640,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "「1円スタート」ニンテンドースイッチ マリオカート8 デラックス",
-  "median": 3800,
+  "minTitle": "Switch マリオカート8 デラックス ゲームソフト ニンテンドースイッチ 1A0102-255mk/F8",
+  "median": 3700,
   "siteCount": 3,
-  "itemCount": 29
+  "itemCount": 28
  },
  "history": [
   {
@@ -1029,6 +1029,23 @@
     "biccamera": 6240,
     "yahoo_auction": 2546,
     "mercari": 3500
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "newMin": 4066,
+   "newMedian": 5939,
+   "usedMin": 2640,
+   "usedMedian": 3700,
+   "sites": {
+    "rakuten": 4066,
+    "yahoo_shopping": 5699,
+    "edion": 5890,
+    "joshin": 5900,
+    "yodobashi": 6040,
+    "biccamera": 6240,
+    "yahoo_auction": 2640,
+    "mercari": 3400
    }
   }
  ]

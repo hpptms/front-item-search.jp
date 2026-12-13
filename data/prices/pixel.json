@@ -1,16 +1,16 @@
 {
  "slug": "pixel",
  "term": "Google Pixel",
- "date": "2026-12-13",
- "capturedAt": "2026-12-12T20:10:06.091Z",
+ "date": "2026-12-14",
+ "capturedAt": "2026-12-13T20:10:06.382Z",
  "sites": [
   {
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 12,
+   "count": 13,
    "min": 28980,
-   "median": 57895,
+   "median": 56800,
    "max": 124800,
    "items": [
     {
@@ -40,10 +40,10 @@
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 11,
+   "count": 14,
    "min": 71800,
-   "median": 80640,
-   "max": 121980,
+   "median": 81686,
+   "max": 154800,
    "items": [
     {
      "title": "Google Pixel 7a 128GB 256GB スマホ スマートフォン 本体 SIMフリー docomo au softbank 美品 にこスマ認定整備済み品(リファービッシュ 整備済品) 白ロム",
@@ -69,65 +69,58 @@
    ]
   },
   {
-   "site": "mercari",
-   "label": "メルカリ",
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
    "used": true,
-   "count": 12,
-   "min": 17980,
-   "median": 30500,
-   "max": 70000,
+   "count": 2,
+   "min": 18381,
+   "median": 28941,
+   "max": 39501,
    "items": [
     {
-     "title": "Google Pixel 4 XL 64GB SIMロック解除品",
-     "price": 17980,
-     "url": "https://jp.mercari.com/item/m74945407855",
-     "shop": "メルカリ",
+     "title": "Google Pixel 5",
+     "price": 18381,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z746309876",
+     "shop": "",
      "used": true
     },
     {
-     "title": "Google Pixel 7 本体 128GB Snow",
-     "price": 22500,
-     "url": "https://jp.mercari.com/item/m64219587605",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "Google Pixel 7aスマートフォン本体",
-     "price": 24800,
-     "url": "https://jp.mercari.com/item/m96860150763",
-     "shop": "メルカリ",
+     "title": "Google Pixel 9a 128GB [Obsidian]",
+     "price": 39501,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/p1256045356",
+     "shop": "",
      "used": true
     }
    ]
   },
   {
-   "site": "yahoo_auction",
-   "label": "Yahoo!オークション",
+   "site": "mercari",
+   "label": "メルカリ",
    "used": true,
-   "count": 8,
-   "min": 18000,
-   "median": 20750,
-   "max": 28800,
+   "count": 14,
+   "min": 22000,
+   "median": 27900,
+   "max": 69999,
    "items": [
     {
-     "title": "Google Pixel 7a スマートフォン 本体",
-     "price": 18000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/c1255591077",
-     "shop": "",
+     "title": "Google Pixel 5 本体",
+     "price": 22000,
+     "url": "https://jp.mercari.com/item/m99818472950",
+     "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Google Pixel6a 128GB チャコール",
-     "price": 20000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z746111094",
-     "shop": "",
+     "title": "Google Pixel 6a チャコール 128GB",
+     "price": 22900,
+     "url": "https://jp.mercari.com/item/m72052346197",
+     "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Google Pixel 7a 128GB SIMフリー IMEI:353617354196283",
-     "price": 20000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/e1255988885",
-     "shop": "",
+     "title": "Google Pixel 4 XL 128GB SIMFree",
+     "price": 23000,
+     "url": "https://jp.mercari.com/item/m38464912734",
+     "shop": "メルカリ",
      "used": true
     }
    ]
@@ -138,18 +131,18 @@
   "minSite": "yahoo_shopping",
   "minLabel": "Yahoo!ショッピング",
   "minTitle": "Google pixel 7 128GB Obsidian",
-  "median": 69268,
+  "median": 69243,
   "siteCount": 2,
-  "itemCount": 23
+  "itemCount": 27
  },
  "usedSummary": {
-  "min": 17980,
-  "minSite": "mercari",
-  "minLabel": "メルカリ",
-  "minTitle": "Google Pixel 4 XL 64GB SIMロック解除品",
-  "median": 31650,
+  "min": 18381,
+  "minSite": "yahoo_auction",
+  "minLabel": "Yahoo!オークション",
+  "minTitle": "Google Pixel 5",
+  "median": 30871,
   "siteCount": 4,
-  "itemCount": 31
+  "itemCount": 25
  },
  "history": [
   {
@@ -770,6 +763,19 @@
     "rakuten": 71800,
     "mercari": 17980,
     "yahoo_auction": 18000
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "newMin": 28980,
+   "newMedian": 69243,
+   "usedMin": 18381,
+   "usedMedian": 30871,
+   "sites": {
+    "yahoo_shopping": 28980,
+    "rakuten": 71800,
+    "yahoo_auction": 18381,
+    "mercari": 22000
    }
   }
  ]

@@ -1,8 +1,8 @@
 {
  "slug": "macbook",
  "term": "MacBook",
- "date": "2026-12-13",
- "capturedAt": "2026-12-12T20:10:06.091Z",
+ "date": "2026-12-14",
+ "capturedAt": "2026-12-13T20:10:06.382Z",
  "sites": [
   {
    "site": "joshin",
@@ -26,7 +26,7 @@
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 7,
+   "count": 5,
    "min": 112800,
    "median": 137800,
    "max": 339800,
@@ -58,9 +58,9 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 9,
+   "count": 8,
    "min": 114800,
-   "median": 123840,
+   "median": 130670,
    "max": 249800,
    "items": [
     {
@@ -103,9 +103,9 @@
      "used": false
     },
     {
-     "title": "MacBook Neo 13インチ Apple A18 Proチップ/SSD 256GB/メモリ 8GB/Magic Keyboard シトラス MHFD4J/A",
+     "title": "MacBook Neo 13インチ Apple A18 Proチップ/SSD 256GB/メモリ 8GB/Magic Keyboard ブラッシュ MHFH4J/A",
      "price": 119800,
-     "url": "https://www.yodobashi.com/product/100000001009758044/",
+     "url": "https://www.yodobashi.com/product/100000001009758048/",
      "shop": "",
      "used": false
     },
@@ -119,65 +119,65 @@
    ]
   },
   {
-   "site": "yahoo_auction",
-   "label": "Yahoo!オークション",
+   "site": "mercari",
+   "label": "メルカリ",
    "used": true,
-   "count": 11,
-   "min": 26950,
-   "median": 40150,
-   "max": 96000,
+   "count": 12,
+   "min": 25000,
+   "median": 52400,
+   "max": 189000,
    "items": [
     {
-     "title": "Apple MacBook Pro 14インチ M1 Pro/16GB/512GB/14.2Retina/macOS1* ★1円開始★",
-     "price": 26950,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/v1255695378",
-     "shop": "",
+     "title": "MacBook Pro 13インチ Corei5/メモリ8GB/SSD256GB",
+     "price": 25000,
+     "url": "https://jp.mercari.com/item/m51146029657",
+     "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Apple MacBook Pro 14インチ M3/16GB/512GB/14.2Retina/macOS1* ★1円開始★",
-     "price": 33220,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/o1255702690",
-     "shop": "",
+     "title": "MacBook Pro 13 2019 i5 8G/256G",
+     "price": 30000,
+     "url": "https://jp.mercari.com/item/m83223993812",
+     "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Apple MacBook Pro 14インチ M1 Pro/32GB/1TB/14.2Retina/macOS10以降 ★1円開始★",
-     "price": 34650,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/u1255708157",
-     "shop": "",
+     "title": "Apple MacBook Air 本体 m1 512gb液晶破損あり",
+     "price": 36666,
+     "url": "https://jp.mercari.com/item/m23651435377",
+     "shop": "メルカリ",
      "used": true
     }
    ]
   },
   {
-   "site": "mercari",
-   "label": "メルカリ",
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
    "used": true,
-   "count": 11,
+   "count": 16,
    "min": 29800,
-   "median": 57000,
-   "max": 142000,
+   "median": 39783,
+   "max": 189816,
    "items": [
     {
-     "title": "MacBook Pro 13インチ8GB/256GB",
+     "title": "MacBook Air 2020 マックブックエア 27",
      "price": 29800,
-     "url": "https://jp.mercari.com/item/m55621862587",
-     "shop": "メルカリ",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/p1254973854",
+     "shop": "",
      "used": true
     },
     {
-     "title": "MacBook Pro 13インチ 2019 Apple",
-     "price": 30000,
-     "url": "https://jp.mercari.com/item/m17284659835",
-     "shop": "メルカリ",
+     "title": "Apple MacBook Pro 14インチ M1 Pro/16GB/512GB/14.2Retina/macOS1* ★1円開始★",
+     "price": 32326,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/v1255695378",
+     "shop": "",
      "used": true
     },
     {
-     "title": "Apple MacBook Air 2020 M1 512GB 【難有］",
-     "price": 33300,
-     "url": "https://jp.mercari.com/item/m95417719372",
-     "shop": "メルカリ",
+     "title": "Apple MacBook Pro 14インチ M1 Pro/32GB/1TB/14.2Retina/macOS10以降 ★1円開始★",
+     "price": 33550,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/h1255689244",
+     "shop": "",
      "used": true
     }
    ]
@@ -188,18 +188,18 @@
   "minSite": "joshin",
   "minLabel": "ジョーシン",
   "minTitle": "BenQ｜ベンキュー クリエイター液晶ディスプレイ(27型/IPS/4K UHD 3840×2160/60Hz/5ms/HDR400/HDMI2.0/USB Type-C/VESA/3年間センドバック保証)(シルバー) MacBook向け4",
-  "median": 130820,
+  "median": 134235,
   "siteCount": 4,
-  "itemCount": 34
+  "itemCount": 31
  },
  "usedSummary": {
-  "min": 26800,
-  "minSite": "yahoo_shopping",
-  "minLabel": "Yahoo!ショッピング",
-  "minTitle": "マックブック 中古 Apple MacBook/Air/Pro11〜15インチ Intel Core i5/i7/m3/m5/m7(第4〜7世代)メモリ8/16GB SSD128/256GB シルバ/グレー WIFI/Bluetooth/カ",
-  "median": 48575,
+  "min": 25000,
+  "minSite": "mercari",
+  "minLabel": "メルカリ",
+  "minTitle": "MacBook Pro 13インチ Corei5/メモリ8GB/SSD256GB",
+  "median": 46092,
   "siteCount": 4,
-  "itemCount": 33
+  "itemCount": 37
  },
  "history": [
   {
@@ -882,6 +882,21 @@
     "yodobashi": 119800,
     "yahoo_auction": 26950,
     "mercari": 29800
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "newMin": 99800,
+   "newMedian": 134235,
+   "usedMin": 25000,
+   "usedMedian": 46092,
+   "sites": {
+    "joshin": 99800,
+    "rakuten": 112800,
+    "yahoo_shopping": 114800,
+    "yodobashi": 119800,
+    "mercari": 25000,
+    "yahoo_auction": 29800
    }
   }
  ]

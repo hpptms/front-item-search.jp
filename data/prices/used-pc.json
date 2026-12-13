@@ -1,8 +1,8 @@
 {
  "slug": "used-pc",
  "term": "中古PC",
- "date": "2026-12-13",
- "capturedAt": "2026-12-12T20:10:06.091Z",
+ "date": "2026-12-14",
+ "capturedAt": "2026-12-13T20:10:06.382Z",
  "sites": [
   {
    "site": "yahoo_shopping",
@@ -10,7 +10,7 @@
    "used": false,
    "count": 18,
    "min": 13258,
-   "median": 22400,
+   "median": 25400,
    "max": 69300,
    "items": [
     {
@@ -40,11 +40,18 @@
    "site": "sofmap",
    "label": "ソフマップ",
    "used": false,
-   "count": 2,
-   "min": 27805,
-   "median": 37485,
+   "count": 3,
+   "min": 20545,
+   "median": 27805,
    "max": 47165,
    "items": [
+    {
+     "title": "ASUS(エイスース) 〔展示品〕 PCモニター Eye Care VY279HF [27型 ／フルHD(1920×1080) ／ワイド ／100Hz]",
+     "price": 20545,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F2133074798578%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13178641%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "ソフマップ楽天市場店",
+     "used": false
+    },
     {
      "title": "EVICIV HS156PC",
      "price": 27805,
@@ -78,16 +85,16 @@
      "used": true
     },
     {
-     "title": "中古ノートパソコン 中古パソコン 13.3インチ SSD128GB メモリ8GB Core i5 第10世代 Microsoft Office付き Windows11 東芝 dynabook G83 PC パソコン ノートPC ダイナブック",
-     "price": 25800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flelib%2Fi5-6gen-13inch%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flelib%2Fi%2F10000011%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "title": "ノートパソコン 中古 パソコン 13.3インチ 最大SSD1TB メモリ20GB Corei5 第7世代 Microsoft Office付き Windows11 富士通 FMV Lifebook U938 Microsoft Office",
+     "price": 22800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flelib%2Fsony-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flelib%2Fi%2F10000051%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "L.I.B",
      "used": true
     },
     {
-     "title": "ノートパソコン 15.6インチ SSD512GB メモリ16GB Core i5 第10世代 Microsoft Office2024付き Windows11 富士通 Lifebook A5510 ノートパソコン 中古 PC パソコン 中古",
-     "price": 29800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flelib%2Fb552-i7%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flelib%2Fi%2F10000001%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "title": "中古ノートパソコン 中古パソコン 13.3インチ SSD128GB メモリ8GB Core i5 第10世代 Microsoft Office付き Windows11 東芝 dynabook G83 PC パソコン ノートPC ダイナブック",
+     "price": 25800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flelib%2Fi5-6gen-13inch%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flelib%2Fi%2F10000011%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "L.I.B",
      "used": true
     }
@@ -97,10 +104,10 @@
    "site": "yodobashi",
    "label": "ヨドバシ.com",
    "used": false,
-   "count": 12,
+   "count": 10,
    "min": 62640,
-   "median": 141030,
-   "max": 296780,
+   "median": 218700,
+   "max": 269800,
    "items": [
     {
      "title": "Chromebook CX14/14.0型 /インテル N50/メモリ 8GB /eMMC 64GB/ChromeOS/ピュアグレー CX1405CTA-S60592",
@@ -117,43 +124,11 @@
      "used": false
     },
     {
-     "title": "Chromebook CM15/15.6型/Kompanio 540/メモリ 8GB/eMMC 128GB/ChromeOS/ミスティグリーン CM1505CM4A-8128GR",
-     "price": 74800,
-     "url": "https://www.yodobashi.com/product/100000001009946614/",
+     "title": "ノートパソコン/Dell 15 D15260/15.6型/Core Ultra 5 プロセッサー 225H/メモリ 16GB/SSD 512GB/Windows 11 Home/カーボンブラック ND65-GWBC",
+     "price": 157980,
+     "url": "https://www.yodobashi.com/product/100000001010020054/",
      "shop": "",
      "used": false
-    }
-   ]
-  },
-  {
-   "site": "mercari",
-   "label": "メルカリ",
-   "used": true,
-   "count": 13,
-   "min": 10000,
-   "median": 21000,
-   "max": 42000,
-   "items": [
-    {
-     "title": "DELL Vostro i3 4GB SSD128GB Win10 15.6",
-     "price": 10000,
-     "url": "https://jp.mercari.com/item/m65345663630",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "ASUSノートパソコン E410KA-EK207WS 14型 フルHD 初期化済",
-     "price": 13950,
-     "url": "https://jp.mercari.com/item/m66213119501",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "NEC PC- VKT16 corei5 SSD256GB Win11",
-     "price": 16800,
-     "url": "https://jp.mercari.com/item/m38101926788",
-     "shop": "メルカリ",
-     "used": true
     }
    ]
   },
@@ -161,15 +136,22 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 8,
-   "min": 16060,
-   "median": 29000,
-   "max": 65000,
+   "count": 9,
+   "min": 11001,
+   "median": 23000,
+   "max": 61749,
    "items": [
     {
-     "title": "1円~ Wi-Fi有 高スペック 中古ノートパソコン 東芝 P55/HT Core i7 1195G7 16GB 512GB 高速SSD 無線LAN カメラ Windows11 Office 即使用可",
-     "price": 16060,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/q1255454909",
+     "title": "1円~ Wi-Fi有 高スペック 中古ノートパソコン 東芝 G83/FR Core i7 10510U 16GB 512GB 高速SSD 無線LAN カメラ Windows11 Office 即使用可",
+     "price": 11001,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/j1255904042",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "TOSHIBA DYNABOOK S73/FR 中古パソコン i3第10世代 ノートPC Core i3-10110U メモリ8GB NVMe SSD 256GB カメラ13.3 LAPTOP 現状品",
+     "price": 15117,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/j1247031393",
      "shop": "",
      "used": true
     },
@@ -179,34 +161,59 @@
      "url": "https://auctions.yahoo.co.jp/jp/auction/p1255139988",
      "shop": "",
      "used": true
+    }
+   ]
+  },
+  {
+   "site": "mercari",
+   "label": "メルカリ",
+   "used": true,
+   "count": 14,
+   "min": 12000,
+   "median": 19900,
+   "max": 36000,
+   "items": [
+    {
+     "title": "NECノートパソコンLaVie Windows11pro N-2",
+     "price": 12000,
+     "url": "https://jp.mercari.com/item/m92333285423",
+     "shop": "メルカリ",
+     "used": true
     },
     {
-     "title": "dynabook B65/ES / Core i5-8265U / メモリ8G / SSD 256G / 15.6インチ / Full HD / DVD-RW / Windows 11 / 中古ノートパソコン",
-     "price": 18000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/s1255975014",
-     "shop": "",
+     "title": "FUJITSU ARROWS Tab Q7310/DE 本体",
+     "price": 12000,
+     "url": "https://jp.mercari.com/item/m32501262972",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "NEC VersaPro i5/8GB/SSD256GB 12.5型 軽量",
+     "price": 13000,
+     "url": "https://jp.mercari.com/item/m57690957398",
+     "shop": "メルカリ",
      "used": true
     }
    ]
   }
  ],
  "newSummary": {
-  "min": 27805,
+  "min": 20545,
   "minSite": "sofmap",
   "minLabel": "ソフマップ",
-  "minTitle": "EVICIV HS156PC",
-  "median": 37485,
+  "minTitle": "ASUS(エイスース) 〔展示品〕 PCモニター Eye Care VY279HF [27型 ／フルHD(1920×1080) ／ワイド ／100Hz]",
+  "median": 32800,
   "siteCount": 3,
-  "itemCount": 15
+  "itemCount": 14
  },
  "usedSummary": {
-  "min": 10000,
-  "minSite": "mercari",
-  "minLabel": "メルカリ",
-  "minTitle": "DELL Vostro i3 4GB SSD128GB Win10 15.6",
-  "median": 25700,
+  "min": 11001,
+  "minSite": "yahoo_auction",
+  "minLabel": "Yahoo!オークション",
+  "minTitle": "1円~ Wi-Fi有 高スペック 中古ノートパソコン 東芝 G83/FR Core i7 10510U 16GB 512GB 高速SSD 無線LAN カメラ Windows11 Office 即使用可",
+  "median": 24200,
   "siteCount": 4,
-  "itemCount": 55
+  "itemCount": 59
  },
  "history": [
   {
@@ -909,6 +916,21 @@
     "yodobashi": 62640,
     "mercari": 10000,
     "yahoo_auction": 16060
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "newMin": 20545,
+   "newMedian": 32800,
+   "usedMin": 11001,
+   "usedMedian": 24200,
+   "sites": {
+    "yahoo_shopping": 13258,
+    "sofmap": 20545,
+    "rakuten": 32800,
+    "yodobashi": 62640,
+    "yahoo_auction": 11001,
+    "mercari": 12000
    }
   }
  ]

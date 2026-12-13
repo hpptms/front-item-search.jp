@@ -1,8 +1,8 @@
 {
  "slug": "dyson-cleaner",
  "term": "ダイソン 掃除機",
- "date": "2026-12-13",
- "capturedAt": "2026-12-12T20:10:06.091Z",
+ "date": "2026-12-14",
+ "capturedAt": "2026-12-13T20:10:06.382Z",
  "sites": [
   {
    "site": "yodobashi",
@@ -10,7 +10,7 @@
    "used": false,
    "count": 14,
    "min": 29650,
-   "median": 58310,
+   "median": 58060,
    "max": 135600,
    "items": [
     {
@@ -40,9 +40,9 @@
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 9,
+   "count": 8,
    "min": 32800,
-   "median": 39800,
+   "median": 36894,
    "max": 69900,
    "items": [
     {
@@ -72,9 +72,9 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 16,
+   "count": 18,
    "min": 33765,
-   "median": 48840,
+   "median": 48290,
    "max": 81158,
    "items": [
     {
@@ -101,65 +101,44 @@
    ]
   },
   {
-   "site": "yahoo_auction",
-   "label": "Yahoo!オークション",
+   "site": "mercari",
+   "label": "メルカリ",
    "used": true,
-   "count": 3,
-   "min": 16500,
-   "median": 23001,
-   "max": 26200,
+   "count": 1,
+   "min": 15000,
+   "median": 15000,
+   "max": 15000,
    "items": [
     {
-     "title": "dyson ダイソン V12 Detect Slim Fluffy SV20 コードレスクリーナー 掃除機★",
-     "price": 16500,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/w1255846612",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "ダイソン Dyson Cyclone DS20 SV55 FF BK コードレス掃除機 サイクロン式 ブラック A22119RZZ",
-     "price": 23001,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/v1255525438",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "新品！Dyson（ダイソン） ・「Dyson V8 Origin （SV25 RD2 AM）」・コードレススティック掃除機・サイクロン式",
-     "price": 26200,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/f1242286169",
-     "shop": "",
+     "title": "dyson v8 fluffy extra スティッククリーナー フルセット",
+     "price": 15000,
+     "url": "https://jp.mercari.com/item/m66782311329",
+     "shop": "メルカリ",
      "used": true
     }
    ]
   },
   {
-   "site": "mercari",
-   "label": "メルカリ",
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
    "used": true,
-   "count": 3,
-   "min": 31200,
-   "median": 33800,
-   "max": 35000,
+   "count": 2,
+   "min": 21945,
+   "median": 23973,
+   "max": 26000,
    "items": [
     {
-     "title": "ダイソン Dyson Micro コードレススティッククリーナー SV33",
-     "price": 31200,
-     "url": "https://jp.mercari.com/item/m12008794629",
-     "shop": "メルカリ",
+     "title": "Dyson SV25 FFENT V8 Fluffy コードレス スティック 掃除機 ダイソン 未開封 未使用 C11953060",
+     "price": 21945,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/b1255499749",
+     "shop": "",
      "used": true
     },
     {
-     "title": "新品・未開封 最軽量 ダイソン pencilvac fluffy SV50 FF",
-     "price": 33800,
-     "url": "https://jp.mercari.com/item/m72366352837",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "Dyson ダイソン V12 Detect slim+ コードレス掃除機",
-     "price": 35000,
-     "url": "https://jp.mercari.com/item/m78492065373",
-     "shop": "メルカリ",
+     "title": "ダイソン Dyson V8 Slim Fluffy SV25 SLM コードレス掃除機 コードレスクリーナー",
+     "price": 26000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z746760024",
+     "shop": "",
      "used": true
     }
    ]
@@ -170,18 +149,18 @@
   "minSite": "yodobashi",
   "minLabel": "ヨドバシ.com",
   "minTitle": "掃除機 コードレススティッククリーナー Dyson V8 Slim Fluffy（ダイソンV8 スリムフラフィ） サイクロン式 2.15kg SV25 SLM",
-  "median": 48840,
+  "median": 48290,
   "siteCount": 3,
-  "itemCount": 39
+  "itemCount": 40
  },
  "usedSummary": {
-  "min": 16500,
-  "minSite": "yahoo_auction",
-  "minLabel": "Yahoo!オークション",
-  "minTitle": "dyson ダイソン V12 Detect Slim Fluffy SV20 コードレスクリーナー 掃除機★",
-  "median": 28401,
+  "min": 15000,
+  "minSite": "mercari",
+  "minLabel": "メルカリ",
+  "minTitle": "dyson v8 fluffy extra スティッククリーナー フルセット",
+  "median": 19487,
   "siteCount": 2,
-  "itemCount": 6
+  "itemCount": 3
  },
  "history": [
   {
@@ -834,6 +813,20 @@
     "yahoo_shopping": 33765,
     "yahoo_auction": 16500,
     "mercari": 31200
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "newMin": 29650,
+   "newMedian": 48290,
+   "usedMin": 15000,
+   "usedMedian": 19487,
+   "sites": {
+    "yodobashi": 29650,
+    "rakuten": 32800,
+    "yahoo_shopping": 33765,
+    "mercari": 15000,
+    "yahoo_auction": 21945
    }
   }
  ]

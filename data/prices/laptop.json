@@ -1,48 +1,16 @@
 {
  "slug": "laptop",
  "term": "ノートパソコン",
- "date": "2026-12-13",
- "capturedAt": "2026-12-12T20:10:06.091Z",
+ "date": "2026-12-14",
+ "capturedAt": "2026-12-13T20:10:06.382Z",
  "sites": [
-  {
-   "site": "yahoo_shopping",
-   "label": "Yahoo!ショッピング",
-   "used": false,
-   "count": 5,
-   "min": 45800,
-   "median": 119800,
-   "max": 142780,
-   "items": [
-    {
-     "title": "ノートパソコン office搭載 東芝 ダイナブック B45 第8世代Celeron 大画面 メモリ8GB 中古パソコン MS office2024 Bluetooth Windows11 中古ノートパソコン",
-     "price": 23800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feco-stage-japan%2F20213150.html",
-     "shop": "Ecostation Store",
-     "used": true
-    },
-    {
-     "title": "新古品2026福袋 ノートパソコン Windows11 15.6インチ ノートPC 最大16GB 1TB パソコン Office搭載 中古ノートPC インテルCeleron Corei7 初期設定済み FU26爆買",
-     "price": 25980,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsowa-shop%2Fchristmasn4000.html",
-     "shop": "VETESA",
-     "used": true
-    },
-    {
-     "title": "ノートパソコン 中古 i5 NEC VKTシリーズ 第10世代Corei5 15.6型 中古パソコン HDMI Win11 MS Office2024 中古ノートパソコン",
-     "price": 32800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feco-stage-japan%2Ffujitsu-i5-002.html",
-     "shop": "Ecostation Store",
-     "used": true
-    }
-   ]
-  },
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 8,
+   "count": 10,
    "min": 60680,
-   "median": 98800,
+   "median": 137400,
    "max": 249800,
    "items": [
     {
@@ -69,21 +37,46 @@
    ]
   },
   {
+   "site": "yahoo_shopping",
+   "label": "Yahoo!ショッピング",
+   "used": false,
+   "count": 5,
+   "min": 60980,
+   "median": 119800,
+   "max": 142780,
+   "items": [
+    {
+     "title": "ノートパソコン 中古 i5 NEC VKTシリーズ 第10世代Corei5 15.6型 中古パソコン HDMI Win11 MS Office2024 中古ノートパソコン",
+     "price": 32800,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feco-stage-japan%2Ffujitsu-i5-002.html",
+     "shop": "Ecostation Store",
+     "used": true
+    },
+    {
+     "title": "ノートパソコン パソコン 新品 Office付き Windows11搭載 14.1型 最新世代CPU Core i7 i5 i3 メモリ8~32GB SSD 512GB 小型 初期設定済み 在宅勤務 軽量 持ち運び",
+     "price": 60980,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshop-mmr%2Fnotepc-t01.html",
+     "shop": "MMRパソコン専門店",
+     "used": false
+    },
+    {
+     "title": "Acer（エイサー） AL15-41P-H38U/F 15.6型ノートパソコン Acer Aspire Lite",
+     "price": 98780,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fksdenki%2F4515777634373.html",
+     "shop": "ケーズデンキ Yahoo!ショップ",
+     "used": false
+    }
+   ]
+  },
+  {
    "site": "yodobashi",
    "label": "ヨドバシ.com",
    "used": false,
-   "count": 20,
-   "min": 62640,
-   "median": 166880,
-   "max": 499800,
+   "count": 19,
+   "min": 66970,
+   "median": 157980,
+   "max": 253880,
    "items": [
-    {
-     "title": "Chromebook CX14/14.0型 /インテル N50/メモリ 8GB /eMMC 64GB/ChromeOS/ピュアグレー CX1405CTA-S60592",
-     "price": 62640,
-     "url": "https://www.yodobashi.com/product/100000001009439094/",
-     "shop": "",
-     "used": false
-    },
     {
      "title": "Chromebook DuetGen9/10.95型/Kompanio 838/メモリ 4GB/eMMC 128GB/ChromeOS/ルナグレー 83HH000UJP",
      "price": 66970,
@@ -95,6 +88,13 @@
      "title": "ノートパソコン/15.6型/Intel N100/メモリ 8GB/SSD 256GB/Windows 11 Pro JA6-LPC1503",
      "price": 94800,
      "url": "https://www.yodobashi.com/product/100000001010252237/",
+     "shop": "",
+     "used": false
+    },
+    {
+     "title": "ノートパソコン/IdeaPad Slim3i Gen11/16型/Core 3-304/メモリ 8GB/SSD 256GB/Windows 11 Home/Microsoft 365 試用版/ルナグレー 83RS003EJP",
+     "price": 126280,
+     "url": "https://www.yodobashi.com/product/100000001009950761/",
      "shop": "",
      "used": false
     }
@@ -138,7 +138,7 @@
    "used": false,
    "count": 7,
    "min": 89800,
-   "median": 210980,
+   "median": 209800,
    "max": 362800,
    "items": [
     {
@@ -156,9 +156,9 @@
      "used": false
     },
     {
-     "title": "ASUS｜エイスース ノートパソコン Zenbook SORA UX3407QA ザブリスキーベージュ UX3407QA-PU16548BE [Snapdragon X /メモリ：16GB /SSD：512GB /Windows11 Hom",
-     "price": 209800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F0197105887817%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15053400%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "title": "HP｜エイチピー ノートパソコン OmniBook X 14-fe セラミックホワイト A7DA6PA-AAAB [Snapdragon X Elite /メモリ：16GB /SSD：1TB /Office Home and Busines",
+     "price": 206149,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4527607039548%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F14775791%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "楽天ビック(ビックカメラ×楽天)",
      "used": false
     }
@@ -168,7 +168,7 @@
    "site": "edion",
    "label": "エディオン",
    "used": false,
-   "count": 5,
+   "count": 7,
    "min": 134800,
    "median": 199800,
    "max": 208910,
@@ -181,50 +181,18 @@
      "used": false
     },
     {
+     "title": "DELL ノートパソコン XPS 13 DX13260 オリジナル スカイ MAX43T-GWSE6 [MAX43TGWSE6]",
+     "price": 179800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4580887772758%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10915364%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "エディオン 楽天市場店",
+     "used": false
+    },
+    {
      "title": "ASUS ノートパソコン Zenbook SORA ザブリスキーベージュ UX3407QA-PU16548BE [UX3407QAPU16548BE]",
      "price": 190728,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F0197105887817%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10865810%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "エディオン 楽天市場店",
      "used": false
-    },
-    {
-     "title": "富士通 ノートパソコン e angle select FMV Note A ブライトブラック FMVA75L2B6 [FMVA75L2B6]",
-     "price": 199800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4570105182292%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10911608%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "エディオン 楽天市場店",
-     "used": false
-    }
-   ]
-  },
-  {
-   "site": "mercari",
-   "label": "メルカリ",
-   "used": true,
-   "count": 8,
-   "min": 22800,
-   "median": 31000,
-   "max": 44800,
-   "items": [
-    {
-     "title": "i7✨ノートパソコンPC Win11オフィス付きメモリ8GB新品SSD",
-     "price": 22800,
-     "url": "https://jp.mercari.com/item/m65199411065",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "dynabook G83 第11世代 Core i5-1135G7★SSD256GB＆メモリ8GB Windows11 pro ノートパソコン Office2024付",
-     "price": 23800,
-     "url": "https://jp.mercari.com/shops/product/2JaVJqo8cFdejisJnjsRrE",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "NEC ノートパソコン 極美品 Windows11Home",
-     "price": 25800,
-     "url": "https://jp.mercari.com/item/m54643253616",
-     "shop": "メルカリ",
-     "used": true
     }
    ]
   },
@@ -232,52 +200,84 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 4,
-   "min": 27500,
-   "median": 32750,
-   "max": 56210,
+   "count": 5,
+   "min": 20000,
+   "median": 27000,
+   "max": 69009,
    "items": [
     {
-     "title": "LENOVO ThinkBook14 21JECTO1WW ノートPC AMD Ryzen 5 7530U 8GB SSD 256GB WIN11 14インチ FHD 中古 T11892564",
-     "price": 27500,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/l1255706162",
+     "title": "中古ノートパソコン ★Windows11★ DELL Latitude3520 Core i5-1145G7/16GB/M.2 256GB/15インチ以上★",
+     "price": 20000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/c1255847904",
      "shop": "",
      "used": true
     },
     {
-     "title": "☆ NEC ノートパソコン ノートPC PC-N1573EAW-YC 11th Gen Intel Core i7-1165G7 @2.80GHz 現状品",
-     "price": 27500,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/h1255620629",
+     "title": "TOSHIBA DYNABOOK T75/GRD i7第8世代 ノートPC Core i7-8550Uノートパソコン メモリ8GB SSD 250GB カメラ15.6フルHD LAPTOP",
+     "price": 25000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/f1256024047",
      "shop": "",
      "used": true
     },
     {
-     "title": "toshiba dynabook P1-X6UP-EG i5-11th gen laptop i5第11世代 ノートPC Core i5-1155G7 中古パソコン メモリ8GB NVMe256GB 15.6HD",
-     "price": 38000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/e1255953072",
+     "title": "HP Laptop 15-da2022TU 中古パソコン CORE i5第10世代 ノートPC メモリ8GB NVMe SSD256GB Webカメラ 15.6 HP i5 10th Gen laptop",
+     "price": 27000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/q1255945543",
      "shop": "",
+     "used": true
+    }
+   ]
+  },
+  {
+   "site": "mercari",
+   "label": "メルカリ",
+   "used": true,
+   "count": 7,
+   "min": 20800,
+   "median": 28000,
+   "max": 36800,
+   "items": [
+    {
+     "title": "dynabook S73 第11世代 Core i5-1135G7★SSD256GB＆メモリ8GB Windows11 pro ノートパソコン Office2024付",
+     "price": 20800,
+     "url": "https://jp.mercari.com/shops/product/2JZQYC6JPCUCronc5VXhUZ",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "ノートパソコン Office Pro 12GB メモリ SSD 256GB",
+     "price": 22190,
+     "url": "https://jp.mercari.com/item/m74480201368",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "i7✨Windows11ノートパソコンPC メモリ8GB SSDオフィス付き",
+     "price": 23500,
+     "url": "https://jp.mercari.com/item/m31685679801",
+     "shop": "メルカリ",
      "used": true
     }
    ]
   }
  ],
  "newSummary": {
-  "min": 45800,
-  "minSite": "yahoo_shopping",
-  "minLabel": "Yahoo!ショッピング",
-  "minTitle": "Xaterrace ノートパソコン 新品 windows11 office搭載 Intel Core i3 メモリ16GB SSD1TB 安い 新品パソコン パソコン pc ノートPC テンキー カメラ フルHD Wi-Fi",
-  "median": 147460,
+  "min": 60680,
+  "minSite": "rakuten",
+  "minLabel": "楽天市場",
+  "minTitle": "2026年モデル ノートパソコン Windows11 第14世代 Intel Core i3/i5/i7 15.6型/16型/17型 メモリ16GB/32GB SSD最大1TB 日本語キーボード フルHD 高性能PC 在宅勤務 テレワーク ",
+  "median": 147690,
   "siteCount": 6,
-  "itemCount": 51
+  "itemCount": 54
  },
  "usedSummary": {
-  "min": 22800,
-  "minSite": "mercari",
-  "minLabel": "メルカリ",
-  "minTitle": "i7✨ノートパソコンPC Win11オフィス付きメモリ8GB新品SSD",
-  "median": 31000,
+  "min": 20000,
+  "minSite": "yahoo_auction",
+  "minLabel": "Yahoo!オークション",
+  "minTitle": "中古ノートパソコン ★Windows11★ DELL Latitude3520 Core i5-1145G7/16GB/M.2 256GB/15インチ以上★",
+  "median": 28000,
   "siteCount": 3,
-  "itemCount": 15
+  "itemCount": 13
  },
  "history": [
   {
@@ -1125,6 +1125,23 @@
     "edion": 134800,
     "mercari": 22800,
     "yahoo_auction": 27500
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "newMin": 60680,
+   "newMedian": 147690,
+   "usedMin": 20000,
+   "usedMedian": 28000,
+   "sites": {
+    "rakuten": 60680,
+    "yahoo_shopping": 60980,
+    "yodobashi": 66970,
+    "joshin": 66970,
+    "biccamera": 89800,
+    "edion": 134800,
+    "yahoo_auction": 20000,
+    "mercari": 20800
    }
   }
  ]
