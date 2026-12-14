@@ -1,16 +1,16 @@
 {
  "slug": "super-mario-wonder",
  "term": "スーパーマリオ ワンダー",
- "date": "2026-12-14",
- "capturedAt": "2026-12-13T20:10:06.382Z",
+ "date": "2026-12-15",
+ "capturedAt": "2026-12-14T20:10:06.657Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 16,
+   "count": 17,
    "min": 4356,
-   "median": 5950,
+   "median": 5900,
    "max": 7700,
    "items": [
     {
@@ -29,41 +29,9 @@
     },
     {
      "title": "スーパーマリオブラザーズ ワンダー switch",
-     "price": 5769,
+     "price": 5743,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flcs-live%2F10013998%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flcs-live%2Fi%2F10013995%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "らいぶshop",
-     "used": false
-    }
-   ]
-  },
-  {
-   "site": "yahoo_shopping",
-   "label": "Yahoo!ショッピング",
-   "used": false,
-   "count": 15,
-   "min": 4356,
-   "median": 7300,
-   "max": 8140,
-   "items": [
-    {
-     "title": "スーパーマリオブラザーズ ワンダー/NintendoSwitch",
-     "price": 4356,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbookoffonline%2F0020136667.html",
-     "shop": "ブックオフ1号館 ヤフーショッピング店",
-     "used": false
-    },
-    {
-     "title": "スーパーマリオブラザーズ ワンダー Switch用ソフト（パッケージ版）",
-     "price": 5649,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flight-hikari%2F4902370551587.html",
-     "shop": "らいぶshop",
-     "used": false
-    },
-    {
-     "title": "スーパーマリオブラザーズ ワンダー switch用ソフト（パッケージ版）",
-     "price": 5649,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flive2%2F4902370551587.html",
-     "shop": "らいぶshop2号店",
      "used": false
     }
    ]
@@ -101,6 +69,38 @@
    ]
   },
   {
+   "site": "yahoo_shopping",
+   "label": "Yahoo!ショッピング",
+   "used": false,
+   "count": 16,
+   "min": 5637,
+   "median": 7665,
+   "max": 11499,
+   "items": [
+    {
+     "title": "スーパーマリオブラザーズ ワンダー Switch用ソフト（パッケージ版）",
+     "price": 5637,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flight-hikari%2F4902370551587.html",
+     "shop": "らいぶshop",
+     "used": false
+    },
+    {
+     "title": "スーパーマリオブラザーズ ワンダー switch用ソフト（パッケージ版）",
+     "price": 5637,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flive2%2F4902370551587.html",
+     "shop": "らいぶshop2号店",
+     "used": false
+    },
+    {
+     "title": "Switch ゲームソフト スーパーマリオブラザーズ ワンダー",
+     "price": 5638,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdensidonya%2F4902370551587.html",
+     "shop": "電子問屋",
+     "used": false
+    }
+   ]
+  },
+  {
    "site": "edion",
    "label": "エディオン",
    "used": false,
@@ -121,31 +121,6 @@
      "price": 7700,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4902370554113%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10894002%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "エディオン 楽天市場店",
-     "used": false
-    }
-   ]
-  },
-  {
-   "site": "joshin",
-   "label": "ジョーシン",
-   "used": false,
-   "count": 2,
-   "min": 5880,
-   "median": 6710,
-   "max": 7540,
-   "items": [
-    {
-     "title": "任天堂 スーパーマリオブラザーズ ワンダー [HAC-P-AQMXA NSW ス-パ-マリオブラザ-ズ ワンダ-]",
-     "price": 5880,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4902370551587-54-40560-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F13995612%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "Joshin web 家電とPCの大型専門店",
-     "used": false
-    },
-    {
-     "title": "任天堂 スーパーマリオブラザーズ ワンダー Nintendo Switch 2 Edition ＋ みんなでリンリンパーク [NXS-P-AQMXB NSW2 ス-パ-マリオブラザ-ズ ワンダ- ミンナデリンリンパ-ク]",
-     "price": 7540,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4902370554113-54-73632-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F14725357%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "Joshin web 家電とPCの大型専門店",
      "used": false
     }
    ]
@@ -183,21 +158,64 @@
    ]
   },
   {
+   "site": "joshin",
+   "label": "ジョーシン",
+   "used": false,
+   "count": 1,
+   "min": 7540,
+   "median": 7540,
+   "max": 7540,
+   "items": [
+    {
+     "title": "任天堂 スーパーマリオブラザーズ ワンダー Nintendo Switch 2 Edition ＋ みんなでリンリンパーク [NXS-P-AQMXB NSW2 ス-パ-マリオブラザ-ズ ワンダ- ミンナデリンリンパ-ク]",
+     "price": 7540,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4902370554113-54-73632-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F14725357%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "Joshin web 家電とPCの大型専門店",
+     "used": false
+    }
+   ]
+  },
+  {
+   "site": "mercari",
+   "label": "メルカリ",
+   "used": true,
+   "count": 13,
+   "min": 2800,
+   "median": 3450,
+   "max": 7999,
+   "items": [
+    {
+     "title": "スーパーマリオブラザーズ ワンダー Switch",
+     "price": 2800,
+     "url": "https://jp.mercari.com/item/m55050148664",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "スーパーマリオブラザーズ ワンダー Nintendo Switch",
+     "price": 2900,
+     "url": "https://jp.mercari.com/item/m93507676441",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "Switch スーパーマリオブラザーズ ワンダー",
+     "price": 2999,
+     "url": "https://jp.mercari.com/item/m44505777457",
+     "shop": "メルカリ",
+     "used": true
+    }
+   ]
+  },
+  {
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 9,
-   "min": 2640,
-   "median": 3500,
-   "max": 6980,
+   "count": 5,
+   "min": 2800,
+   "median": 3900,
+   "max": 6500,
    "items": [
-    {
-     "title": "格安 Nintendo Switch ソフトのみ スーパーマリオブラザーズ ワンダー",
-     "price": 2640,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/k1253692177",
-     "shop": "",
-     "used": true
-    },
     {
      "title": "スーパーマリオブラザーズ ワンダー 中古品",
      "price": 2800,
@@ -206,42 +224,17 @@
      "used": true
     },
     {
-     "title": "ニンテンドースイッチ スーパーマリオブラザーズ ワンダー",
-     "price": 3190,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/e1255147030",
+     "title": "Nintendo Switch ソフト スーパーマリオブラザーズ ワンダー ニンテンドースイッチ ソフト 任天堂 動作確認済み 中古品▼1568",
+     "price": 2970,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/u1255969572",
      "shop": "",
      "used": true
-    }
-   ]
-  },
-  {
-   "site": "mercari",
-   "label": "メルカリ",
-   "used": true,
-   "count": 18,
-   "min": 3000,
-   "median": 3425,
-   "max": 7999,
-   "items": [
-    {
-     "title": "スーパーマリオブラザーズ ワンダー Nintendo Switch ソフト",
-     "price": 3000,
-     "url": "https://jp.mercari.com/item/m21985401152",
-     "shop": "メルカリ",
-     "used": true
     },
     {
-     "title": "スーパーマリオブラザーズ ワンダー Switch ソフト",
-     "price": 3200,
-     "url": "https://jp.mercari.com/item/m30159367173",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "き*み様 Switch スーパーマリオブラザーズ ワンダー",
-     "price": 3200,
-     "url": "https://jp.mercari.com/item/m99812401445",
-     "shop": "メルカリ",
+     "title": "873 未使用品 シュリンクなし Nintendo Switch 2 スーパーマリオブラザーズ ワンダー Nintendo Switch 2 Edition + みんなでリンリンパーク",
+     "price": 3900,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/s1256220259",
+     "shop": "",
      "used": true
     }
    ]
@@ -252,18 +245,18 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "スーパーマリオブラザーズ ワンダー／NintendoSwitch",
-  "median": 6973,
+  "median": 7373,
   "siteCount": 6,
-  "itemCount": 42
+  "itemCount": 43
  },
  "usedSummary": {
-  "min": 2640,
-  "minSite": "yahoo_auction",
-  "minLabel": "Yahoo!オークション",
-  "minTitle": "格安 Nintendo Switch ソフトのみ スーパーマリオブラザーズ ワンダー",
-  "median": 3463,
+  "min": 2800,
+  "minSite": "mercari",
+  "minLabel": "メルカリ",
+  "minTitle": "スーパーマリオブラザーズ ワンダー Switch",
+  "median": 3675,
   "siteCount": 2,
-  "itemCount": 27
+  "itemCount": 18
  },
  "history": [
   {
@@ -1094,6 +1087,23 @@
     "biccamera": 6240,
     "yahoo_auction": 2640,
     "mercari": 3000
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "newMin": 4356,
+   "newMedian": 7373,
+   "usedMin": 2800,
+   "usedMedian": 3675,
+   "sites": {
+    "rakuten": 4356,
+    "yodobashi": 5550,
+    "yahoo_shopping": 5637,
+    "edion": 5780,
+    "biccamera": 6240,
+    "joshin": 7540,
+    "mercari": 2800,
+    "yahoo_auction": 2800
    }
   }
  ]

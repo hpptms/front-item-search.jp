@@ -1,50 +1,25 @@
 {
  "slug": "sumaho",
  "term": "スマホ",
- "date": "2026-12-14",
- "capturedAt": "2026-12-13T20:10:06.382Z",
+ "date": "2026-12-15",
+ "capturedAt": "2026-12-14T20:10:06.657Z",
  "sites": [
-  {
-   "site": "rakuten",
-   "label": "楽天市場",
-   "used": false,
-   "count": 15,
-   "min": 22480,
-   "median": 39980,
-   "max": 142980,
-   "items": [
-    {
-     "title": "「未開封/未使用/国内版SIMフリー」Galaxy A25 5G 64GB docomo版 au/UQ版 ソフトバンク版 Yモバイル版 SIMフリー版 楽天版 ライトブルー ブルー ブラック 白ロム スマホ 本体 楽天モバイル対応",
-     "price": 22480,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbest1mobile%2Fgalaxya25%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbest1mobile%2Fi%2F10001575%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "デジタルトレーディング",
-     "used": false
-    },
-    {
-     "title": "★楽天ランキング1位獲得 FOSSiBOT S5 S5 Pro SIMフリースマホ 本体 Android 15 16GB+128GB 32GB+256GB/1TB拡張可能 オクタコアプロセッサ 6000mAh 6.88インチ大画面 アンドロ",
-     "price": 22900,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fheystop%2Fs5s%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fheystop%2Fi%2F10000251%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "FOSSiBOT 楽天市場店",
-     "used": false
-    },
-    {
-     "title": "Samsung Galaxy A25 5G GalaxyA25 Galaxy-A25 サムスン ギャラクシー A25 本体 スマホ スマートフォン AU版/SoftBank版/ドコモ版 SIMフリー 4GB + 64GB docomo au",
-     "price": 22900,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgojapanshop%2Fgalaxy-a25%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgojapanshop%2Fi%2F10002537%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "Go Japan 楽天市場店",
-     "used": false
-    }
-   ]
-  },
   {
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 4,
-   "min": 22500,
-   "median": 33586,
+   "count": 5,
+   "min": 20680,
+   "median": 24171,
    "max": 43000,
    "items": [
+    {
+     "title": "motorola モトローラ moto g05(I) フレッシュラベンダー 本体 SIMフリー PB6N0002JP イオンモバイル",
+     "price": 20680,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faeonmobile%2F2007943979439.html",
+     "shop": "イオンモバイルオンラインショップ",
+     "used": false
+    },
     {
      "title": "SIMフリー スマホ モトローラ motorola moto g06 PB9B0014JP スマートフォン Android メモリ 4GB 128GB タペストリーブルー",
      "price": 22500,
@@ -58,13 +33,38 @@
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpanda-mobile%2F4549046155900-n.html",
      "shop": "panda mobile",
      "used": false
+    }
+   ]
+  },
+  {
+   "site": "rakuten",
+   "label": "楽天市場",
+   "used": false,
+   "count": 15,
+   "min": 22900,
+   "median": 43000,
+   "max": 142980,
+   "items": [
+    {
+     "title": "「未開封/未使用/国内版SIMフリー」Galaxy A25 5G 64GB docomo版 au/UQ版 ソフトバンク版 Yモバイル版 SIMフリー版 楽天版 ライトブルー ブルー ブラック 白ロム スマホ 本体 楽天モバイル対応",
+     "price": 22900,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbest1mobile%2Fgalaxya25%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbest1mobile%2Fi%2F10001575%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "デジタルトレーディング",
+     "used": false
     },
     {
-     "title": "iPhone SE 3 第3世代 64GB Aランク スマホ 本体 SIMフリー ミッドナイト レッド スターライト 美品",
-     "price": 26800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnicosuma%2Fiphonese3-64-a.html",
-     "shop": "にこスマ",
-     "used": true
+     "title": "Samsung Galaxy A25 5G GalaxyA25 Galaxy-A25 サムスン ギャラクシー A25 本体 スマホ スマートフォン AU版/SoftBank版/ドコモ版 SIMフリー 4GB + 64GB docomo au",
+     "price": 22900,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgojapanshop%2Fgalaxy-a25%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgojapanshop%2Fi%2F10002537%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "Go Japan 楽天市場店",
+     "used": false
+    },
+    {
+     "title": "[国内版SIMフリー][新品未使用] OPPO A5 グリーン/ホワイト au|UQ版/Yモバイル版/楽天版/SIMフリー版 4GB+128GB スマホ 本体 楽天モバイル対応",
+     "price": 23740,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbest1mobile%2Foppo-a5%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbest1mobile%2Fi%2F10001623%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "デジタルトレーディング",
+     "used": false
     }
    ]
   },
@@ -119,6 +119,38 @@
    ]
   },
   {
+   "site": "biccamera",
+   "label": "ビックカメラ",
+   "used": false,
+   "count": 11,
+   "min": 57981,
+   "median": 84070,
+   "max": 163455,
+   "items": [
+    {
+     "title": "Xiaomi｜シャオミ REDMI（レッドミ） Note 15 Pro 5G Titanium Gray 8G+256G SIMフリースマートフォン Titanium Gray",
+     "price": 57981,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F6932554470050%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15335391%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "楽天ビック(ビックカメラ×楽天)",
+     "used": false
+    },
+    {
+     "title": "Xiaomi｜シャオミ REDMI（レッドミ） Note 15 Pro 5G Titanium Gray 8G+512G SIMフリースマートフォン Titanium Gray",
+     "price": 67980,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F6932554485146%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15335393%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "楽天ビック(ビックカメラ×楽天)",
+     "used": false
+    },
+    {
+     "title": "Xiaomi｜シャオミ REDMI（レッドミ） Note 15 Pro 5G Black 8G+512G SIMフリースマートフォン Black",
+     "price": 67980,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F6932554478490%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15335395%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "楽天ビック(ビックカメラ×楽天)",
+     "used": false
+    }
+   ]
+  },
+  {
    "site": "edion",
    "label": "エディオン",
    "used": false,
@@ -151,38 +183,6 @@
    ]
   },
   {
-   "site": "biccamera",
-   "label": "ビックカメラ",
-   "used": false,
-   "count": 11,
-   "min": 62030,
-   "median": 84070,
-   "max": 163455,
-   "items": [
-    {
-     "title": "Xiaomi｜シャオミ REDMI（レッドミ） Note 15 Pro 5G Titanium Gray 8G+256G SIMフリースマートフォン Titanium Gray",
-     "price": 62030,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F6932554470050%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15335391%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "楽天ビック(ビックカメラ×楽天)",
-     "used": false
-    },
-    {
-     "title": "Xiaomi｜シャオミ REDMI（レッドミ） Note 15 Pro 5G Titanium Gray 8G+512G SIMフリースマートフォン Titanium Gray",
-     "price": 72736,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F6932554485146%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15335393%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "楽天ビック(ビックカメラ×楽天)",
-     "used": false
-    },
-    {
-     "title": "Xiaomi｜シャオミ REDMI（レッドミ） Note 15 Pro 5G Black 8G+512G SIMフリースマートフォン Black",
-     "price": 72736,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F6932554478490%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15335395%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "楽天ビック(ビックカメラ×楽天)",
-     "used": false
-    }
-   ]
-  },
-  {
    "site": "joshin",
    "label": "ジョーシン",
    "used": false,
@@ -204,29 +204,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 3,
-   "min": 10000,
-   "median": 32800,
-   "max": 39000,
+   "count": 4,
+   "min": 11000,
+   "median": 21000,
+   "max": 23000,
    "items": [
     {
-     "title": "Motorola スマートフォン 本体 Android SIMフリー moto g64y 5G",
-     "price": 10000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/f1256059313",
+     "title": "特価！OPPO Reno5A/128GB/SIMフリー/アイスブルー/中古品",
+     "price": 11000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/r1256221490",
      "shop": "",
      "used": true
     },
     {
-     "title": "★新品同様 Xiaomi Redmi Note 15 5G 256GB SIMフリー 最大容量100% 格安SIM可 25098RA98G ミッドナイトブラック 中古 新古品 BPK25534 J6",
-     "price": 32800,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/m1253043205",
+     "title": "iPhone11 256GB 白ホワイト SIMフリー",
+     "price": 20000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/u1252623727",
      "shop": "",
      "used": true
     },
     {
-     "title": "未使用品 Android SH-M36 AQUOS wish6 128GB SIMフリー",
-     "price": 39000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/k1252674550",
+     "title": "特価！OPPO Reno11A/128GB/SIMフリー/コーラルパープル/中古美品",
+     "price": 22000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/c1256218458",
      "shop": "",
      "used": true
     }
@@ -236,29 +236,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 11,
-   "min": 15800,
-   "median": 20200,
-   "max": 50000,
+   "count": 14,
+   "min": 11800,
+   "median": 22400,
+   "max": 70000,
    "items": [
     {
-     "title": "POCO X3 GT Xiaomi グローバル版 SIMフリー",
-     "price": 15800,
-     "url": "https://jp.mercari.com/item/m16467386097",
+     "title": "iPhone X 256GB SIMフリー 本体のみ 動作良好",
+     "price": 11800,
+     "url": "https://jp.mercari.com/item/m91647397302",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "iPhoneSE3 64GB SIMフリー ブラック",
-     "price": 16000,
-     "url": "https://jp.mercari.com/item/m79596383412",
+     "title": "Google Pixel 6 Pro 128GB SIMフリー",
+     "price": 13500,
+     "url": "https://jp.mercari.com/item/m35158128147",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "galaxy a32 5g 本体",
-     "price": 16999,
-     "url": "https://jp.mercari.com/item/m93037503506",
+     "title": "Apple iPhone XR 本体",
+     "price": 14500,
+     "url": "https://jp.mercari.com/item/m36769796173",
      "shop": "メルカリ",
      "used": true
     }
@@ -266,22 +266,22 @@
   }
  ],
  "newSummary": {
-  "min": 22480,
-  "minSite": "rakuten",
-  "minLabel": "楽天市場",
-  "minTitle": "「未開封/未使用/国内版SIMフリー」Galaxy A25 5G 64GB docomo版 au/UQ版 ソフトバンク版 Yモバイル版 SIMフリー版 楽天版 ライトブルー ブルー ブラック 白ロム スマホ 本体 楽天モバイル対応",
+  "min": 20680,
+  "minSite": "yahoo_shopping",
+  "minLabel": "Yahoo!ショッピング",
+  "minTitle": "motorola モトローラ moto g05(I) フレッシュラベンダー 本体 SIMフリー PB6N0002JP イオンモバイル",
   "median": 66000,
   "siteCount": 7,
-  "itemCount": 60
+  "itemCount": 61
  },
  "usedSummary": {
-  "min": 10000,
+  "min": 11000,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "Motorola スマートフォン 本体 Android SIMフリー moto g64y 5G",
-  "median": 32800,
+  "minTitle": "特価！OPPO Reno5A/128GB/SIMフリー/アイスブルー/中古品",
+  "median": 22400,
   "siteCount": 3,
-  "itemCount": 22
+  "itemCount": 26
  },
  "history": [
   {
@@ -1156,6 +1156,24 @@
     "joshin": 77880,
     "yahoo_auction": 10000,
     "mercari": 15800
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "newMin": 20680,
+   "newMedian": 66000,
+   "usedMin": 11000,
+   "usedMedian": 22400,
+   "sites": {
+    "yahoo_shopping": 20680,
+    "rakuten": 22900,
+    "yodobashi": 31430,
+    "sofmap": 57980,
+    "biccamera": 57981,
+    "edion": 59300,
+    "joshin": 77880,
+    "yahoo_auction": 11000,
+    "mercari": 11800
    }
   }
  ]

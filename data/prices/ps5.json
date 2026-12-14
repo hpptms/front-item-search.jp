@@ -1,25 +1,18 @@
 {
  "slug": "ps5",
  "term": "PS5",
- "date": "2026-12-14",
- "capturedAt": "2026-12-13T20:10:06.382Z",
+ "date": "2026-12-15",
+ "capturedAt": "2026-12-14T20:10:06.657Z",
  "sites": [
   {
    "site": "yodobashi",
    "label": "ヨドバシ.com",
    "used": false,
-   "count": 2,
+   "count": 1,
    "min": 55000,
    "median": 55000,
    "max": 55000,
    "items": [
-    {
-     "title": "PlayStation 5 デジタル・エディション 825GB 日本語専用 Console Language： Japanese only [CFI-2200B01]",
-     "price": 55000,
-     "url": "https://www.yodobashi.com/product/100000001009510756/",
-     "shop": "",
-     "used": false
-    },
     {
      "title": "PlayStation 5 デジタル・エディション 825GB ミッドナイト ブラック 日本語専用 Console Language：Japanese only [CFI-2200B02S]",
      "price": 55000,
@@ -35,28 +28,28 @@
    "used": false,
    "count": 20,
    "min": 55000,
-   "median": 64000,
-   "max": 158980,
+   "median": 62999,
+   "max": 140000,
    "items": [
     {
-     "title": "PlayStation5 デジタル・エディション 日本語専用 Console Language: Japanese only(PlayStation Store で使える『モンスターハンターワイルズ(スタンダードエディション)』ダウンロード",
+     "title": "PlayStation5 デジタル・エディション 日本語専用 Console Language: Japanese only",
      "price": 55000,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18440637%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F21800394%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "楽天ブックス",
      "used": false
     },
     {
-     "title": "SONY PlayStation5 デジタル・エディション 日本語専用 Console Language:Japanese only CFI-2200B01 ※お一人さま1台限り ソニー プレイステーション PS5 プレステ プレステ5",
-     "price": 58970,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnishimuta%2F4948872417419%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnishimuta%2Fi%2F10219444%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "ニシムタ 楽天市場店",
+     "title": "プレイステーション5 デジタル・エディション 日本語専用 CFI-2200B01",
+     "price": 60344,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flcs-live%2F10020291%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flcs-live%2Fi%2F10020193%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "らいぶshop",
      "used": false
     },
     {
-     "title": "プレイステーション5 デジタル・エディション 日本語専用 CFI-2200B01",
-     "price": 60682,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flcs-live%2F10020291%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flcs-live%2Fi%2F10020193%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "らいぶshop",
+     "title": "PlayStation 5 デジタルエディション 日本語専用 CFI-2200B01 [825GB] PS5",
+     "price": 60480,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftbshop%2F4948872417419%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftbshop%2Fi%2F10000031%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "TB SHOP 楽天市場店",
      "used": false
     }
    ]
@@ -65,30 +58,30 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 15,
-   "min": 59810,
-   "median": 62980,
-   "max": 72598,
+   "count": 17,
+   "min": 59750,
+   "median": 63000,
+   "max": 73764,
    "items": [
     {
-     "title": "SONY プレイステーション5 デジタル・エディション 日本語専用[ラッピング可]",
-     "price": 59810,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokuteikiya%2F4948872417419-wake.html",
-     "shop": "測定の森Yahoo!ショッピング店",
-     "used": false
-    },
-    {
-     "title": "SONY プレイステーション5 デジタル・エディション 日本語専用[ラッピング可]",
-     "price": 59811,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokutei%2F4948872417419-wake.html",
-     "shop": "測定の森 2号店",
-     "used": false
-    },
-    {
      "title": "「訳あり品-外装箱傷あり」新品 プレイステーション5 デジタル・エディション 日本語専用 CFI-2200B01 ※量販店舗印付の場合があります、商品情報ご覧ください。",
-     "price": 59812,
+     "price": 59750,
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flight-hikari%2F4948872417419-y.html",
      "shop": "らいぶshop",
+     "used": false
+    },
+    {
+     "title": "PlayStation 5 デジタル・エディション 日本語専用 Console Language: Japanese only（CFI-2200B01）",
+     "price": 59900,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdensidonya%2F4948872417419-a.html",
+     "shop": "電子問屋",
+     "used": false
+    },
+    {
+     "title": "『新品外箱傷みあり』プレイステーション5 PlayStation5 デジタル・エディション 日本語専用 (CFI-2200B01)",
+     "price": 61500,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnoahshoping%2F4948872417419-wk.html",
+     "shop": "ノア商社Yahoo!店",
      "used": false
     }
    ]
@@ -97,29 +90,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 15,
-   "min": 40150,
-   "median": 61600,
-   "max": 85000,
+   "count": 18,
+   "min": 41650,
+   "median": 55750,
+   "max": 88300,
    "items": [
     {
+     "title": "SONY PlayStation5 デジタルエディション 日本語専用 825GB CFI-2200 BO1 ディスクドライブ非搭載 購入証明書あり ☆良品☆[297-1214-7T2]",
+     "price": 41650,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/k1256224557",
+     "shop": "",
+     "used": true
+    },
+    {
      "title": "PlayStation 5 デジタル・エディション 日本語専用 Console Language: Japanese only(CFI-2200B01)",
-     "price": 40150,
+     "price": 41800,
      "url": "https://auctions.yahoo.co.jp/jp/auction/q1256056195",
      "shop": "",
      "used": true
     },
     {
-     "title": "PS5 CFI-2200B01 デジタルエディション 日本語専用 動作確認済み FW14.40",
-     "price": 46780,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z745520330",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "● SONY ソニー PlayStation5 CFI-1200A プレイステーション5 通電確認済",
-     "price": 51000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/c1255486417",
+     "title": "PS5 本体/箱 セット ディスクドライブ搭載 SONY PlayStation5 CFI-2000A プレステ5 初期化/動作確認済 D01-051tt/G4",
+     "price": 44550,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/n1256213829",
      "shop": "",
      "used": true
     }
@@ -129,29 +122,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 18,
-   "min": 50000,
-   "median": 58600,
-   "max": 82000,
+   "count": 19,
+   "min": 52000,
+   "median": 63333,
+   "max": 88888,
    "items": [
     {
-     "title": "PS5 Slim デジタル・エディション 日本語専用 未開封新品",
-     "price": 50000,
-     "url": "https://jp.mercari.com/item/m50636474569",
+     "title": "PlayStation 5 デジタル・エディション 本体",
+     "price": 52000,
+     "url": "https://jp.mercari.com/item/m55358542032",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "ジャンク品 PlayStation 5 本体",
-     "price": 50000,
-     "url": "https://jp.mercari.com/item/m21640458087",
+     "title": "PS5 日本語専用 デジタル・エディション",
+     "price": 53500,
+     "url": "https://jp.mercari.com/item/m19454877187",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "PlayStation 5 Digital Edition 本体",
-     "price": 50200,
-     "url": "https://jp.mercari.com/item/m23587408198",
+     "title": "PlayStation 5 プレステ デジタル・エディション 日本語専用",
+     "price": 54444,
+     "url": "https://jp.mercari.com/item/m77073378069",
      "shop": "メルカリ",
      "used": true
     }
@@ -162,19 +155,19 @@
   "min": 55000,
   "minSite": "yodobashi",
   "minLabel": "ヨドバシ.com",
-  "minTitle": "PlayStation 5 デジタル・エディション 825GB 日本語専用 Console Language： Japanese only [CFI-2200B01]",
-  "median": 62980,
+  "minTitle": "PlayStation 5 デジタル・エディション 825GB ミッドナイト ブラック 日本語専用 Console Language：Japanese only [CFI-2200B02S]",
+  "median": 62999,
   "siteCount": 3,
-  "itemCount": 37
+  "itemCount": 38
  },
  "usedSummary": {
-  "min": 40150,
+  "min": 41650,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "PlayStation 5 デジタル・エディション 日本語専用 Console Language: Japanese only(CFI-2200B01)",
-  "median": 61600,
+  "minTitle": "SONY PlayStation5 デジタルエディション 日本語専用 825GB CFI-2200 BO1 ディスクドライブ非搭載 購入証明書あり ☆良品☆[297-1214-7T2]",
+  "median": 63333,
   "siteCount": 3,
-  "itemCount": 34
+  "itemCount": 40
  },
  "history": [
   {
@@ -928,6 +921,20 @@
     "yahoo_shopping": 59810,
     "yahoo_auction": 40150,
     "mercari": 50000
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "newMin": 55000,
+   "newMedian": 62999,
+   "usedMin": 41650,
+   "usedMedian": 63333,
+   "sites": {
+    "yodobashi": 55000,
+    "rakuten": 55000,
+    "yahoo_shopping": 59750,
+    "yahoo_auction": 41650,
+    "mercari": 52000
    }
   }
  ]

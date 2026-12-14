@@ -1,16 +1,16 @@
 {
  "slug": "mario-kart-8-deluxe",
  "term": "マリオカート8 デラックス",
- "date": "2026-12-14",
- "capturedAt": "2026-12-13T20:10:06.382Z",
+ "date": "2026-12-15",
+ "capturedAt": "2026-12-14T20:10:06.657Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 16,
+   "count": 17,
    "min": 4066,
-   "median": 5900,
+   "median": 5890,
    "max": 6240,
    "items": [
     {
@@ -60,10 +60,10 @@
      "used": true
     },
     {
-     "title": "Nintendo switch マリオカート8 デラックス任天堂 ニンテンドースイッチ ソフト[ラッピング対応不可] R-LOGI",
+     "title": "任天堂 マリオカート8 デラックス Switch用ソフト（パッケージ版）",
      "price": 5699,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokuteikiya%2F4902370536485.html",
-     "shop": "測定の森Yahoo!ショッピング店",
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flight-hikari%2F4902370536485.html",
+     "shop": "らいぶshop",
      "used": false
     }
    ]
@@ -151,29 +151,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 11,
-   "min": 2640,
-   "median": 3700,
+   "count": 17,
+   "min": 2500,
+   "median": 3500,
    "max": 5450,
    "items": [
     {
-     "title": "Switch マリオカート8 デラックス ゲームソフト ニンテンドースイッチ 1A0102-255mk/F8",
+     "title": "Nintendo Switch マリオカート8 デラックス 任天堂 ニンテンドースイッチ ゲームソフト パッケージ付き",
+     "price": 2500,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/t1256239917",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "美品 送料無料 マリオカート8 デラックス [通常版]",
+     "price": 2500,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/p1256236058",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "12D249MZ2〇ソフトのみ Nintendo Switch スイッチ マリオカート8 デラックス ニンテンドー 任天堂〇中古",
      "price": 2640,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/j1255957699",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "Nintendo Switch マリオカート8 デラックス ソフト",
-     "price": 3000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/f1255975633",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "Switch マリオカート8 デラックス Nintendo ゲームソフト",
-     "price": 3000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/b1256087053",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/q1255660571",
      "shop": "",
      "used": true
     }
@@ -183,29 +183,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 15,
-   "min": 3400,
-   "median": 3650,
-   "max": 4500,
+   "count": 16,
+   "min": 3500,
+   "median": 3869,
+   "max": 5499,
    "items": [
     {
-     "title": "マリオカート8 デラックス Nintendo Switch",
-     "price": 3400,
-     "url": "https://jp.mercari.com/item/m23154254888",
+     "title": "マリオカート8 デラックス Nintendo Switch ソフト",
+     "price": 3500,
+     "url": "https://jp.mercari.com/item/m23332959127",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "ニンテンドースイッチソフト マリオカート8 デラックス",
+     "price": 3522,
+     "url": "https://jp.mercari.com/shops/product/2JYRvu2sUJXowR7JqDmXqw",
      "shop": "メルカリ",
      "used": true
     },
     {
      "title": "マリオカート8 デラックス Switch ソフト",
-     "price": 3400,
-     "url": "https://jp.mercari.com/item/m87914282953",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "Nintendo Switch マリオカート8 デラックス ソフトのみ",
-     "price": 3499,
-     "url": "https://jp.mercari.com/item/m68181865893",
+     "price": 3555,
+     "url": "https://jp.mercari.com/item/m93165463003",
      "shop": "メルカリ",
      "used": true
     }
@@ -219,16 +219,16 @@
   "minTitle": "Switch マリオカート8 デラックス (ニンテンドースイッチ)",
   "median": 5939,
   "siteCount": 6,
-  "itemCount": 30
+  "itemCount": 31
  },
  "usedSummary": {
-  "min": 2640,
+  "min": 2500,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "Switch マリオカート8 デラックス ゲームソフト ニンテンドースイッチ 1A0102-255mk/F8",
-  "median": 3700,
+  "minTitle": "Nintendo Switch マリオカート8 デラックス 任天堂 ニンテンドースイッチ ゲームソフト パッケージ付き",
+  "median": 3869,
   "siteCount": 3,
-  "itemCount": 28
+  "itemCount": 35
  },
  "history": [
   {
@@ -1046,6 +1046,23 @@
     "biccamera": 6240,
     "yahoo_auction": 2640,
     "mercari": 3400
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "newMin": 4066,
+   "newMedian": 5939,
+   "usedMin": 2500,
+   "usedMedian": 3869,
+   "sites": {
+    "rakuten": 4066,
+    "yahoo_shopping": 5699,
+    "edion": 5890,
+    "joshin": 5900,
+    "yodobashi": 6040,
+    "biccamera": 6240,
+    "yahoo_auction": 2500,
+    "mercari": 3500
    }
   }
  ]

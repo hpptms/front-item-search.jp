@@ -1,37 +1,37 @@
 {
  "slug": "comic-set",
  "term": "コミック 全巻セット",
- "date": "2026-12-14",
- "capturedAt": "2026-12-13T20:10:06.382Z",
+ "date": "2026-12-15",
+ "capturedAt": "2026-12-14T20:10:06.657Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 8,
-   "min": 4799,
-   "median": 14559,
-   "max": 43868,
+   "count": 6,
+   "min": 5550,
+   "median": 17944,
+   "max": 21912,
    "items": [
     {
-     "title": "あひるの空 コミック 1-50巻セット（コミック） 全巻セット",
-     "price": 4799,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvaboo%2Fvasyx2kqyb07u30%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fvaboo%2Fi%2F16101764%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "VALUE BOOKS",
-     "used": false
-    },
-    {
      "title": "封神演義 ＜1〜23巻完結＞ 藤崎竜",
-     "price": 5600,
+     "price": 5550,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomicset%2F10000309%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcomicset%2Fi%2F10000309%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "もったいない本舗 楽天市場店",
      "used": false
     },
     {
-     "title": "バガボンド ＜1〜37巻＞ 井上 雄彦",
-     "price": 6250,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomicset%2F10000341%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcomicset%2Fi%2F10000341%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "title": "MAJOR（メジャー） ＜1〜78巻完結＞ 満田拓也",
+     "price": 10000,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomicset%2F10000532%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcomicset%2Fi%2F10000532%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "もったいない本舗 楽天市場店",
+     "used": false
+    },
+    {
+     "title": "ブラック・ジャック（新書版） 全25巻セット （少年チャンピオンコミックス） [ 手塚治虫 ]",
+     "price": 16769,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F11688158%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F15876144%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "楽天ブックス",
      "used": false
     }
    ]
@@ -41,17 +41,10 @@
    "label": "Yahoo!ショッピング",
    "used": false,
    "count": 20,
-   "min": 5456,
-   "median": 15706,
+   "min": 12595,
+   "median": 16753,
    "max": 30844,
    "items": [
-    {
-     "title": "[12月下旬より発送予定]新品 / [惚れ魔女]どうも、好きな人に惚れ薬を依頼された魔女です。 (1-6巻 最新刊) 全巻セット[入荷予約]",
-     "price": 5456,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm8640423410.html",
-     "shop": "漫画全巻ドットコム Yahoo!ショッピング店",
-     "used": false
-    },
     {
      "title": "1月上旬より発送予定 / 新品 / ちいかわ なんか小さくてかわいいやつ (1-9巻 最新刊) 全巻セット / 入荷予約",
      "price": 12595,
@@ -63,6 +56,13 @@
      "title": "新品 / 特典あり / 薬屋のひとりごと (1-17巻 最新刊)[コミッパ2026冬クリアカード8種付] 全巻セット",
      "price": 13090,
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm5757449845a.html",
+     "shop": "漫画全巻ドットコム Yahoo!ショッピング店",
+     "used": false
+    },
+    {
+     "title": "新品 / ドクターストーン Dr.STONE (1-27巻 全巻) 全巻セット",
+     "price": 13112,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm8880404811.html",
      "shop": "漫画全巻ドットコム Yahoo!ショッピング店",
      "used": false
     }
@@ -105,87 +105,87 @@
    ]
   },
   {
-   "site": "yahoo_auction",
-   "label": "Yahoo!オークション",
-   "used": true,
-   "count": 13,
-   "min": 2000,
-   "median": 3570,
-   "max": 8855,
-   "items": [
-    {
-     "title": "沖01 鬼滅の刃全巻セットミニフィギュア、缶バッジ付き 集英社 ジャンプコミックス 吾峠呼世晴",
-     "price": 2000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/d1252573899",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "マンガ 中古 銀の匙 荒川弘 全巻セット",
-     "price": 2000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/l1255770671",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "風と木の詩 全巻セット",
-     "price": 2211,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/x1255393527",
-     "shop": "",
-     "used": true
-    }
-   ]
-  },
-  {
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 10,
-   "min": 2500,
-   "median": 3740,
-   "max": 7490,
+   "count": 12,
+   "min": 2000,
+   "median": 4750,
+   "max": 12000,
    "items": [
     {
-     "title": "WORST 全巻セット",
-     "price": 2500,
-     "url": "https://jp.mercari.com/item/m12795638353",
+     "title": "五等分の花嫁 全14巻＋キャラブック全5巻 14巻特装版 大半未開封 全巻セット",
+     "price": 2000,
+     "url": "https://jp.mercari.com/item/m79196453349",
      "shop": "メルカリ",
      "used": true
     },
     {
      "title": "寄生獣 全巻セット",
-     "price": 2600,
+     "price": 2400,
      "url": "https://jp.mercari.com/item/m43846051443",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "マギ 全巻セット",
-     "price": 3500,
-     "url": "https://jp.mercari.com/item/m18661585850",
+     "title": "山田くんと7人の魔女 全巻セット 1〜28巻",
+     "price": 3000,
+     "url": "https://jp.mercari.com/item/m74249643992",
      "shop": "メルカリ",
+     "used": true
+    }
+   ]
+  },
+  {
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
+   "used": true,
+   "count": 15,
+   "min": 2625,
+   "median": 3500,
+   "max": 8250,
+   "items": [
+    {
+     "title": "中古 オーバーロード 1～19巻 までの全巻セット カドカワコミックスＡ 青年コミック 深山フギン",
+     "price": 2625,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/g1253085412",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "鬼滅の刃 1巻～23巻+10冊 吾峠呼世晴 ジャンプコミックス -送料無料 コミックセット-",
+     "price": 2750,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/e1255863414",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "青の祓魔師 (エクソシスト) 1巻～34巻 加藤和恵 -送料無料 コミックセット-",
+     "price": 2750,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/q1254875286",
+     "shop": "",
      "used": true
     }
    ]
   }
  ],
  "newSummary": {
-  "min": 4799,
+  "min": 5550,
   "minSite": "rakuten",
   "minLabel": "楽天市場",
-  "minTitle": "あひるの空 コミック 1-50巻セット（コミック） 全巻セット",
-  "median": 18303,
+  "minTitle": "封神演義 ＜1〜23巻完結＞ 藤崎竜",
+  "median": 19422,
   "siteCount": 4,
-  "itemCount": 30
+  "itemCount": 28
  },
  "usedSummary": {
   "min": 2000,
-  "minSite": "yahoo_auction",
-  "minLabel": "Yahoo!オークション",
-  "minTitle": "沖01 鬼滅の刃全巻セットミニフィギュア、缶バッジ付き 集英社 ジャンプコミックス 吾峠呼世晴",
-  "median": 3655,
+  "minSite": "mercari",
+  "minLabel": "メルカリ",
+  "minTitle": "五等分の花嫁 全14巻＋キャラブック全5巻 14巻特装版 大半未開封 全巻セット",
+  "median": 4125,
   "siteCount": 2,
-  "itemCount": 23
+  "itemCount": 27
  },
  "history": [
   {
@@ -895,6 +895,21 @@
     "yodobashi": 24948,
     "yahoo_auction": 2000,
     "mercari": 2500
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "newMin": 5550,
+   "newMedian": 19422,
+   "usedMin": 2000,
+   "usedMedian": 4125,
+   "sites": {
+    "rakuten": 5550,
+    "yahoo_shopping": 12595,
+    "biccamera": 20900,
+    "yodobashi": 24948,
+    "mercari": 2000,
+    "yahoo_auction": 2625
    }
   }
  ]

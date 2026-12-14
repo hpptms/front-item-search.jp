@@ -1,8 +1,8 @@
 {
  "slug": "pixel",
  "term": "Google Pixel",
- "date": "2026-12-14",
- "capturedAt": "2026-12-13T20:10:06.382Z",
+ "date": "2026-12-15",
+ "capturedAt": "2026-12-14T20:10:06.657Z",
  "sites": [
   {
    "site": "yahoo_shopping",
@@ -10,8 +10,8 @@
    "used": false,
    "count": 13,
    "min": 28980,
-   "median": 56800,
-   "max": 124800,
+   "median": 58990,
+   "max": 123980,
    "items": [
     {
      "title": "Google pixel 7 128GB Obsidian",
@@ -40,9 +40,9 @@
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 14,
+   "count": 13,
    "min": 71800,
-   "median": 81686,
+   "median": 82300,
    "max": 154800,
    "items": [
     {
@@ -72,11 +72,18 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 2,
-   "min": 18381,
-   "median": 28941,
-   "max": 39501,
+   "count": 9,
+   "min": 15680,
+   "median": 23000,
+   "max": 40001,
    "items": [
+    {
+     "title": "Google Pixel 5 128GB au SIMフリー",
+     "price": 15680,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/r1256251415",
+     "shop": "",
+     "used": true
+    },
     {
      "title": "Google Pixel 5",
      "price": 18381,
@@ -85,9 +92,9 @@
      "used": true
     },
     {
-     "title": "Google Pixel 9a 128GB [Obsidian]",
-     "price": 39501,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/p1256045356",
+     "title": "Google Pixel 8 128GB Obsidian SIMフリー 箱・付属品完備 ドット欠けあり",
+     "price": 19800,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/g1256063553",
      "shop": "",
      "used": true
     }
@@ -97,29 +104,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 14,
-   "min": 22000,
-   "median": 27900,
-   "max": 69999,
+   "count": 12,
+   "min": 16800,
+   "median": 33000,
+   "max": 100000,
    "items": [
     {
-     "title": "Google Pixel 5 本体",
-     "price": 22000,
-     "url": "https://jp.mercari.com/item/m99818472950",
+     "title": "Google Pixel 7a 画面割れあり 本体のみ",
+     "price": 16800,
+     "url": "https://jp.mercari.com/item/m34248997399",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Google Pixel 6a チャコール 128GB",
-     "price": 22900,
-     "url": "https://jp.mercari.com/item/m72052346197",
+     "title": "Google Pixel5a （5G） 128GB",
+     "price": 18000,
+     "url": "https://jp.mercari.com/item/m16158084453",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Google Pixel 4 XL 128GB SIMFree",
-     "price": 23000,
-     "url": "https://jp.mercari.com/item/m38464912734",
+     "title": "Google Pixel 7a sim フリー",
+     "price": 24800,
+     "url": "https://jp.mercari.com/item/m64109165119",
      "shop": "メルカリ",
      "used": true
     }
@@ -131,18 +138,18 @@
   "minSite": "yahoo_shopping",
   "minLabel": "Yahoo!ショッピング",
   "minTitle": "Google pixel 7 128GB Obsidian",
-  "median": 69243,
+  "median": 70645,
   "siteCount": 2,
-  "itemCount": 27
+  "itemCount": 26
  },
  "usedSummary": {
-  "min": 18381,
+  "min": 15680,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "Google Pixel 5",
-  "median": 30871,
+  "minTitle": "Google Pixel 5 128GB au SIMフリー",
+  "median": 32900,
   "siteCount": 4,
-  "itemCount": 25
+  "itemCount": 31
  },
  "history": [
   {
@@ -776,6 +783,19 @@
     "rakuten": 71800,
     "yahoo_auction": 18381,
     "mercari": 22000
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "newMin": 28980,
+   "newMedian": 70645,
+   "usedMin": 15680,
+   "usedMedian": 32900,
+   "sites": {
+    "yahoo_shopping": 28980,
+    "rakuten": 71800,
+    "yahoo_auction": 15680,
+    "mercari": 16800
    }
   }
  ]

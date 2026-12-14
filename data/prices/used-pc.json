@@ -1,8 +1,8 @@
 {
  "slug": "used-pc",
  "term": "中古PC",
- "date": "2026-12-14",
- "capturedAt": "2026-12-13T20:10:06.382Z",
+ "date": "2026-12-15",
+ "capturedAt": "2026-12-14T20:10:06.657Z",
  "sites": [
   {
    "site": "yahoo_shopping",
@@ -10,7 +10,7 @@
    "used": false,
    "count": 18,
    "min": 13258,
-   "median": 25400,
+   "median": 23000,
    "max": 69300,
    "items": [
     {
@@ -85,16 +85,16 @@
      "used": true
     },
     {
-     "title": "ノートパソコン 中古 パソコン 13.3インチ 最大SSD1TB メモリ20GB Corei5 第7世代 Microsoft Office付き Windows11 富士通 FMV Lifebook U938 Microsoft Office",
-     "price": 22800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flelib%2Fsony-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flelib%2Fi%2F10000051%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "title": "中古ノートパソコン 中古パソコン 13.3インチ SSD128GB メモリ8GB Core i5 第10世代 Microsoft Office付き Windows11 東芝 dynabook G83 PC パソコン ノートPC ダイナブック",
+     "price": 25800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flelib%2Fi5-6gen-13inch%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flelib%2Fi%2F10000011%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "L.I.B",
      "used": true
     },
     {
-     "title": "中古ノートパソコン 中古パソコン 13.3インチ SSD128GB メモリ8GB Core i5 第10世代 Microsoft Office付き Windows11 東芝 dynabook G83 PC パソコン ノートPC ダイナブック",
-     "price": 25800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flelib%2Fi5-6gen-13inch%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flelib%2Fi%2F10000011%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "title": "ノートパソコン 15.6インチ SSD512GB メモリ16GB Core i5 第10世代 Microsoft Office2024付き Windows11 富士通 Lifebook A5510 ノートパソコン 中古 PC パソコン 中古",
+     "price": 29800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flelib%2Fb552-i7%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flelib%2Fi%2F10000001%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "L.I.B",
      "used": true
     }
@@ -106,7 +106,7 @@
    "used": false,
    "count": 10,
    "min": 62640,
-   "median": 218700,
+   "median": 187720,
    "max": 269800,
    "items": [
     {
@@ -136,9 +136,9 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 9,
+   "count": 10,
    "min": 11001,
-   "median": 23000,
+   "median": 24228,
    "max": 61749,
    "items": [
     {
@@ -149,9 +149,9 @@
      "used": true
     },
     {
-     "title": "TOSHIBA DYNABOOK S73/FR 中古パソコン i3第10世代 ノートPC Core i3-10110U メモリ8GB NVMe SSD 256GB カメラ13.3 LAPTOP 現状品",
-     "price": 15117,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/j1247031393",
+     "title": "冬セール WiFi有 中古ノートパソコン パナソニック SV9RFLVS Core i5 10310U 8GB 256GB 高速SSD 無線LAN カメラ Windows11 Office 即使用可",
+     "price": 14850,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/d1255568745",
      "shop": "",
      "used": true
     },
@@ -168,29 +168,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 14,
-   "min": 12000,
-   "median": 19900,
-   "max": 36000,
+   "count": 16,
+   "min": 12680,
+   "median": 21400,
+   "max": 39000,
    "items": [
     {
-     "title": "NECノートパソコンLaVie Windows11pro N-2",
-     "price": 12000,
-     "url": "https://jp.mercari.com/item/m92333285423",
+     "title": "FUJITSU ノートPC LIFEBOOK AH77/B1",
+     "price": 12680,
+     "url": "https://jp.mercari.com/item/m76925706484",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "FUJITSU ARROWS Tab Q7310/DE 本体",
-     "price": 12000,
-     "url": "https://jp.mercari.com/item/m32501262972",
+     "title": "NEC Mate Win11Pro Ci3/240G+1T/8G O2019P",
+     "price": 14000,
+     "url": "https://jp.mercari.com/item/m32492988877",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "NEC VersaPro i5/8GB/SSD256GB 12.5型 軽量",
-     "price": 13000,
-     "url": "https://jp.mercari.com/item/m57690957398",
+     "title": "富士通 Office 2024搭載 Windows11",
+     "price": 17500,
+     "url": "https://jp.mercari.com/item/m44742333222",
      "shop": "メルカリ",
      "used": true
     }
@@ -211,9 +211,9 @@
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
   "minTitle": "1円~ Wi-Fi有 高スペック 中古ノートパソコン 東芝 G83/FR Core i7 10510U 16GB 512GB 高速SSD 無線LAN カメラ Windows11 Office 即使用可",
-  "median": 24200,
+  "median": 23614,
   "siteCount": 4,
-  "itemCount": 59
+  "itemCount": 61
  },
  "history": [
   {
@@ -931,6 +931,21 @@
     "yodobashi": 62640,
     "yahoo_auction": 11001,
     "mercari": 12000
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "newMin": 20545,
+   "newMedian": 32800,
+   "usedMin": 11001,
+   "usedMedian": 23614,
+   "sites": {
+    "yahoo_shopping": 13258,
+    "sofmap": 20545,
+    "rakuten": 32800,
+    "yodobashi": 62640,
+    "yahoo_auction": 11001,
+    "mercari": 12680
    }
   }
  ]
