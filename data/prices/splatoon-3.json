@@ -1,16 +1,16 @@
 {
  "slug": "splatoon-3",
  "term": "スプラトゥーン3",
- "date": "2026-12-15",
- "capturedAt": "2026-12-14T20:10:06.657Z",
+ "date": "2026-12-16",
+ "capturedAt": "2026-12-15T20:10:06.919Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 10,
+   "count": 12,
    "min": 5080,
-   "median": 5730,
+   "median": 5784,
    "max": 6198,
    "items": [
     {
@@ -40,9 +40,9 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 6,
+   "count": 8,
    "min": 5196,
-   "median": 5940,
+   "median": 5915,
    "max": 6240,
    "items": [
     {
@@ -135,12 +135,19 @@
    "used": true,
    "count": 11,
    "min": 2500,
-   "median": 3520,
-   "max": 4290,
+   "median": 3500,
+   "max": 5900,
    "items": [
     {
-     "title": "Nintendo Switch スプラトゥーン3 Splatoon3 ニンテンドースイッチ ソフト パッケージ版 チラシ付 現状品 #Y",
+     "title": "Nintendo Switch スプラトゥーン3 ゲームソフト",
      "price": 2500,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/w1256164328",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "Nintendo Switch スプラトゥーン3 Splatoon3 ニンテンドースイッチ ソフト パッケージ版 チラシ付 現状品 #Y",
+     "price": 2600,
      "url": "https://auctions.yahoo.co.jp/jp/auction/n1256175837",
      "shop": "",
      "used": true
@@ -151,13 +158,6 @@
      "url": "https://auctions.yahoo.co.jp/jp/auction/c1255666778",
      "shop": "",
      "used": true
-    },
-    {
-     "title": "1円スタート Nintendo Switch ソフト スプラトゥーン3 パッケージ版 送料無料",
-     "price": 2800,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/k1255969114",
-     "shop": "",
-     "used": true
     }
    ]
   },
@@ -165,29 +165,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 11,
-   "min": 3500,
-   "median": 4100,
-   "max": 4800,
+   "count": 12,
+   "min": 3600,
+   "median": 4000,
+   "max": 4580,
    "items": [
     {
-     "title": "スプラトゥーン3 Splatoon 3 Nintendo Switch ソフト",
-     "price": 3500,
-     "url": "https://jp.mercari.com/item/m38541901930",
+     "title": "スプラトゥーン3 Switchソフト",
+     "price": 3600,
+     "url": "https://jp.mercari.com/item/m83152552052",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "限*K様 2スプラトゥーン3 Splatoon3 Switch ソフトのみ",
-     "price": 3800,
-     "url": "https://jp.mercari.com/item/m30946124366",
+     "title": "Nintendo Switch スプラトゥーン3 ソフトのみ",
+     "price": 3700,
+     "url": "https://jp.mercari.com/item/m93910526079",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Nintendo Switch スプラトゥーン3",
-     "price": 4000,
-     "url": "https://jp.mercari.com/item/m35110795309",
+     "title": "ニンテンドースイッチソフト スプラトゥーン3",
+     "price": 3772,
+     "url": "https://jp.mercari.com/shops/product/2JYTu2wYHMtNDTSmebJyX8",
      "shop": "メルカリ",
      "used": true
     }
@@ -199,18 +199,18 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "[Switch] スプラトゥーン3(Splatoon3) 任天堂 (20220909)",
-  "median": 5780,
+  "median": 5784,
   "siteCount": 5,
-  "itemCount": 20
+  "itemCount": 24
  },
  "usedSummary": {
   "min": 2500,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "Nintendo Switch スプラトゥーン3 Splatoon3 ニンテンドースイッチ ソフト パッケージ版 チラシ付 現状品 #Y",
-  "median": 4100,
+  "minTitle": "Nintendo Switch スプラトゥーン3 ゲームソフト",
+  "median": 4000,
   "siteCount": 3,
-  "itemCount": 24
+  "itemCount": 25
  },
  "history": [
   {
@@ -991,6 +991,22 @@
     "yodobashi": 5980,
     "yahoo_auction": 2500,
     "mercari": 3500
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "newMin": 5080,
+   "newMedian": 5784,
+   "usedMin": 2500,
+   "usedMedian": 4000,
+   "sites": {
+    "rakuten": 5080,
+    "yahoo_shopping": 5196,
+    "edion": 5680,
+    "joshin": 5780,
+    "yodobashi": 5980,
+    "yahoo_auction": 2500,
+    "mercari": 3600
    }
   }
  ]

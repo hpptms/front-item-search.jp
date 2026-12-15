@@ -1,8 +1,8 @@
 {
  "slug": "pokemon-sv",
  "term": "ポケモン スカーレット・バイオレット",
- "date": "2026-12-15",
- "capturedAt": "2026-12-14T20:10:06.657Z",
+ "date": "2026-12-16",
+ "capturedAt": "2026-12-15T20:10:06.919Z",
  "sites": [
   {
    "site": "yodobashi",
@@ -83,29 +83,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 5,
-   "min": 4480,
-   "median": 7998,
+   "count": 3,
+   "min": 7998,
+   "median": 10998,
    "max": 13500,
    "items": [
-    {
-     "title": "多機能マクロコントローラー マイコン ポケットモンスター スカーレット バイオレット ポケモンSV",
-     "price": 4480,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z747201822",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "ポケットモンスター バイオレット スカーレット",
-     "price": 7400,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z746688272",
-     "shop": "",
-     "used": true
-    },
     {
      "title": "ポケットモンスター バイオレット スカーレット Switch",
      "price": 7998,
      "url": "https://auctions.yahoo.co.jp/jp/auction/l1253765610",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "ポケットモンスター バイオレット スカーレットSwitch 各イラストとスカーレットのトレイ",
+     "price": 10998,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/s1255971823",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "中古 Nintendo Switch ポケットモンスター バイオレット + ゼロの秘宝 スカーレット",
+     "price": 13500,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z746933956",
      "shop": "",
      "used": true
     }
@@ -122,13 +122,13 @@
   "itemCount": 8
  },
  "usedSummary": {
-  "min": 4480,
+  "min": 7998,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "多機能マクロコントローラー マイコン ポケットモンスター スカーレット バイオレット ポケモンSV",
-  "median": 7998,
+  "minTitle": "ポケットモンスター バイオレット スカーレット Switch",
+  "median": 10998,
   "siteCount": 1,
-  "itemCount": 5
+  "itemCount": 3
  },
  "history": [
   {
@@ -819,6 +819,19 @@
     "rakuten": 3500,
     "yahoo_shopping": 6052,
     "yahoo_auction": 4480
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "newMin": 3460,
+   "newMedian": 5980,
+   "usedMin": 7998,
+   "usedMedian": 10998,
+   "sites": {
+    "yodobashi": 3460,
+    "rakuten": 3500,
+    "yahoo_shopping": 6052,
+    "yahoo_auction": 7998
    }
   }
  ]

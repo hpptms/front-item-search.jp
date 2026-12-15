@@ -1,8 +1,8 @@
 {
  "slug": "dyson-cleaner",
  "term": "ダイソン 掃除機",
- "date": "2026-12-15",
- "capturedAt": "2026-12-14T20:10:06.657Z",
+ "date": "2026-12-16",
+ "capturedAt": "2026-12-15T20:10:06.919Z",
  "sites": [
   {
    "site": "yodobashi",
@@ -74,8 +74,8 @@
    "used": false,
    "count": 18,
    "min": 29900,
-   "median": 46540,
-   "max": 81158,
+   "median": 47793,
+   "max": 82280,
    "items": [
     {
      "title": "掃除機 コードレス掃除機 ダイソン Dyson Cyclone V10 Fluffy SV58AD-A NKLCPR ダイソン掃除機",
@@ -93,10 +93,28 @@
     },
     {
      "title": "掃除機 ハンディクリーナー ダイソン Dyson V8 Focus Clean コードレス掃除機 サイクロン式掃除機 HH15",
-     "price": 32661,
+     "price": 30963,
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdyson%2F447815-01.html",
      "shop": "Dyson公式Yahoo!ショッピング店",
      "used": false
+    }
+   ]
+  },
+  {
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
+   "used": true,
+   "count": 1,
+   "min": 15000,
+   "median": 15000,
+   "max": 15000,
+   "items": [
+    {
+     "title": "201 新品未開封 Dyson ダイソン V6 Cord-Free Pro MO FU SV07 コードレス掃除機 保管品",
+     "price": 15000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/f1255516288",
+     "shop": "",
+     "used": true
     }
    ]
   },
@@ -105,54 +123,22 @@
    "label": "メルカリ",
    "used": true,
    "count": 2,
-   "min": 15000,
-   "median": 23900,
-   "max": 32800,
+   "min": 15800,
+   "median": 17800,
+   "max": 19800,
    "items": [
     {
-     "title": "dyson v8 fluffy extra スティッククリーナー フルセット",
-     "price": 15000,
-     "url": "https://jp.mercari.com/item/m66782311329",
+     "title": "Dyson digital slim SV18 スティッククリーナー",
+     "price": 15800,
+     "url": "https://jp.mercari.com/item/m17177345342",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "dyson Digital Slim Origin SV18 FF OR2 AM ダイソン コードレス スティック クリーナー 掃除機",
-     "price": 32800,
-     "url": "https://jp.mercari.com/shops/product/2Jau6aZ2hXGRrMwfEyF6Xb",
+     "title": "◎Dyson Micro Plus SV33 サイクロン 掃除機 （良品）",
+     "price": 19800,
+     "url": "https://jp.mercari.com/item/m41936574329",
      "shop": "メルカリ",
-     "used": true
-    }
-   ]
-  },
-  {
-   "site": "yahoo_auction",
-   "label": "Yahoo!オークション",
-   "used": true,
-   "count": 3,
-   "min": 15000,
-   "median": 16000,
-   "max": 21945,
-   "items": [
-    {
-     "title": "201 新品未開封 Dyson ダイソン V6 Cord-Free Pro MO FU SV07 コードレス掃除機 保管品",
-     "price": 15000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/f1255516288",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "簡易清掃済み 美品 2025年製 ダイソン マイクロ オリジン SV33 FF OR Dyson Micro Origin 掃除機 コードレス掃除機",
-     "price": 16000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/p1255130490",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "Dyson SV25 FFENT V8 Fluffy コードレス スティック 掃除機 ダイソン 未開封 未使用 C11953060",
-     "price": 21945,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/b1255499749",
-     "shop": "",
      "used": true
     }
    ]
@@ -163,18 +149,18 @@
   "minSite": "yodobashi",
   "minLabel": "ヨドバシ.com",
   "minTitle": "掃除機 コードレススティッククリーナー Dyson V8 Slim Fluffy（ダイソンV8 スリムフラフィ） サイクロン式 2.15kg SV25 SLM",
-  "median": 46540,
+  "median": 47793,
   "siteCount": 3,
   "itemCount": 40
  },
  "usedSummary": {
   "min": 15000,
-  "minSite": "mercari",
-  "minLabel": "メルカリ",
-  "minTitle": "dyson v8 fluffy extra スティッククリーナー フルセット",
-  "median": 19950,
+  "minSite": "yahoo_auction",
+  "minLabel": "Yahoo!オークション",
+  "minTitle": "201 新品未開封 Dyson ダイソン V6 Cord-Free Pro MO FU SV07 コードレス掃除機 保管品",
+  "median": 16400,
   "siteCount": 2,
-  "itemCount": 5
+  "itemCount": 3
  },
  "history": [
   {
@@ -855,6 +841,20 @@
     "yahoo_shopping": 29900,
     "mercari": 15000,
     "yahoo_auction": 15000
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "newMin": 29650,
+   "newMedian": 47793,
+   "usedMin": 15000,
+   "usedMedian": 16400,
+   "sites": {
+    "yodobashi": 29650,
+    "rakuten": 29900,
+    "yahoo_shopping": 29900,
+    "yahoo_auction": 15000,
+    "mercari": 15800
    }
   }
  ]
