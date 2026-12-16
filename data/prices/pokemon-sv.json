@@ -1,8 +1,8 @@
 {
  "slug": "pokemon-sv",
  "term": "ポケモン スカーレット・バイオレット",
- "date": "2026-12-16",
- "capturedAt": "2026-12-15T20:10:06.919Z",
+ "date": "2026-12-17",
+ "capturedAt": "2026-12-16T20:10:07.144Z",
  "sites": [
   {
    "site": "yodobashi",
@@ -83,30 +83,48 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 3,
-   "min": 7998,
-   "median": 10998,
-   "max": 13500,
+   "count": 6,
+   "min": 3700,
+   "median": 9498,
+   "max": 14600,
    "items": [
+    {
+     "title": "Nintendo Switch ポケットモンスター スカーレット・バイオレット 追加コンテンツ ゼロの秘宝 ダウンロード版",
+     "price": 3700,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z748786604",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "①Switch ジョイコン ポケモンSV 左右LR ポケットモンスター スカーレット・バイオレットエディション 赤 紫",
+     "price": 6666,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/f1256502319",
+     "shop": "",
+     "used": true
+    },
     {
      "title": "ポケットモンスター バイオレット スカーレット Switch",
      "price": 7998,
      "url": "https://auctions.yahoo.co.jp/jp/auction/l1253765610",
      "shop": "",
      "used": true
-    },
+    }
+   ]
+  },
+  {
+   "site": "mercari",
+   "label": "メルカリ",
+   "used": true,
+   "count": 1,
+   "min": 15000,
+   "median": 15000,
+   "max": 15000,
+   "items": [
     {
-     "title": "ポケットモンスター バイオレット スカーレットSwitch 各イラストとスカーレットのトレイ",
-     "price": 10998,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/s1255971823",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "中古 Nintendo Switch ポケットモンスター バイオレット + ゼロの秘宝 スカーレット",
-     "price": 13500,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z746933956",
-     "shop": "",
+     "title": "Nintendo Switch ポケットモンスター スカーレット・バイオレット",
+     "price": 15000,
+     "url": "https://jp.mercari.com/item/m45593502287",
+     "shop": "メルカリ",
      "used": true
     }
    ]
@@ -122,13 +140,13 @@
   "itemCount": 8
  },
  "usedSummary": {
-  "min": 7998,
+  "min": 3700,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "ポケットモンスター バイオレット スカーレット Switch",
-  "median": 10998,
-  "siteCount": 1,
-  "itemCount": 3
+  "minTitle": "Nintendo Switch ポケットモンスター スカーレット・バイオレット 追加コンテンツ ゼロの秘宝 ダウンロード版",
+  "median": 12249,
+  "siteCount": 2,
+  "itemCount": 7
  },
  "history": [
   {
@@ -832,6 +850,20 @@
     "rakuten": 3500,
     "yahoo_shopping": 6052,
     "yahoo_auction": 7998
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "newMin": 3460,
+   "newMedian": 5980,
+   "usedMin": 3700,
+   "usedMedian": 12249,
+   "sites": {
+    "yodobashi": 3460,
+    "rakuten": 3500,
+    "yahoo_shopping": 6052,
+    "yahoo_auction": 3700,
+    "mercari": 15000
    }
   }
  ]

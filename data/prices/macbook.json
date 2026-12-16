@@ -1,25 +1,18 @@
 {
  "slug": "macbook",
  "term": "MacBook",
- "date": "2026-12-16",
- "capturedAt": "2026-12-15T20:10:06.919Z",
+ "date": "2026-12-17",
+ "capturedAt": "2026-12-16T20:10:07.144Z",
  "sites": [
   {
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 10,
+   "count": 12,
    "min": 51980,
-   "median": 122790,
-   "max": 189500,
+   "median": 122405,
+   "max": 219800,
    "items": [
-    {
-     "title": "マックブック 中古 Apple MacBook/Air/Pro11〜15インチ Intel Core i5/i7/m3/m5/m7(第4〜7世代)メモリ8/16GB SSD128/256GB シルバ/グレー WIFI/Bluetooth/カ",
-     "price": 26800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-m%2F202107071348.html",
-     "shop": "パソコン専門店PC-M",
-     "used": true
-    },
     {
      "title": "Apple MacBook Air 13インチ CTO (M1・2020) ゴールド Apple M1(CPU:8C/GPU:7C)/8G/512G 保証期間１ヶ月",
      "price": 51980,
@@ -33,6 +26,13 @@
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjanpara%2F216065462-64.html",
      "shop": "じゃんぱら Yahoo!店",
      "used": false
+    },
+    {
+     "title": "MacBook Neo 256GB SSD 8GB メモリ Apple A18 Proチップ MHFA4J/A 13インチ 6コア シルバー Liquid Retina ディスプレイ 新品 13型 MHFA4JA アップル",
+     "price": 118556,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftry3%2F4549995664591.html",
+     "shop": "トライスリー",
+     "used": false
     }
    ]
   },
@@ -40,9 +40,9 @@
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 11,
+   "count": 12,
    "min": 106500,
-   "median": 126780,
+   "median": 139399,
    "max": 339800,
    "items": [
     {
@@ -101,56 +101,24 @@
    ]
   },
   {
-   "site": "yahoo_auction",
-   "label": "Yahoo!オークション",
-   "used": true,
-   "count": 13,
-   "min": 25500,
-   "median": 82500,
-   "max": 116600,
-   "items": [
-    {
-     "title": "美品MacBook Pro 15 インチ2016 i7 16GB SSD 1TB(箱無し)",
-     "price": 25500,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/o1256298812",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "Apple MacBook Pro 14インチ M3/16GB/512GB/14.2Retina/macOS1* ★1円開始★",
-     "price": 25850,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/q1256326436",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "Apple MacBook Pro M1 Max 64GB 2TB Z15H0013CJ/A A2442 保存箱付き ノートパソコン 初期化済み",
-     "price": 72600,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/d1256372317",
-     "shop": "",
-     "used": true
-    }
-   ]
-  },
-  {
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
    "count": 16,
-   "min": 28000,
-   "median": 50400,
-   "max": 160000,
+   "min": 27900,
+   "median": 76000,
+   "max": 221000,
    "items": [
     {
      "title": "ほぼ未使用 MacBook Air 2018ゴールド128GB メモリ16GB",
-     "price": 28000,
+     "price": 27900,
      "url": "https://jp.mercari.com/item/m47364864912",
      "shop": "メルカリ",
      "used": true
     },
     {
      "title": "MacBook Air 2018 i5 16GB SSD512GB",
-     "price": 29800,
+     "price": 28500,
      "url": "https://jp.mercari.com/item/m46531294239",
      "shop": "メルカリ",
      "used": true
@@ -163,6 +131,38 @@
      "used": true
     }
    ]
+  },
+  {
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
+   "used": true,
+   "count": 14,
+   "min": 28270,
+   "median": 95700,
+   "max": 159500,
+   "items": [
+    {
+     "title": "Apple MacBook Pro 14インチ M2 Pro/16GB/512GB/14.2Retina/macOS1* ★1円開始★",
+     "price": 28270,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/b1256455919",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "Apple MacBook Pro 14インチ M2 Pro/16GB/512GB/14.2Retina/macOS1* ★1円開始★",
+     "price": 28358,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/t1256452844",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "♪ Apple MacBook Air A3240 13インチ アップル マックブックエア マックブック パソコン 通電確認/初期化済み 現状写真参照",
+     "price": 30500,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/l1255721660",
+     "shop": "",
+     "used": true
+    }
+   ]
   }
  ],
  "newSummary": {
@@ -170,18 +170,18 @@
   "minSite": "yahoo_shopping",
   "minLabel": "Yahoo!ショッピング",
   "minTitle": "Apple MacBook Air 13インチ CTO (M1・2020) ゴールド Apple M1(CPU:8C/GPU:7C)/8G/512G 保証期間１ヶ月",
-  "median": 126780,
+  "median": 139399,
   "siteCount": 3,
-  "itemCount": 38
+  "itemCount": 41
  },
  "usedSummary": {
-  "min": 25500,
-  "minSite": "yahoo_auction",
-  "minLabel": "Yahoo!オークション",
-  "minTitle": "美品MacBook Pro 15 インチ2016 i7 16GB SSD 1TB(箱無し)",
-  "median": 66450,
+  "min": 27900,
+  "minSite": "mercari",
+  "minLabel": "メルカリ",
+  "minTitle": "ほぼ未使用 MacBook Air 2018ゴールド128GB メモリ16GB",
+  "median": 110750,
   "siteCount": 4,
-  "itemCount": 37
+  "itemCount": 38
  },
  "history": [
   {
@@ -908,6 +908,20 @@
     "yodobashi": 119800,
     "yahoo_auction": 25500,
     "mercari": 28000
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "newMin": 51980,
+   "newMedian": 139399,
+   "usedMin": 27900,
+   "usedMedian": 110750,
+   "sites": {
+    "yahoo_shopping": 51980,
+    "rakuten": 106500,
+    "yodobashi": 119800,
+    "mercari": 27900,
+    "yahoo_auction": 28270
    }
   }
  ]
