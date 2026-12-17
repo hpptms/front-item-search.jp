@@ -1,8 +1,8 @@
 {
  "slug": "comic-set",
  "term": "コミック 全巻セット",
- "date": "2026-12-17",
- "capturedAt": "2026-12-16T20:10:07.144Z",
+ "date": "2026-12-18",
+ "capturedAt": "2026-12-17T20:10:06.983Z",
  "sites": [
   {
    "site": "yahoo_shopping",
@@ -10,7 +10,7 @@
    "used": false,
    "count": 20,
    "min": 5456,
-   "median": 16707,
+   "median": 15477,
    "max": 41225,
    "items": [
     {
@@ -21,16 +21,16 @@
      "used": false
     },
     {
-     "title": "1月上旬より発送予定 / 新品 / ちいかわ なんか小さくてかわいいやつ (1-9巻 最新刊) 全巻セット / 入荷予約",
-     "price": 12595,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm2560436932.html",
-     "shop": "漫画全巻ドットコム Yahoo!ショッピング店",
+     "title": "ホタルの嫁入り コミック 1-13巻セット 小学館",
+     "price": 10076,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fogaki-kobe%2Fz784098548484.html",
+     "shop": "大垣書店Yahoo!店",
      "used": false
     },
     {
-     "title": "新品 / 特典あり / 薬屋のひとりごと (1-17巻 最新刊)[コミッパ2026冬クリアカード8種付] 全巻セット",
-     "price": 13090,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm5757449845a.html",
+     "title": "新品 / [ホタ嫁]ホタルの嫁入り (全14冊) 全巻セット",
+     "price": 10846,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm5890407412.html",
      "shop": "漫画全巻ドットコム Yahoo!ショッピング店",
      "used": false
     }
@@ -42,8 +42,8 @@
    "used": false,
    "count": 6,
    "min": 5550,
-   "median": 17944,
-   "max": 43868,
+   "median": 13385,
+   "max": 21912,
    "items": [
     {
      "title": "封神演義 ＜1〜23巻完結＞ 藤崎竜",
@@ -53,17 +53,17 @@
      "used": false
     },
     {
-     "title": "MAJOR（メジャー） ＜1〜78巻完結＞ 満田拓也",
-     "price": 10000,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomicset%2F10000532%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcomicset%2Fi%2F10000532%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "title": "バガボンド ＜1〜37巻＞ 井上 雄彦",
+     "price": 6250,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomicset%2F10000341%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcomicset%2Fi%2F10000341%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "もったいない本舗 楽天市場店",
      "used": false
     },
     {
-     "title": "ブラック・ジャック（新書版） 全25巻セット （少年チャンピオンコミックス） [ 手塚治虫 ]",
-     "price": 16769,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F11688158%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F15876144%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "楽天ブックス",
+     "title": "MAJOR（メジャー） ＜1〜78巻完結＞ 満田拓也",
+     "price": 10000,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomicset%2F10000532%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcomicset%2Fi%2F10000532%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "もったいない本舗 楽天市場店",
      "used": false
     }
    ]
@@ -108,10 +108,10 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 9,
+   "count": 15,
    "min": 2000,
    "median": 3300,
-   "max": 5220,
+   "max": 5500,
    "items": [
     {
      "title": "唇役主丞 乾いて候 全巻セット 小池一夫 小島剛夕 送料無料",
@@ -121,16 +121,16 @@
      "used": true
     },
     {
-     "title": "◆即決◆風魔の小次郎 全6巻完結セット 集英社文庫 車田正美 全巻セット",
-     "price": 2000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/h1254785805",
+     "title": "状態良♪ 「セトウツミ」 １～８巻（完結） 此元和津也 全巻セット 送料全国一律700円 当日発送も！ ＠7990",
+     "price": 2200,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/h1254475997",
      "shop": "",
      "used": true
     },
     {
-     "title": "マンガ全巻セット｜在庫処分｜復刻版 機動戦士ガンダムIII｜計5点｜富野喜幸 安彦良和｜アニメKC 講談社",
+     "title": "かぐや様は告らせたい 1巻～28巻+1冊 赤坂アカ -送料無料 コミックセット-",
      "price": 2200,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/v1256400537",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/u1255861436",
      "shop": "",
      "used": true
     }
@@ -140,29 +140,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 8,
-   "min": 3000,
-   "median": 4000,
-   "max": 12300,
+   "count": 14,
+   "min": 2140,
+   "median": 4200,
+   "max": 21400,
    "items": [
     {
-     "title": "クローズ 全巻セット 箱付き",
-     "price": 3000,
-     "url": "https://jp.mercari.com/item/m65696647316",
+     "title": "圧勝 全巻完結セット 13巻セット 漫画 小虎 小学館",
+     "price": 2140,
+     "url": "https://jp.mercari.com/item/m54505005276",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "沼すぎてもはや恋 1〜10巻 全巻セット",
-     "price": 3499,
-     "url": "https://jp.mercari.com/item/m57809210518",
+     "title": "刃牙 全巻セット 1〜31巻 完結 板垣恵介",
+     "price": 2300,
+     "url": "https://jp.mercari.com/item/m62924817569",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "マギ 全巻セット",
-     "price": 3500,
-     "url": "https://jp.mercari.com/item/m18661585850",
+     "title": "ヒナまつり 全19巻 大武 政夫",
+     "price": 2500,
+     "url": "https://jp.mercari.com/item/m94175372120",
      "shop": "メルカリ",
      "used": true
     }
@@ -174,7 +174,7 @@
   "minSite": "yahoo_shopping",
   "minLabel": "Yahoo!ショッピング",
   "minTitle": "[12月下旬より発送予定]新品 / [惚れ魔女]どうも、好きな人に惚れ薬を依頼された魔女です。 (1-6巻 最新刊) 全巻セット[入荷予約]",
-  "median": 19422,
+  "median": 18189,
   "siteCount": 4,
   "itemCount": 28
  },
@@ -183,9 +183,9 @@
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
   "minTitle": "唇役主丞 乾いて候 全巻セット 小池一夫 小島剛夕 送料無料",
-  "median": 3650,
+  "median": 3750,
   "siteCount": 2,
-  "itemCount": 17
+  "itemCount": 29
  },
  "history": [
   {
@@ -940,6 +940,21 @@
     "yodobashi": 24948,
     "yahoo_auction": 2000,
     "mercari": 3000
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "newMin": 5456,
+   "newMedian": 18189,
+   "usedMin": 2000,
+   "usedMedian": 3750,
+   "sites": {
+    "yahoo_shopping": 5456,
+    "rakuten": 5550,
+    "biccamera": 20900,
+    "yodobashi": 24948,
+    "yahoo_auction": 2000,
+    "mercari": 2140
    }
   }
  ]

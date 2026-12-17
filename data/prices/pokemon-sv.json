@@ -1,8 +1,8 @@
 {
  "slug": "pokemon-sv",
  "term": "ポケモン スカーレット・バイオレット",
- "date": "2026-12-17",
- "capturedAt": "2026-12-16T20:10:07.144Z",
+ "date": "2026-12-18",
+ "capturedAt": "2026-12-17T20:10:06.983Z",
  "sites": [
   {
    "site": "yodobashi",
@@ -85,13 +85,20 @@
    "used": true,
    "count": 6,
    "min": 3700,
-   "median": 9498,
+   "median": 7332,
    "max": 14600,
    "items": [
     {
-     "title": "Nintendo Switch ポケットモンスター スカーレット・バイオレット 追加コンテンツ ゼロの秘宝 ダウンロード版",
+     "title": "Nintendo Switch ポケットモンスター スカーレット バイオレット ゼロの秘宝 追加コンテンツ ダウンロード版",
      "price": 3700,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z748786604",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z749945184",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "多機能マクロコントローラー マイコン ポケットモンスター スカーレット バイオレット ポケモンSV",
+     "price": 4480,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z750206926",
      "shop": "",
      "used": true
     },
@@ -100,31 +107,6 @@
      "price": 6666,
      "url": "https://auctions.yahoo.co.jp/jp/auction/f1256502319",
      "shop": "",
-     "used": true
-    },
-    {
-     "title": "ポケットモンスター バイオレット スカーレット Switch",
-     "price": 7998,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/l1253765610",
-     "shop": "",
-     "used": true
-    }
-   ]
-  },
-  {
-   "site": "mercari",
-   "label": "メルカリ",
-   "used": true,
-   "count": 1,
-   "min": 15000,
-   "median": 15000,
-   "max": 15000,
-   "items": [
-    {
-     "title": "Nintendo Switch ポケットモンスター スカーレット・バイオレット",
-     "price": 15000,
-     "url": "https://jp.mercari.com/item/m45593502287",
-     "shop": "メルカリ",
      "used": true
     }
    ]
@@ -143,10 +125,10 @@
   "min": 3700,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "Nintendo Switch ポケットモンスター スカーレット・バイオレット 追加コンテンツ ゼロの秘宝 ダウンロード版",
-  "median": 12249,
-  "siteCount": 2,
-  "itemCount": 7
+  "minTitle": "Nintendo Switch ポケットモンスター スカーレット バイオレット ゼロの秘宝 追加コンテンツ ダウンロード版",
+  "median": 7332,
+  "siteCount": 1,
+  "itemCount": 6
  },
  "history": [
   {
@@ -864,6 +846,19 @@
     "yahoo_shopping": 6052,
     "yahoo_auction": 3700,
     "mercari": 15000
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "newMin": 3460,
+   "newMedian": 5980,
+   "usedMin": 3700,
+   "usedMedian": 7332,
+   "sites": {
+    "yodobashi": 3460,
+    "rakuten": 3500,
+    "yahoo_shopping": 6052,
+    "yahoo_auction": 3700
    }
   }
  ]

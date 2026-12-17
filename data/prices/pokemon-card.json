@@ -1,23 +1,23 @@
 {
  "slug": "pokemon-card",
  "term": "ポケモンカード",
- "date": "2026-12-17",
- "capturedAt": "2026-12-16T20:10:07.144Z",
+ "date": "2026-12-18",
+ "capturedAt": "2026-12-17T20:10:06.983Z",
  "sites": [
   {
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 18,
-   "min": 5480,
-   "median": 9080,
+   "count": 16,
+   "min": 7499,
+   "median": 9280,
    "max": 24998,
    "items": [
     {
-     "title": "レビューでポケカパックプレゼント！ ばら売り 10パック ポケモンカードゲーム MEGA 拡張パック 30th CELEBRATION BOX 30周年 セレブレーション BOX ボックス",
-     "price": 5480,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffree-world%2Fcardpack-p-051-10.html",
-     "shop": "カウカウSTORE",
+     "title": "要注意事項確認!! シュリンク付 ポケモンカードゲーム MEGA 拡張パック ハドウシーカー BOX",
+     "price": 7499,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmkrj%2F4521329462448.html",
+     "shop": "mkrj ヤフーショッピング店",
      "used": false
     },
     {
@@ -29,9 +29,9 @@
     },
     {
      "title": "ポケモンカードゲーム MEGA 拡張パック ハドウシーカー BOX※シュリンク付き",
-     "price": 7949,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flive2%2F4521329462448.html",
-     "shop": "らいぶshop2号店",
+     "price": 7934,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flight-hikari%2F4521329462448.html",
+     "shop": "らいぶshop",
      "used": false
     }
    ]
@@ -60,10 +60,10 @@
      "used": false
     },
     {
-     "title": "ポケモンカードゲーム ワイルドフォース BOX スカーレット＆バイオレット 拡張パック 新品未開封",
-     "price": 14280,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyum-yum%2F4521329394831%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyum-yum%2Fi%2F10001162%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "イーバリュー楽天市場店",
+     "title": "ポケモンカードゲーム スカーレット＆バイオレット 拡張パック 変幻の仮面 BOX シュリンク付き 未開封",
+     "price": 15800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdiamondstore%2F4521329362526%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdiamondstore%2Fi%2F10001223%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "Lychees(ライチス)",
      "used": false
     }
    ]
@@ -72,29 +72,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 15,
-   "min": 4000,
-   "median": 7090,
-   "max": 15299,
+   "count": 19,
+   "min": 4600,
+   "median": 7900,
+   "max": 21999,
    "items": [
     {
-     "title": "ポケモンカードゲーム 拡張パック ムニキスゼロ BOX",
-     "price": 4000,
-     "url": "https://jp.mercari.com/item/m79990163340",
+     "title": "ポケモンカードゲーム 拡張パック アビスアイ 未開封BOX",
+     "price": 4600,
+     "url": "https://jp.mercari.com/item/m35551508618",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "ポケモンカードゲーム 拡張パック ハドウシーカー 未開封BOX",
-     "price": 4000,
-     "url": "https://jp.mercari.com/item/m27977481097",
+     "title": "ポケモンカードゲーム 強化拡張パック 白熱のアルカナ 未開封BOXシュリンク付き",
+     "price": 5200,
+     "url": "https://jp.mercari.com/item/m90927367771",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "ポケモンカードゲーム 拡張パック アビスアイ BOX",
-     "price": 4900,
-     "url": "https://jp.mercari.com/item/m42512710998",
+     "title": "ポケモンカード ストームエメラルダ M6 30パック 1BOX",
+     "price": 5700,
+     "url": "https://jp.mercari.com/item/m16945636315",
      "shop": "メルカリ",
      "used": true
     }
@@ -105,28 +105,28 @@
    "label": "Yahoo!オークション",
    "used": true,
    "count": 17,
-   "min": 5000,
-   "median": 14999,
-   "max": 22000,
+   "min": 5760,
+   "median": 14700,
+   "max": 18000,
    "items": [
     {
-     "title": "ポケモンカードゲーム MEGA 拡張パック ストームエメラルダ 1BOX分 30パック",
-     "price": 5000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/x1255648958",
+     "title": "ポケモンカードゲーム MEGA 拡張パック ハドウシーカー 1BOX シュリンク付き 納品書付 ポケセン産③",
+     "price": 5760,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/b1256370871",
      "shop": "",
      "used": true
     },
     {
-     "title": "ポケモンカードゲーム 拡張パック ハドウシーカー 未開封BOX 納品書付き",
-     "price": 5250,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/f1256478832",
+     "title": "ポケモンカードゲーム MEGA 拡張パック ハドウシーカー 1BOX シュリンク付き 納品書付 ポケセン産 ②",
+     "price": 5760,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/k1256381203",
      "shop": "",
      "used": true
     },
     {
-     "title": "ポケモンカードゲーム ポケカ ハドウシーカー 1BOX ペリペリなし MEGA 拡張パック",
-     "price": 5400,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/v1256501435",
+     "title": "ポケモンカードゲーム MEGA 拡張パック ハドウシーカー 1BOX",
+     "price": 5980,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/b1256145072",
      "shop": "",
      "used": true
     }
@@ -134,22 +134,22 @@
   }
  ],
  "newSummary": {
-  "min": 5480,
+  "min": 7499,
   "minSite": "yahoo_shopping",
   "minLabel": "Yahoo!ショッピング",
-  "minTitle": "レビューでポケカパックプレゼント！ ばら売り 10パック ポケモンカードゲーム MEGA 拡張パック 30th CELEBRATION BOX 30周年 セレブレーション BOX ボックス",
-  "median": 16540,
-  "siteCount": 2,
-  "itemCount": 34
- },
- "usedSummary": {
-  "min": 4000,
-  "minSite": "mercari",
-  "minLabel": "メルカリ",
-  "minTitle": "ポケモンカードゲーム 拡張パック ムニキスゼロ BOX",
-  "median": 11045,
+  "minTitle": "要注意事項確認!! シュリンク付 ポケモンカードゲーム MEGA 拡張パック ハドウシーカー BOX",
+  "median": 16640,
   "siteCount": 2,
   "itemCount": 32
+ },
+ "usedSummary": {
+  "min": 4600,
+  "minSite": "mercari",
+  "minLabel": "メルカリ",
+  "minTitle": "ポケモンカードゲーム 拡張パック アビスアイ 未開封BOX",
+  "median": 11300,
+  "siteCount": 2,
+  "itemCount": 36
  },
  "history": [
   {
@@ -823,6 +823,19 @@
     "rakuten": 8800,
     "mercari": 4000,
     "yahoo_auction": 5000
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "newMin": 7499,
+   "newMedian": 16640,
+   "usedMin": 4600,
+   "usedMedian": 11300,
+   "sites": {
+    "yahoo_shopping": 7499,
+    "rakuten": 8800,
+    "mercari": 4600,
+    "yahoo_auction": 5760
    }
   }
  ]

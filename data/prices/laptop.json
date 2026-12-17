@@ -1,16 +1,16 @@
 {
  "slug": "laptop",
  "term": "ノートパソコン",
- "date": "2026-12-17",
- "capturedAt": "2026-12-16T20:10:07.144Z",
+ "date": "2026-12-18",
+ "capturedAt": "2026-12-17T20:10:06.983Z",
  "sites": [
   {
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 9,
+   "count": 8,
    "min": 42980,
-   "median": 131780,
+   "median": 125790,
    "max": 142780,
    "items": [
     {
@@ -41,17 +41,10 @@
    "label": "楽天市場",
    "used": false,
    "count": 10,
-   "min": 50980,
-   "median": 129900,
+   "min": 60680,
+   "median": 132300,
    "max": 249800,
    "items": [
-    {
-     "title": "ノートパソコン 15.6インチ Intel Celeron N5100搭載 Windows 11 フルHD 大画面 ノートPC パソコン 高性能 CPU メモリ SSD 在宅勤務 テレワーク ビジネス 学習用 初心者向け 家庭用 仕事用 動",
-     "price": 50980,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmerune88%2Fpc063%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmerune88%2Fi%2F10000526%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "MERUNE",
-     "used": false
-    },
     {
      "title": "2026年モデル ノートパソコン Windows11 第14世代 Intel Core i3/i5/i7 15.6型/16型/17型 メモリ16GB/32GB SSD最大1TB 日本語キーボード フルHD 高性能PC 在宅勤務 テレワーク ",
      "price": 60680,
@@ -65,6 +58,13 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Feightworld%2Fpasokon-t12%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Feightworld%2Fi%2F10000074%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "E-World パソコン専門店",
      "used": false
+    },
+    {
+     "title": "ノートパソコン パソコン Windows11 搭載 office付き 15.6インチ 15.6型 ワイド液晶 フルHD Intel Core i5 8250U メモリ 8GB 16GB 新品SSD 128GB 256GB 512GB 1TB",
+     "price": 72800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frevia-select%2Fnotebookpc-d508a%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frevia-select%2Fi%2F10000102%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "REVi パソコン専門店",
+     "used": false
     }
    ]
   },
@@ -72,9 +72,9 @@
    "site": "yodobashi",
    "label": "ヨドバシ.com",
    "used": false,
-   "count": 20,
+   "count": 19,
    "min": 66970,
-   "median": 163480,
+   "median": 150920,
    "max": 686800,
    "items": [
     {
@@ -85,9 +85,9 @@
      "used": false
     },
     {
-     "title": "ノートパソコン/IdeaPad Slim3i Gen11/16型/Core 3-304/メモリ 8GB/SSD 256GB/Windows 11 Home/Microsoft 365 試用版/ルナグレー 83RS003EJP",
-     "price": 126280,
-     "url": "https://www.yodobashi.com/product/100000001009950761/",
+     "title": "ミニノートパソコン/TENKU MOBILE S10 Plus/10.51型/Intel N150/メモリ 16GB/SSD 1TB/Windows 11Home TENKU-MOBILE-S10PLUS",
+     "price": 92800,
+     "url": "https://www.yodobashi.com/product/100000001009006331/",
      "shop": "",
      "used": false
     },
@@ -104,10 +104,10 @@
    "site": "joshin",
    "label": "ジョーシン",
    "used": false,
-   "count": 6,
+   "count": 5,
    "min": 66970,
-   "median": 134800,
-   "max": 189980,
+   "median": 129800,
+   "max": 155334,
    "items": [
     {
      "title": "Lenovo｜レノボ 10.95型 2in1 ノートパソコン Lenovo Chromebook Duet Gen9 ルナグレー （MediaTek Kompanio 838/ メモリ 4GB/ ストレージ 128GB eMMC） 83HH",
@@ -136,9 +136,9 @@
    "site": "biccamera",
    "label": "ビックカメラ",
    "used": false,
-   "count": 8,
+   "count": 7,
    "min": 81180,
-   "median": 202690,
+   "median": 209800,
    "max": 229800,
    "items": [
     {
@@ -197,32 +197,50 @@
    ]
   },
   {
+   "site": "sofmap",
+   "label": "ソフマップ",
+   "used": false,
+   "count": 1,
+   "min": 269800,
+   "median": 269800,
+   "max": 269800,
+   "items": [
+    {
+     "title": "dynabook(ダイナブック) ノートパソコン dynabook G7 ネビュラブラック P1G7APEB P1G7APEB",
+     "price": 269800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F4571588186005%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13167272%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "ソフマップ楽天市場店",
+     "used": false
+    }
+   ]
+  },
+  {
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
    "count": 8,
-   "min": 20000,
-   "median": 31245,
+   "min": 20800,
+   "median": 32495,
    "max": 39999,
    "items": [
     {
-     "title": "NEC LaVie ノートパソコン Core i7 Windows11",
-     "price": 20000,
-     "url": "https://jp.mercari.com/item/m50791470950",
+     "title": "dynabook S73 第11世代 Core i5-1135G7★SSD256GB＆メモリ8GB Windows11 pro ノートパソコン Office2024付",
+     "price": 20800,
+     "url": "https://jp.mercari.com/shops/product/2JZQYC6JPCUCronc5VXhUZ",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Dynabook G83シリーズ ノートパソコン/16GB.W11",
-     "price": 21000,
-     "url": "https://jp.mercari.com/item/m35604044949",
+     "title": "☆東芝 Dynabook VC72 ノートパソコン 第7世代 Core i5 メモリ8GB 高速SSD256GB Windows11 Pro Office 搭載 初期設定済",
+     "price": 20800,
+     "url": "https://jp.mercari.com/shops/product/2JSmCBHPpwpuH9x3ik2gc6",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Lenovo ノートパソコン",
-     "price": 29800,
-     "url": "https://jp.mercari.com/item/m68488442213",
+     "title": "i7✨ノートパソコンPCオフィス付きメモリ8GBSSDWindows11",
+     "price": 23800,
+     "url": "https://jp.mercari.com/item/m58083446297",
      "shop": "メルカリ",
      "used": true
     }
@@ -232,18 +250,11 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 2,
-   "min": 20000,
-   "median": 22500,
+   "count": 1,
+   "min": 25000,
+   "median": 25000,
    "max": 25000,
    "items": [
-    {
-     "title": "ゲーミングノートパソコン ブラック",
-     "price": 20000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z749212610",
-     "shop": "",
-     "used": true
-    },
     {
      "title": "dell inspiron 5575 ノートPC AMD Ryzen 7 2700Uノートパソコン中古 メモリ8GB NVMe SSD256GB デール 15.6 フル HD laptop",
      "price": 25000,
@@ -259,18 +270,18 @@
   "minSite": "yahoo_shopping",
   "minLabel": "Yahoo!ショッピング",
   "minTitle": "ノートパソコン ダイナブック dynabook G83/L 13世代Corei5 Corei3 メモリ16G 8G 256G 13.3FHD Wi-Fi6E office 東芝 爆買 2024年モデル",
-  "median": 149140,
-  "siteCount": 6,
-  "itemCount": 59
+  "median": 150920,
+  "siteCount": 7,
+  "itemCount": 56
  },
  "usedSummary": {
-  "min": 20000,
+  "min": 20800,
   "minSite": "mercari",
   "minLabel": "メルカリ",
-  "minTitle": "NEC LaVie ノートパソコン Core i7 Windows11",
-  "median": 31245,
+  "minTitle": "dynabook S73 第11世代 Core i5-1135G7★SSD256GB＆メモリ8GB Windows11 pro ノートパソコン Office2024付",
+  "median": 32495,
   "siteCount": 3,
-  "itemCount": 11
+  "itemCount": 10
  },
  "history": [
   {
@@ -1188,6 +1199,24 @@
     "edion": 134800,
     "mercari": 20000,
     "yahoo_auction": 20000
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "newMin": 42980,
+   "newMedian": 150920,
+   "usedMin": 20800,
+   "usedMedian": 32495,
+   "sites": {
+    "yahoo_shopping": 42980,
+    "rakuten": 60680,
+    "yodobashi": 66970,
+    "joshin": 66970,
+    "biccamera": 81180,
+    "edion": 134800,
+    "sofmap": 269800,
+    "mercari": 20800,
+    "yahoo_auction": 25000
    }
   }
  ]

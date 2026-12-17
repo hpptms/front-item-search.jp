@@ -1,8 +1,8 @@
 {
  "slug": "pixel",
  "term": "Google Pixel",
- "date": "2026-12-17",
- "capturedAt": "2026-12-16T20:10:07.144Z",
+ "date": "2026-12-18",
+ "capturedAt": "2026-12-17T20:10:06.983Z",
  "sites": [
   {
    "site": "yahoo_shopping",
@@ -10,8 +10,8 @@
    "used": false,
    "count": 13,
    "min": 28980,
-   "median": 58990,
-   "max": 83128,
+   "median": 64900,
+   "max": 84454,
    "items": [
     {
      "title": "Google pixel 7 128GB Obsidian",
@@ -43,7 +43,7 @@
    "count": 12,
    "min": 66799,
    "median": 81650,
-   "max": 123980,
+   "max": 112800,
    "items": [
     {
      "title": "最大3000円オフクーポン Google Pixel 7a 128GB 256GB スマホ スマートフォン 本体 SIMフリー docomo au softbank 美品 にこスマ認定整備済み品(リファービッシュ 整備済品) 白ロム",
@@ -72,29 +72,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 13,
-   "min": 15000,
-   "median": 25800,
+   "count": 8,
+   "min": 15800,
+   "median": 23850,
    "max": 89100,
    "items": [
     {
-     "title": "SoftBank Google Pixel 5 G5NZ6 Just Black 約6インチ SIMロック解除済 ネットワーク利用制限 ○ Googleフォト バックアップ用にも",
-     "price": 15000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/d1256512059",
+     "title": "Google Pixel 3 XL 64GB Not Pink",
+     "price": 15800,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z750118630",
      "shop": "",
      "used": true
     },
     {
-     "title": "Google Pixel 3a 64GB Android12 利用制限○",
-     "price": 17000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z749420554",
+     "title": "Google Pixel 6a Chalk 128GB 国内版SIMフリー GB17L",
+     "price": 17400,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z750148760",
      "shop": "",
      "used": true
     },
     {
-     "title": "★送料無料★au★Google Pixel 6★ホワイト★0094290000027★SYS★12/16",
-     "price": 18000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/k1256501505",
+     "title": "Google Pixel 6 128GB au SIMフリー 美品 動作確認済",
+     "price": 20685,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/x1256625602",
      "shop": "",
      "used": true
     }
@@ -104,29 +104,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 10,
-   "min": 18800,
+   "count": 16,
+   "min": 18000,
    "median": 27750,
-   "max": 58000,
+   "max": 74000,
    "items": [
     {
-     "title": "Google Pixel 6a chalk",
-     "price": 18800,
-     "url": "https://jp.mercari.com/item/m29624101827",
+     "title": "Google Pixel 7 本体",
+     "price": 18000,
+     "url": "https://jp.mercari.com/item/m65013493207",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "Google Pixel 7 Snow ホワイト 箱付き",
+     "price": 19800,
+     "url": "https://jp.mercari.com/item/m84719347769",
      "shop": "メルカリ",
      "used": true
     },
     {
      "title": "Google Pixel 6a 本体箱付き",
-     "price": 23500,
+     "price": 21500,
      "url": "https://jp.mercari.com/item/m29714329131",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "au版 Google Pixel 6a Sage 本体 極美品",
-     "price": 25000,
-     "url": "https://jp.mercari.com/item/m41654189446",
      "shop": "メルカリ",
      "used": true
     }
@@ -138,18 +138,18 @@
   "minSite": "yahoo_shopping",
   "minLabel": "Yahoo!ショッピング",
   "minTitle": "Google pixel 7 128GB Obsidian",
-  "median": 70320,
+  "median": 73275,
   "siteCount": 2,
   "itemCount": 25
  },
  "usedSummary": {
-  "min": 15000,
+  "min": 15800,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "SoftBank Google Pixel 5 G5NZ6 Just Black 約6インチ SIMロック解除済 ネットワーク利用制限 ○ Googleフォト バックアップ用にも",
-  "median": 31025,
+  "minTitle": "Google Pixel 3 XL 64GB Not Pink",
+  "median": 29525,
   "siteCount": 4,
-  "itemCount": 32
+  "itemCount": 33
  },
  "history": [
   {
@@ -822,6 +822,19 @@
     "rakuten": 66799,
     "yahoo_auction": 15000,
     "mercari": 18800
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "newMin": 28980,
+   "newMedian": 73275,
+   "usedMin": 15800,
+   "usedMedian": 29525,
+   "sites": {
+    "yahoo_shopping": 28980,
+    "rakuten": 66799,
+    "yahoo_auction": 15800,
+    "mercari": 18000
    }
   }
  ]

@@ -1,16 +1,16 @@
 {
  "slug": "gaming-monitor",
  "term": "ゲーミングモニター",
- "date": "2026-12-17",
- "capturedAt": "2026-12-16T20:10:07.144Z",
+ "date": "2026-12-18",
+ "capturedAt": "2026-12-17T20:10:06.983Z",
  "sites": [
   {
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 20,
+   "count": 19,
    "min": 10980,
-   "median": 20390,
+   "median": 19800,
    "max": 64800,
    "items": [
     {
@@ -42,7 +42,7 @@
    "used": false,
    "count": 20,
    "min": 11999,
-   "median": 21980,
+   "median": 23436,
    "max": 220000,
    "items": [
     {
@@ -74,8 +74,8 @@
    "used": false,
    "count": 20,
    "min": 14300,
-   "median": 25800,
-   "max": 149800,
+   "median": 26210,
+   "max": 94740,
    "items": [
     {
      "title": "液晶モニター/ASUS Eye Care/24.5型/フルHD（1920×1080）/IPSパネル/ノングレア/120Hz/1ms（MPRT）/HDMI×1 VGA×1/スピーカー内蔵/国内正規品 VA259HGA",
@@ -107,7 +107,7 @@
    "count": 20,
    "min": 16445,
    "median": 36850,
-   "max": 124892,
+   "max": 139800,
    "items": [
     {
      "title": "AOC｜エーオーシー ゲーミングモニター ブラック & レッド 24G11ZE/11 [23.8型 /フルHD(1920×1080) /ワイド /240Hz]",
@@ -232,15 +232,15 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 12,
-   "min": 8000,
-   "median": 9590,
-   "max": 15800,
+   "count": 8,
+   "min": 8200,
+   "median": 9490,
+   "max": 15000,
    "items": [
     {
-     "title": "KTC H24B9S 23.8インチ FHD IPS 144Hz ゲーミングモニター ++928046",
-     "price": 8000,
-     "url": "https://jp.mercari.com/shops/product/2Jau4FpGvsZHQHF8MSxZPC",
+     "title": "acer 180Hz 湾曲モニター",
+     "price": 8200,
+     "url": "https://jp.mercari.com/item/m57107616751",
      "shop": "メルカリ",
      "used": true
     },
@@ -252,9 +252,9 @@
      "used": true
     },
     {
-     "title": "Pixio ゲーミングモニター 23.8インチ 200Hz",
+     "title": "acer ゲーミングモニター 本体",
      "price": 8500,
-     "url": "https://jp.mercari.com/item/m73158764534",
+     "url": "https://jp.mercari.com/item/m34247455093",
      "shop": "メルカリ",
      "used": true
     }
@@ -264,29 +264,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 12,
-   "min": 8500,
-   "median": 14300,
-   "max": 38000,
+   "count": 13,
+   "min": 9250,
+   "median": 12900,
+   "max": 20000,
    "items": [
     {
-     "title": "訳あり品 Acer ゲーミングモニター Nitro 24.5インチ XF252QXbmiiprzx 0.3ms(GTG) 240Hz 4515777597760-2210441",
-     "price": 8500,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/s1256507498",
+     "title": "IODATA 27インチ ゲーミングモニター GigaCrysta EX-LDGCU271DB-B",
+     "price": 9250,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/j1256053105",
      "shop": "",
      "used": true
     },
     {
-     "title": "PixioPX279Rapid 27インチ 240Hz ゲーミングモニター",
-     "price": 9500,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z748999468",
+     "title": "I-O DATA アイ・オー・データ EX-GD252UHW ゲーミングモニター PC周辺機器 未使用 未開封 B11935590",
+     "price": 9339,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/w1254831562",
      "shop": "",
      "used": true
     },
     {
-     "title": "極美品・動作保証品 IODATA ゲーミングモニター 23.8インチ GigaCrysta 180Hz ADSパネル(HDMI×2/DisplayPort/VESA対応) EX-GD241JD/212368",
-     "price": 11000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/n1256240700",
+     "title": "Acer ゲーミングモニター Nitro 24.5インチ XF252QXbmiiprzx 0.3ms(GTG) 240Hz 4515777597760-2210432",
+     "price": 10000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/d1256504688",
      "shop": "",
      "used": true
     }
@@ -300,16 +300,16 @@
   "minTitle": "モニター 23.8インチ 144Hz FHD IPS フリッカーレス MAXZEN pcモニター ゲーミングモニター 23.8型 フルHD ノングレア HDMI MJM24IC01",
   "median": 35860,
   "siteCount": 7,
-  "itemCount": 126
+  "itemCount": 125
  },
  "usedSummary": {
-  "min": 8000,
+  "min": 8200,
   "minSite": "mercari",
   "minLabel": "メルカリ",
-  "minTitle": "KTC H24B9S 23.8インチ FHD IPS 144Hz ゲーミングモニター ++928046",
-  "median": 11945,
+  "minTitle": "acer 180Hz 湾曲モニター",
+  "median": 11195,
   "siteCount": 2,
-  "itemCount": 24
+  "itemCount": 21
  },
  "history": [
   {
@@ -1243,6 +1243,24 @@
     "edion": 31801,
     "mercari": 8000,
     "yahoo_auction": 8500
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "newMin": 10980,
+   "newMedian": 35860,
+   "usedMin": 8200,
+   "usedMedian": 11195,
+   "sites": {
+    "yahoo_shopping": 10980,
+    "rakuten": 11999,
+    "yodobashi": 14300,
+    "biccamera": 16445,
+    "sofmap": 16760,
+    "joshin": 18867,
+    "edion": 31801,
+    "mercari": 8200,
+    "yahoo_auction": 9250
    }
   }
  ]
