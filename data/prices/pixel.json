@@ -1,17 +1,17 @@
 {
  "slug": "pixel",
  "term": "Google Pixel",
- "date": "2026-12-18",
- "capturedAt": "2026-12-17T20:10:06.983Z",
+ "date": "2026-12-19",
+ "capturedAt": "2026-12-18T20:10:06.872Z",
  "sites": [
   {
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 13,
+   "count": 12,
    "min": 28980,
-   "median": 64900,
-   "max": 84454,
+   "median": 82890,
+   "max": 124800,
    "items": [
     {
      "title": "Google pixel 7 128GB Obsidian",
@@ -41,9 +41,9 @@
    "label": "楽天市場",
    "used": false,
    "count": 12,
-   "min": 66799,
-   "median": 81650,
-   "max": 112800,
+   "min": 76980,
+   "median": 81900,
+   "max": 123980,
    "items": [
     {
      "title": "最大3000円オフクーポン Google Pixel 7a 128GB 256GB スマホ スマートフォン 本体 SIMフリー docomo au softbank 美品 にこスマ認定整備済み品(リファービッシュ 整備済品) 白ロム",
@@ -72,29 +72,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 8,
-   "min": 15800,
-   "median": 23850,
-   "max": 89100,
+   "count": 7,
+   "min": 16500,
+   "median": 23650,
+   "max": 37440,
    "items": [
     {
-     "title": "Google Pixel 3 XL 64GB Not Pink",
-     "price": 15800,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z750118630",
+     "title": "★ 完動品 docomo Google Pixel 8 ローズ 128GB 1円 ! 1スタ !",
+     "price": 16500,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/q1256203760",
      "shop": "",
      "used": true
     },
     {
-     "title": "Google Pixel 6a Chalk 128GB 国内版SIMフリー GB17L",
-     "price": 17400,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z750148760",
+     "title": "Google Pixel8a 画面割れ ジャンク品",
+     "price": 22000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/s1254375361",
      "shop": "",
      "used": true
     },
     {
-     "title": "Google Pixel 6 128GB au SIMフリー 美品 動作確認済",
-     "price": 20685,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/x1256625602",
+     "title": "Google Pixel 8a Bay ■SIMフリー★Joshin3179",
+     "price": 23100,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/l1256059266",
      "shop": "",
      "used": true
     }
@@ -104,18 +104,11 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 16,
-   "min": 18000,
-   "median": 27750,
+   "count": 13,
+   "min": 19800,
+   "median": 42000,
    "max": 74000,
    "items": [
-    {
-     "title": "Google Pixel 7 本体",
-     "price": 18000,
-     "url": "https://jp.mercari.com/item/m65013493207",
-     "shop": "メルカリ",
-     "used": true
-    },
     {
      "title": "Google Pixel 7 Snow ホワイト 箱付き",
      "price": 19800,
@@ -125,8 +118,15 @@
     },
     {
      "title": "Google Pixel 6a 本体箱付き",
-     "price": 21500,
+     "price": 23500,
      "url": "https://jp.mercari.com/item/m29714329131",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "Google Pixel8a （白）SIMフリー 画面割れあり 美品",
+     "price": 24980,
+     "url": "https://jp.mercari.com/item/m31082882647",
      "shop": "メルカリ",
      "used": true
     }
@@ -138,18 +138,18 @@
   "minSite": "yahoo_shopping",
   "minLabel": "Yahoo!ショッピング",
   "minTitle": "Google pixel 7 128GB Obsidian",
-  "median": 73275,
+  "median": 82395,
   "siteCount": 2,
-  "itemCount": 25
+  "itemCount": 24
  },
  "usedSummary": {
-  "min": 15800,
+  "min": 16500,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "Google Pixel 3 XL 64GB Not Pink",
-  "median": 29525,
+  "minTitle": "★ 完動品 docomo Google Pixel 8 ローズ 128GB 1円 ! 1スタ !",
+  "median": 35800,
   "siteCount": 4,
-  "itemCount": 33
+  "itemCount": 30
  },
  "history": [
   {
@@ -835,6 +835,19 @@
     "rakuten": 66799,
     "yahoo_auction": 15800,
     "mercari": 18000
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "newMin": 28980,
+   "newMedian": 82395,
+   "usedMin": 16500,
+   "usedMedian": 35800,
+   "sites": {
+    "yahoo_shopping": 28980,
+    "rakuten": 76980,
+    "yahoo_auction": 16500,
+    "mercari": 19800
    }
   }
  ]

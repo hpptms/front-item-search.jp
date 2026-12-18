@@ -1,8 +1,8 @@
 {
  "slug": "pokemon-sv",
  "term": "ポケモン スカーレット・バイオレット",
- "date": "2026-12-18",
- "capturedAt": "2026-12-17T20:10:06.983Z",
+ "date": "2026-12-19",
+ "capturedAt": "2026-12-18T20:10:06.872Z",
  "sites": [
   {
    "site": "yodobashi",
@@ -83,22 +83,15 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 6,
+   "count": 5,
    "min": 3700,
-   "median": 7332,
+   "median": 7998,
    "max": 14600,
    "items": [
     {
-     "title": "Nintendo Switch ポケットモンスター スカーレット バイオレット ゼロの秘宝 追加コンテンツ ダウンロード版",
+     "title": "Nintendo Switch ポケットモンスター スカーレット・バイオレット ゼロの秘宝 追加コンテンツ ダウンロード版",
      "price": 3700,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z749945184",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "多機能マクロコントローラー マイコン ポケットモンスター スカーレット バイオレット ポケモンSV",
-     "price": 4480,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z750206926",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z750703420",
      "shop": "",
      "used": true
     },
@@ -106,6 +99,13 @@
      "title": "①Switch ジョイコン ポケモンSV 左右LR ポケットモンスター スカーレット・バイオレットエディション 赤 紫",
      "price": 6666,
      "url": "https://auctions.yahoo.co.jp/jp/auction/f1256502319",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "ポケットモンスター バイオレット スカーレット Switch",
+     "price": 7998,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/l1253765610",
      "shop": "",
      "used": true
     }
@@ -125,10 +125,10 @@
   "min": 3700,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "Nintendo Switch ポケットモンスター スカーレット バイオレット ゼロの秘宝 追加コンテンツ ダウンロード版",
-  "median": 7332,
+  "minTitle": "Nintendo Switch ポケットモンスター スカーレット・バイオレット ゼロの秘宝 追加コンテンツ ダウンロード版",
+  "median": 7998,
   "siteCount": 1,
-  "itemCount": 6
+  "itemCount": 5
  },
  "history": [
   {
@@ -854,6 +854,19 @@
    "newMedian": 5980,
    "usedMin": 3700,
    "usedMedian": 7332,
+   "sites": {
+    "yodobashi": 3460,
+    "rakuten": 3500,
+    "yahoo_shopping": 6052,
+    "yahoo_auction": 3700
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "newMin": 3460,
+   "newMedian": 5980,
+   "usedMin": 3700,
+   "usedMedian": 7998,
    "sites": {
     "yodobashi": 3460,
     "rakuten": 3500,
