@@ -1,8 +1,8 @@
 {
  "slug": "laptop",
  "term": "ノートパソコン",
- "date": "2026-12-19",
- "capturedAt": "2026-12-18T20:10:06.872Z",
+ "date": "2026-12-20",
+ "capturedAt": "2026-12-19T20:10:07.403Z",
  "sites": [
   {
    "site": "rakuten",
@@ -11,7 +11,7 @@
    "count": 9,
    "min": 39800,
    "median": 72800,
-   "max": 249800,
+   "max": 159900,
    "items": [
     {
      "title": "Windows11 ノートパソコン office付き 15.6インチワイド液晶 フルHD Intel Pentium GOLD 6500Y メモリ12GB 新品SSD256GB USB3.0 HDMI 日本語配列キーボード",
@@ -21,17 +21,17 @@
      "used": false
     },
     {
+     "title": "12月20日限定10倍＆抽選で10000P！2026年最新モデルPASOECO PR1595 15.6インチ 第13世代Intel N95 FHD1920*1080IPS液晶 最大メモリ16GB SSD1TB Office付きパソコンMic",
+     "price": 49800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpc-eco2000%2Flaptop-new-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpc-eco2000%2Fi%2F10000585%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "パソコン専門店pc-eco",
+     "used": false
+    },
+    {
      "title": "2026年モデル ノートパソコン Windows11 第14世代 Intel Core i3/i5/i7 15.6型/16型/17型 メモリ16GB/32GB SSD最大1TB 日本語キーボード フルHD 高性能PC 在宅勤務 テレワーク ",
      "price": 60680,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyorozuyasan-reiwa%2Fyypc09%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyorozuyasan-reiwa%2Fi%2F10000009%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "コバヤシ 楽天市場店",
-     "used": false
-    },
-    {
-     "title": "ノートパソコン 15.6型 パソコン office付き Windows11 15.6インチ インテル コア ワイド液晶 フルHD Intel Core i3-6100U｜i5-6200U ｜i7-6500U メモリ8~32GB 新品SSD ",
-     "price": 65800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Feightworld%2Fpasokon-t12%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Feightworld%2Fi%2F10000074%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "E-World パソコン専門店",
      "used": false
     }
    ]
@@ -40,9 +40,9 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 7,
+   "count": 8,
    "min": 42980,
-   "median": 119800,
+   "median": 129850,
    "max": 153780,
    "items": [
     {
@@ -72,22 +72,22 @@
    "site": "yodobashi",
    "label": "ヨドバシ.com",
    "used": false,
-   "count": 20,
-   "min": 62640,
-   "median": 169800,
-   "max": 415910,
+   "count": 19,
+   "min": 66970,
+   "median": 157980,
+   "max": 686800,
    "items": [
-    {
-     "title": "Chromebook CX14/14.0型 /インテル N50/メモリ 8GB /eMMC 64GB/ChromeOS/ピュアグレー CX1405CTA-S60592",
-     "price": 62640,
-     "url": "https://www.yodobashi.com/product/100000001009439094/",
-     "shop": "",
-     "used": false
-    },
     {
      "title": "Chromebook DuetGen9/10.95型/Kompanio 838/メモリ 4GB/eMMC 128GB/ChromeOS/ルナグレー 83HH000UJP",
      "price": 66970,
      "url": "https://www.yodobashi.com/product/100000001008776714/",
+     "shop": "",
+     "used": false
+    },
+    {
+     "title": "ミニノートパソコン/TENKU MOBILE S10 Plus/10.51型/Intel N150/メモリ 16GB/SSD 1TB/Windows 11Home TENKU-MOBILE-S10PLUS",
+     "price": 92800,
+     "url": "https://www.yodobashi.com/product/100000001009006331/",
      "shop": "",
      "used": false
     },
@@ -104,10 +104,10 @@
    "site": "joshin",
    "label": "ジョーシン",
    "used": false,
-   "count": 6,
+   "count": 5,
    "min": 66970,
-   "median": 128040,
-   "max": 155334,
+   "median": 126280,
+   "max": 139800,
    "items": [
     {
      "title": "Lenovo｜レノボ 10.95型 2in1 ノートパソコン Lenovo Chromebook Duet Gen9 ルナグレー （MediaTek Kompanio 838/ メモリ 4GB/ ストレージ 128GB eMMC） 83HH",
@@ -168,9 +168,9 @@
    "site": "edion",
    "label": "エディオン",
    "used": false,
-   "count": 5,
+   "count": 6,
    "min": 190728,
-   "median": 207893,
+   "median": 208402,
    "max": 259800,
    "items": [
     {
@@ -200,22 +200,22 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 5,
+   "count": 7,
    "min": 20000,
-   "median": 26000,
-   "max": 54450,
+   "median": 28622,
+   "max": 55000,
    "items": [
     {
-     "title": "★オススメ美品高性能i7-7世代!SSD240GB+メモリ8GB★NEC NS600/H★Windows11 Intel Core i7 7500U Bluetooth DVDスーパーマルチ WEBカメラ",
+     "title": "ESBOOK ノートパソコン (Windows 11 Pro搭載) 14インチ",
      "price": 20000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/j1256505943",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/l1256879223",
      "shop": "",
      "used": true
     },
     {
-     "title": "dell inspiron 5575 ノートPC AMD Ryzen 7 2700Uノートパソコン中古 メモリ8GB NVMe SSD256GB デール 15.6 フル HD laptop",
-     "price": 25000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/s1254905944",
+     "title": "☆送料無料☆美品/第8世代i3/SSD256GB/メモリ8GB/Webカメラ/MicrosoftOffice/Win11/スピード出荷/即使用可ノートPC(E6382)",
+     "price": 23000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/v1256498877",
      "shop": "",
      "used": true
     },
@@ -232,29 +232,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 7,
-   "min": 23800,
-   "median": 35000,
-   "max": 53300,
+   "count": 10,
+   "min": 20800,
+   "median": 31150,
+   "max": 39999,
    "items": [
     {
-     "title": "i5 第11世代 NEC ノートパソコンWindows11",
+     "title": "東芝 Dynabook VC72 ノートパソコン 第7世代 Core i5 メモリ8GB 高速SSD256GB Windows11 Pro Office 搭載 初期設定済",
+     "price": 20800,
+     "url": "https://jp.mercari.com/shops/product/2JSmCBHPpwpuH9x3ik2gc6",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "限定１台レアピンクノートパソコン❤️新品SSD ブルーレイ オフィス Win11",
+     "price": 22800,
+     "url": "https://jp.mercari.com/item/m24032228817",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "爆速i7✨ノートパソコンPC Windows11オフィス付きメモリ8GBSSD",
      "price": 23800,
-     "url": "https://jp.mercari.com/item/m83542652097",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "爆速i7✨Windows11ノートパソコンPCSSDオフィス付きメモリ16GB",
-     "price": 29800,
-     "url": "https://jp.mercari.com/item/m58307039942",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "✨Core i7✨SSD✨メモリ16G タッチパネル ノートパソコン オフィス付",
-     "price": 31000,
-     "url": "https://jp.mercari.com/item/m11146851300",
+     "url": "https://jp.mercari.com/item/m83650154420",
      "shop": "メルカリ",
      "used": true
     }
@@ -266,7 +266,7 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "Windows11 ノートパソコン office付き 15.6インチワイド液晶 フルHD Intel Pentium GOLD 6500Y メモリ12GB 新品SSD256GB USB3.0 HDMI 日本語配列キーボード",
-  "median": 148920,
+  "median": 143915,
   "siteCount": 6,
   "itemCount": 54
  },
@@ -274,10 +274,10 @@
   "min": 20000,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "★オススメ美品高性能i7-7世代!SSD240GB+メモリ8GB★NEC NS600/H★Windows11 Intel Core i7 7500U Bluetooth DVDスーパーマルチ WEBカメラ",
-  "median": 35000,
+  "minTitle": "ESBOOK ノートパソコン (Windows 11 Pro搭載) 14インチ",
+  "median": 31150,
   "siteCount": 3,
-  "itemCount": 13
+  "itemCount": 19
  },
  "history": [
   {
@@ -1230,6 +1230,23 @@
     "edion": 190728,
     "yahoo_auction": 20000,
     "mercari": 23800
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "newMin": 39800,
+   "newMedian": 143915,
+   "usedMin": 20000,
+   "usedMedian": 31150,
+   "sites": {
+    "rakuten": 39800,
+    "yahoo_shopping": 42980,
+    "yodobashi": 66970,
+    "joshin": 66970,
+    "biccamera": 81180,
+    "edion": 190728,
+    "yahoo_auction": 20000,
+    "mercari": 20800
    }
   }
  ]

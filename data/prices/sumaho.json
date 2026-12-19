@@ -1,16 +1,16 @@
 {
  "slug": "sumaho",
  "term": "スマホ",
- "date": "2026-12-19",
- "capturedAt": "2026-12-18T20:10:06.872Z",
+ "date": "2026-12-20",
+ "capturedAt": "2026-12-19T20:10:07.403Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 18,
+   "count": 17,
    "min": 19900,
-   "median": 37940,
+   "median": 26800,
    "max": 112800,
    "items": [
     {
@@ -40,9 +40,9 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 6,
+   "count": 5,
    "min": 20680,
-   "median": 25938,
+   "median": 24075,
    "max": 43000,
    "items": [
     {
@@ -101,6 +101,38 @@
    ]
   },
   {
+   "site": "biccamera",
+   "label": "ビックカメラ",
+   "used": false,
+   "count": 10,
+   "min": 57981,
+   "median": 80975,
+   "max": 163455,
+   "items": [
+    {
+     "title": "Xiaomi｜シャオミ REDMI（レッドミ） Note 15 Pro 5G Titanium Gray 8G+256G SIMフリースマートフォン Titanium Gray",
+     "price": 57981,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F6932554470050%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15335391%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "楽天ビック(ビックカメラ×楽天)",
+     "used": false
+    },
+    {
+     "title": "Xiaomi｜シャオミ REDMI（レッドミ） Note 15 Pro 5G Titanium Gray 8G+512G SIMフリースマートフォン Titanium Gray",
+     "price": 67980,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F6932554485146%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15335393%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "楽天ビック(ビックカメラ×楽天)",
+     "used": false
+    },
+    {
+     "title": "Xiaomi｜シャオミ REDMI（レッドミ） Note 15 Pro 5G Black 8G+512G SIMフリースマートフォン Black",
+     "price": 67980,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F6932554478490%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15335395%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "楽天ビック(ビックカメラ×楽天)",
+     "used": false
+    }
+   ]
+  },
+  {
    "site": "edion",
    "label": "エディオン",
    "used": false,
@@ -117,49 +149,17 @@
      "used": false
     },
     {
-     "title": "シャープ SIMフリースマホ[RAM6GB/ROM128GB] AQUOS sense9 シリーズ ホワイト SH-M29A-W [SHM29AW]",
-     "price": 59300,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4550556144315%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10873027%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "エディオン 楽天市場店",
-     "used": false
-    },
-    {
      "title": "シャープ SIMフリースマホ[RAM6GB/ROM128GB] AQUOS sense9 シリーズ ブラック SH-M29A-B [SHM29AB]",
      "price": 59300,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4550556144322%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10873025%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "エディオン 楽天市場店",
      "used": false
-    }
-   ]
-  },
-  {
-   "site": "biccamera",
-   "label": "ビックカメラ",
-   "used": false,
-   "count": 10,
-   "min": 67980,
-   "median": 81025,
-   "max": 163455,
-   "items": [
-    {
-     "title": "Xiaomi｜シャオミ REDMI（レッドミ） Note 15 Pro 5G Titanium Gray 8G+256G SIMフリースマートフォン Titanium Gray",
-     "price": 67980,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F6932554470050%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15335391%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "楽天ビック(ビックカメラ×楽天)",
-     "used": false
     },
     {
-     "title": "ZTE｜ゼットティーイー nubia nubia Flip 5G・防水・防塵・おサイフケータイ Snapdragon 7 mobile platform Gen 1 6.9型 メモリ/ストレージ：8GB/256GB nanoSIM/eSIM",
-     "price": 73790,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4571537802031%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F14692576%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "楽天ビック(ビックカメラ×楽天)",
-     "used": false
-    },
-    {
-     "title": "京セラ｜KYOCERA スマートフォン SIMフリーモデル 高耐久 DuraForce EX (CPU：MediatekDimensity700/メモリ4GB/その他・64GB/Android13/5.8型/SIMスロット：SIMフリー) ",
-     "price": 77880,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4960664052936%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15020654%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "楽天ビック(ビックカメラ×楽天)",
+     "title": "シャープ SIMフリースマホ[RAM6GB/ROM128GB] AQUOS sense9 シリーズ ホワイト SH-M29A-W [SHM29AW]",
+     "price": 59300,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4550556144315%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10873027%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "エディオン 楽天市場店",
      "used": false
     }
    ]
@@ -169,13 +169,13 @@
    "label": "ソフマップ",
    "used": false,
    "count": 2,
-   "min": 67980,
-   "median": 76390,
+   "min": 66330,
+   "median": 75565,
    "max": 84800,
    "items": [
     {
      "title": "XIAOMI REDMI（レッドミ） Note 15 Pro 5G Black 8G+256G SIMフリースマートフォン Black MZB0M1YJP",
-     "price": 67980,
+     "price": 66330,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F6932554471408%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13152727%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "ソフマップ楽天市場店",
      "used": false
@@ -211,29 +211,22 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 3,
+   "count": 2,
    "min": 10000,
-   "median": 36080,
-   "max": 54800,
+   "median": 16000,
+   "max": 22000,
    "items": [
     {
-     "title": "中古 xiaomi 11t pro セレスティアンブルー simフリー",
+     "title": "Motorola スマートフォン 本体 Android SIMフリー moto g64y 5G",
      "price": 10000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/b1256686460",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/f1256059313",
      "shop": "",
      "used": true
     },
     {
-     "title": "★ 美品 SH-M33 SHARP AQUOS sense10 シルバー 128GB 国内版SIMフリー 1円 ! 1スタ !",
-     "price": 36080,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/x1256479816",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "SHARP AQUOS sense10 SH-M33 128GB カーキグリーン 本体 SIMフリー 未使用 未開封 送料無料",
-     "price": 54800,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/h1256657481",
+     "title": "OPPO A5 5G 128GB SIMフリー スマートフォン 新品未使用",
+     "price": 22000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/h1256896739",
      "shop": "",
      "used": true
     }
@@ -243,29 +236,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 15,
-   "min": 11000,
-   "median": 32800,
-   "max": 59999,
+   "count": 13,
+   "min": 11600,
+   "median": 18888,
+   "max": 115000,
    "items": [
     {
-     "title": "Blackview WAVE 9C 本体未開封",
-     "price": 11000,
-     "url": "https://jp.mercari.com/item/m56092163536",
+     "title": "●傷多め●SIMフリー●iPhone13 ●128gb ●グリーン●匿名配送●",
+     "price": 11600,
+     "url": "https://jp.mercari.com/item/m79761961454",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "美品 iPhone7 32GB シルバー SIMフリー 本体",
-     "price": 12700,
-     "url": "https://jp.mercari.com/shops/product/2Jb6KL5fpweCj8Raxe52uq",
+     "title": "Apple iPhone12本体 SIMフリー 最終値下げ",
+     "price": 12000,
+     "url": "https://jp.mercari.com/item/m96597453252",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Apple iPhone 12 ホワイト 本体 256GB",
-     "price": 15500,
-     "url": "https://jp.mercari.com/item/m10543366252",
+     "title": "iPhone SE第3世代 SIMフリー 64GB ホワイト",
+     "price": 14000,
+     "url": "https://jp.mercari.com/item/m11074766290",
      "shop": "メルカリ",
      "used": true
     }
@@ -279,16 +272,16 @@
   "minTitle": "UMIDIGI スマホ 携帯電話 G100A/G9A 4+4GB RAM+64GB/128GB ROM 1TBまで拡張 120Hz画面リフレッシュレート Android 14 Go simフリー デュアルSIM 6.75インチ 13MP画素",
   "median": 66000,
   "siteCount": 7,
-  "itemCount": 67
+  "itemCount": 65
  },
  "usedSummary": {
   "min": 10000,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "中古 xiaomi 11t pro セレスティアンブルー simフリー",
-  "median": 32800,
+  "minTitle": "Motorola スマートフォン 本体 Android SIMフリー moto g64y 5G",
+  "median": 18888,
   "siteCount": 3,
-  "itemCount": 27
+  "itemCount": 25
  },
  "history": [
   {
@@ -1252,6 +1245,24 @@
     "joshin": 77880,
     "yahoo_auction": 10000,
     "mercari": 11000
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "newMin": 19900,
+   "newMedian": 66000,
+   "usedMin": 10000,
+   "usedMedian": 18888,
+   "sites": {
+    "rakuten": 19900,
+    "yahoo_shopping": 20680,
+    "yodobashi": 22800,
+    "biccamera": 57981,
+    "edion": 59300,
+    "sofmap": 66330,
+    "joshin": 77880,
+    "yahoo_auction": 10000,
+    "mercari": 11600
    }
   }
  ]

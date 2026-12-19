@@ -1,8 +1,8 @@
 {
  "slug": "mario-kart-8-deluxe",
  "term": "マリオカート8 デラックス",
- "date": "2026-12-19",
- "capturedAt": "2026-12-18T20:10:06.872Z",
+ "date": "2026-12-20",
+ "capturedAt": "2026-12-19T20:10:07.403Z",
  "sites": [
   {
    "site": "yahoo_shopping",
@@ -42,7 +42,7 @@
    "used": false,
    "count": 12,
    "min": 4980,
-   "median": 6184,
+   "median": 6134,
    "max": 9403,
    "items": [
     {
@@ -60,10 +60,10 @@
      "used": false
     },
     {
-     "title": "[ニンテンドースイッチ ソフト] マリオカート8 デラックス [HAC-P-AABPA]",
-     "price": 5900,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Foutletplaza%2F40000695049%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Foutletplaza%2Fi%2F11075667%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "Outlet Plaza",
+     "title": "新品未開封 任天堂 Nintendo Switch マリオカート8 デラックス 4902370536485",
+     "price": 5898,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdandystore%2F4902370536485%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdandystore%2Fi%2F10000958%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "Dandyストア",
      "used": false
     }
    ]
@@ -133,29 +133,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 13,
-   "min": 2880,
-   "median": 3630,
-   "max": 5450,
+   "count": 15,
+   "min": 2530,
+   "median": 3600,
+   "max": 3800,
    "items": [
     {
-     "title": "Nintendo Switch マリオカート8 デラックス ソフト",
-     "price": 2880,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/s1256570671",
+     "title": "Switch マリオカート8 デラックス ゲームソフト スイッチ 1A0025-205am/F8",
+     "price": 2530,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/l1256782708",
      "shop": "",
      "used": true
     },
     {
-     "title": "037 Mgs0138 中古 Switch ソフト マリオカート8 デラックス ①",
-     "price": 3050,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/w1256083040",
+     "title": "f001 B Switch マリオカート8 デラックス HAC-P-AABPA 任天堂",
+     "price": 2640,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/o1256601502",
      "shop": "",
      "used": true
     },
     {
-     "title": "Nintendo Switch マリオカート8 デラックス ソフト",
-     "price": 3200,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/f1255975633",
+     "title": "美品 送料無料 マリオカート8 デラックス [通常版]",
+     "price": 2700,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/p1256236058",
      "shop": "",
      "used": true
     }
@@ -165,29 +165,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 14,
-   "min": 3664,
+   "count": 13,
+   "min": 3800,
    "median": 4000,
-   "max": 5900,
+   "max": 5800,
    "items": [
     {
-     "title": "ニンテンドースイッチソフト マリオカート8 デラックス",
-     "price": 3664,
-     "url": "https://jp.mercari.com/shops/product/2JYU7xvjubfzrrWom64EVh",
+     "title": "Nintendo Switch マリオカート8 デラックス",
+     "price": 3800,
+     "url": "https://jp.mercari.com/item/m81739722850",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Nintendo Switch マリオカート8 デラックス",
-     "price": 3699,
-     "url": "https://jp.mercari.com/item/m85316522978",
+     "title": "Switchソフト マリオカート8",
+     "price": 3899,
+     "url": "https://jp.mercari.com/item/m63953222460",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Nintendo Switch マリオカート8 デラックス",
-     "price": 3700,
-     "url": "https://jp.mercari.com/item/m81578004719",
+     "title": "Nintendo Switch マリオカート8 デラックス ソフト",
+     "price": 3950,
+     "url": "https://jp.mercari.com/item/m70139260255",
      "shop": "メルカリ",
      "used": true
     }
@@ -199,18 +199,18 @@
   "minSite": "yahoo_shopping",
   "minLabel": "Yahoo!ショッピング",
   "minTitle": "Nintendo マリオカート8 デラックス 保証期間１週間",
-  "median": 6170,
+  "median": 6134,
   "siteCount": 5,
   "itemCount": 25
  },
  "usedSummary": {
-  "min": 2880,
+  "min": 2530,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "Nintendo Switch マリオカート8 デラックス ソフト",
+  "minTitle": "Switch マリオカート8 デラックス ゲームソフト スイッチ 1A0025-205am/F8",
   "median": 4000,
   "siteCount": 3,
-  "itemCount": 29
+  "itemCount": 30
  },
  "history": [
   {
@@ -1110,6 +1110,22 @@
     "biccamera": 6240,
     "yahoo_auction": 2880,
     "mercari": 3664
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "newMin": 4400,
+   "newMedian": 6134,
+   "usedMin": 2530,
+   "usedMedian": 4000,
+   "sites": {
+    "yahoo_shopping": 4400,
+    "rakuten": 4980,
+    "edion": 5890,
+    "yodobashi": 6040,
+    "biccamera": 6240,
+    "yahoo_auction": 2530,
+    "mercari": 3800
    }
   }
  ]
