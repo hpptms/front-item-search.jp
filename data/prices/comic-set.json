@@ -1,17 +1,17 @@
 {
  "slug": "comic-set",
  "term": "コミック 全巻セット",
- "date": "2026-12-20",
- "capturedAt": "2026-12-19T20:10:07.403Z",
+ "date": "2026-12-21",
+ "capturedAt": "2026-12-20T20:10:07.607Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 6,
+   "count": 3,
    "min": 4799,
-   "median": 7987,
-   "max": 23007,
+   "median": 6250,
+   "max": 24158,
    "items": [
     {
      "title": "あひるの空 コミック 1-50巻セット（コミック） 全巻セット",
@@ -21,17 +21,17 @@
      "used": false
     },
     {
-     "title": "封神演義 ＜1〜23巻完結＞ 藤崎竜",
-     "price": 5500,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomicset%2F10000309%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcomicset%2Fi%2F10000309%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "もったいない本舗 楽天市場店",
-     "used": false
-    },
-    {
      "title": "バガボンド ＜1〜37巻＞ 井上 雄彦",
      "price": 6250,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomicset%2F10000341%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcomicset%2Fi%2F10000341%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "もったいない本舗 楽天市場店",
+     "used": false
+    },
+    {
+     "title": "パーソン・オブ・インタレスト ＜シーズン1-5＞ DVD全巻セット [ ジム・カヴィーゼル ]",
+     "price": 24158,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F15644504%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F19333790%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "楽天ブックス",
      "used": false
     }
    ]
@@ -60,9 +60,9 @@
      "used": false
     },
     {
-     "title": "[12月下旬より発送予定]新品 / 特典あり / 薬屋のひとりごと (1-17巻 最新刊)[コミッパ2026冬クリアカード8種付] 全巻セット[入荷予約]",
-     "price": 13090,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm5757449845a.html",
+     "title": "1月上旬より発送予定 / 新品 / ちいかわ なんか小さくてかわいいやつ (1-9巻 最新刊) 全巻セット / 入荷予約",
+     "price": 12595,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm2560436932.html",
      "shop": "漫画全巻ドットコム Yahoo!ショッピング店",
      "used": false
     }
@@ -105,65 +105,65 @@
    ]
   },
   {
-   "site": "mercari",
-   "label": "メルカリ",
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
    "used": true,
-   "count": 9,
+   "count": 12,
    "min": 2000,
-   "median": 3888,
-   "max": 14000,
+   "median": 3475,
+   "max": 16500,
    "items": [
     {
-     "title": "ようこそ！FACT(東京S区第二支部)へ 1〜4巻セット 魚豊",
+     "title": "ウイングマン D・N・A Is 電影少女 桂正和 漫画",
      "price": 2000,
-     "url": "https://jp.mercari.com/item/m31894836157",
-     "shop": "メルカリ",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/e1256963294",
+     "shop": "",
      "used": true
     },
     {
-     "title": "RAVE レイブ 全巻セット 初版多数 おまけ付き",
-     "price": 2500,
-     "url": "https://jp.mercari.com/item/m39371742071",
-     "shop": "メルカリ",
+     "title": "メドゥーサ 全12巻完結セット かわぐちかいじ 小学館 ビッグコミックス",
+     "price": 2000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/k1256882106",
+     "shop": "",
      "used": true
     },
     {
-     "title": "東京喰種 全巻セット 1〜14巻 まとめ売り",
-     "price": 2670,
-     "url": "https://jp.mercari.com/item/m20396442665",
-     "shop": "メルカリ",
+     "title": "全巻セット GANTZ",
+     "price": 2060,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/f1256980429",
+     "shop": "",
      "used": true
     }
    ]
   },
   {
-   "site": "yahoo_auction",
-   "label": "Yahoo!オークション",
+   "site": "mercari",
+   "label": "メルカリ",
    "used": true,
-   "count": 12,
-   "min": 2200,
-   "median": 2585,
-   "max": 3410,
+   "count": 8,
+   "min": 3400,
+   "median": 4700,
+   "max": 17999,
    "items": [
     {
-     "title": "地獄楽 1巻～13巻+1冊 賀來ゆうじ -送料無料 コミックセット-",
-     "price": 2200,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/m1256496265",
-     "shop": "",
+     "title": "黒子のバスケ 全巻セット 1-30巻+関連本3巻+扉絵切抜",
+     "price": 3400,
+     "url": "https://jp.mercari.com/item/m73899968908",
+     "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "17巻レンタル本 ワカコ酒 1巻～27巻 新久千映 -送料無料 コミックセット-",
-     "price": 2200,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/w1255857573",
-     "shop": "",
+     "title": "雷雷雷 全巻セット",
+     "price": 3480,
+     "url": "https://jp.mercari.com/item/m12774713000",
+     "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "GS美神 極楽大作戦!! 1巻～39巻 椎名高志 -送料無料 コミックセット-",
-     "price": 2200,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/l1255867754",
-     "shop": "",
+     "title": "マギ 全巻セット",
+     "price": 3500,
+     "url": "https://jp.mercari.com/item/m18661585850",
+     "shop": "メルカリ",
      "used": true
     }
    ]
@@ -176,16 +176,16 @@
   "minTitle": "あひるの空 コミック 1-50巻セット（コミック） 全巻セット",
   "median": 18804,
   "siteCount": 4,
-  "itemCount": 28
+  "itemCount": 25
  },
  "usedSummary": {
   "min": 2000,
-  "minSite": "mercari",
-  "minLabel": "メルカリ",
-  "minTitle": "ようこそ！FACT(東京S区第二支部)へ 1〜4巻セット 魚豊",
-  "median": 3237,
+  "minSite": "yahoo_auction",
+  "minLabel": "Yahoo!オークション",
+  "minTitle": "ウイングマン D・N・A Is 電影少女 桂正和 漫画",
+  "median": 4088,
   "siteCount": 2,
-  "itemCount": 21
+  "itemCount": 20
  },
  "history": [
   {
@@ -985,6 +985,21 @@
     "yodobashi": 24948,
     "mercari": 2000,
     "yahoo_auction": 2200
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "newMin": 4799,
+   "newMedian": 18804,
+   "usedMin": 2000,
+   "usedMedian": 4088,
+   "sites": {
+    "rakuten": 4799,
+    "yahoo_shopping": 11154,
+    "biccamera": 20900,
+    "yodobashi": 24948,
+    "yahoo_auction": 2000,
+    "mercari": 3400
    }
   }
  ]

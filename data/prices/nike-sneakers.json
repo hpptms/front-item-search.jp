@@ -1,16 +1,16 @@
 {
  "slug": "nike-sneakers",
  "term": "スニーカー ナイキ",
- "date": "2026-12-20",
- "capturedAt": "2026-12-19T20:10:07.403Z",
+ "date": "2026-12-21",
+ "capturedAt": "2026-12-20T20:10:07.607Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 19,
+   "count": 20,
    "min": 3290,
-   "median": 6490,
+   "median": 6740,
    "max": 16390,
    "items": [
     {
@@ -28,10 +28,10 @@
      "used": false
     },
     {
-     "title": "12/20 限定★抽選で最大100％Pバック ナイキ レボリューション 8 イージーオン HQ2414-001 メンズ スニーカー : ブラック×ホワイト メンズシューズ ハンズフリー NIKE HQ2414 001",
-     "price": 4230,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falpen%2F4051567515%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Falpen%2Fi%2F10500890%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "アルペン楽天市場店",
+     "title": "NIKE スニーカー ナイキ メンズ デファイ HM9594 002 Nike Run Defy",
+     "price": 4400,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftry%2F4-nc-m-hm9594-002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftry%2Fi%2F10036071%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "つるや",
      "used": false
     }
    ]
@@ -42,8 +42,8 @@
    "used": false,
    "count": 20,
    "min": 4290,
-   "median": 7557,
-   "max": 19404,
+   "median": 8075,
+   "max": 20900,
    "items": [
     {
      "title": "ナイキ nike スニーカー 子供靴 NIKE ナイキ COURT BOROUGH LOW BBALL TD べビースニーカー 子供靴 キッズシューズ(コートボローLOWBBALLTD) IR5461-100 …",
@@ -104,11 +104,18 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 19,
+   "count": 17,
    "min": 3000,
-   "median": 5000,
+   "median": 6500,
    "max": 15000,
    "items": [
+    {
+     "title": "ナイキ スニーカー27.0センチ",
+     "price": 3000,
+     "url": "https://jp.mercari.com/item/m81269645298",
+     "shop": "メルカリ",
+     "used": true
+    },
     {
      "title": "NIKE DUNK LOW ナイキ ダンク ロー ピンク×ホワイト スニーカー",
      "price": 3000,
@@ -122,13 +129,6 @@
      "url": "https://jp.mercari.com/item/m98444160469",
      "shop": "メルカリ",
      "used": true
-    },
-    {
-     "title": "ナイキ スニーカー エアマックス ブラック 25cm",
-     "price": 3500,
-     "url": "https://jp.mercari.com/item/m67817045778",
-     "shop": "メルカリ",
-     "used": true
     }
    ]
   },
@@ -137,28 +137,28 @@
    "label": "Yahoo!オークション",
    "used": true,
    "count": 16,
-   "min": 3400,
-   "median": 5500,
-   "max": 14850,
+   "min": 3000,
+   "median": 4840,
+   "max": 25600,
    "items": [
     {
-     "title": "極美品 NIKE ナイキ CHUCK POSITE チャックポジット Purple Haze 684758-501",
-     "price": 3400,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/q1255581784",
+     "title": "NIKE ナイキ ZOOM ズーム ランニングシューズ ブラック メンズ",
+     "price": 3000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/r1256987415",
      "shop": "",
      "used": true
     },
     {
-     "title": "NIKE ナイキ CHARGE SUEDE チャージ スエード スニーカー 26cm",
-     "price": 3800,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/v1255129682",
+     "title": "1円スタート NIKE ナイキ スニーカー SB バータブレイ 28cm VERTEBRAE グレー×黒 シューズ メンズ 未使用品",
+     "price": 3410,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/g1256447964",
      "shop": "",
      "used": true
     },
     {
-     "title": "スニーカー3足セット 新品リーバイス、ＧＵ 美品ナイキ NIKE Levi's ジーユー",
-     "price": 3980,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/u1256860152",
+     "title": "5M5716 NIKE ナイキ AIRJORDAN1 MID エアジョーダン スニーカー レディース規格 US11.5/28.5cm メンズ 27.5cm相当 ユニバーシティブルー",
+     "price": 3725,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/r1255966527",
      "shop": "",
      "used": true
     }
@@ -170,18 +170,18 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "ナイキ（NIKE）（キッズ）ジュニア スポーツシューズ スニーカー コスミック ランナー GS HM4402-001",
-  "median": 7557,
+  "median": 8075,
   "siteCount": 3,
-  "itemCount": 46
+  "itemCount": 47
  },
  "usedSummary": {
   "min": 3000,
   "minSite": "mercari",
   "minLabel": "メルカリ",
-  "minTitle": "NIKE DUNK LOW ナイキ ダンク ロー ピンク×ホワイト スニーカー",
-  "median": 5250,
+  "minTitle": "ナイキ スニーカー27.0センチ",
+  "median": 5670,
   "siteCount": 2,
-  "itemCount": 35
+  "itemCount": 33
  },
  "history": [
   {
@@ -949,6 +949,20 @@
     "joshin": 5980,
     "mercari": 3000,
     "yahoo_auction": 3400
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "newMin": 3290,
+   "newMedian": 8075,
+   "usedMin": 3000,
+   "usedMedian": 5670,
+   "sites": {
+    "rakuten": 3290,
+    "yahoo_shopping": 4290,
+    "joshin": 5980,
+    "mercari": 3000,
+    "yahoo_auction": 3000
    }
   }
  ]

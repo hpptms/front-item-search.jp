@@ -1,16 +1,16 @@
 {
  "slug": "dyson-cleaner",
  "term": "ダイソン 掃除機",
- "date": "2026-12-20",
- "capturedAt": "2026-12-19T20:10:07.403Z",
+ "date": "2026-12-21",
+ "capturedAt": "2026-12-20T20:10:07.607Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 10,
+   "count": 9,
    "min": 26932,
-   "median": 35825,
+   "median": 34650,
    "max": 69900,
    "items": [
     {
@@ -40,9 +40,9 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 17,
+   "count": 16,
    "min": 27900,
-   "median": 44900,
+   "median": 46540,
    "max": 80780,
    "items": [
     {
@@ -60,9 +60,9 @@
      "used": false
     },
     {
-     "title": "掃除機 ハンディクリーナー ダイソン Dyson V8 Focus Clean コードレス掃除機 サイクロン式掃除機 HH15",
-     "price": 30963,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdyson%2F447815-01.html",
+     "title": "掃除機 コードレス掃除機 ダイソン Dyson V8 Slim Fluffy ダイソン掃除機 dyson SV25SLM 軽量モデル",
+     "price": 33880,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdyson%2F631031-01.html",
      "shop": "Dyson公式Yahoo!ショッピング店",
      "used": false
     }
@@ -73,13 +73,13 @@
    "label": "ヨドバシ.com",
    "used": false,
    "count": 14,
-   "min": 33880,
+   "min": 29650,
    "median": 58800,
    "max": 135600,
    "items": [
     {
      "title": "掃除機 コードレススティッククリーナー Dyson V8 Slim Fluffy（ダイソンV8 スリムフラフィ） サイクロン式 2.15kg SV25 SLM",
-     "price": 33880,
+     "price": 29650,
      "url": "https://www.yodobashi.com/product/100000001010108865/",
      "shop": "",
      "used": false
@@ -101,18 +101,50 @@
    ]
   },
   {
+   "site": "mercari",
+   "label": "メルカリ",
+   "used": true,
+   "count": 3,
+   "min": 19800,
+   "median": 25000,
+   "max": 33980,
+   "items": [
+    {
+     "title": "Dyson digital slim SV18 スティッククリーナー",
+     "price": 19800,
+     "url": "https://jp.mercari.com/item/m17177345342",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "新品未開封！Dyson v8 fluffy スティッククリーナー 本体 sv25",
+     "price": 25000,
+     "url": "https://jp.mercari.com/item/m82464645248",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "新品・未開封 最軽量 ダイソン pencilvac fluffy SV50 FF",
+     "price": 33980,
+     "url": "https://jp.mercari.com/item/m58236615476",
+     "shop": "メルカリ",
+     "used": true
+    }
+   ]
+  },
+  {
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
    "count": 2,
-   "min": 16000,
-   "median": 19000,
+   "min": 20900,
+   "median": 21450,
    "max": 22000,
    "items": [
     {
-     "title": "簡易清掃済み 美品 2025年製 ダイソン マイクロ オリジン SV33 FF OR Dyson Micro Origin 掃除機 コードレス掃除機",
-     "price": 16000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/p1255130490",
+     "title": "Dyson ダイソン コードレスクリーナー V12 Detect Slim Fluffy SV46 FF2 ※箱ダメージ有 12238597 1222",
+     "price": 20900,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/j1256889503",
      "shop": "",
      "used": true
     },
@@ -124,24 +156,6 @@
      "used": true
     }
    ]
-  },
-  {
-   "site": "mercari",
-   "label": "メルカリ",
-   "used": true,
-   "count": 1,
-   "min": 33980,
-   "median": 33980,
-   "max": 33980,
-   "items": [
-    {
-     "title": "新品・未開封 最軽量 ダイソン pencilvac fluffy SV50 FF",
-     "price": 33980,
-     "url": "https://jp.mercari.com/item/m58236615476",
-     "shop": "メルカリ",
-     "used": true
-    }
-   ]
   }
  ],
  "newSummary": {
@@ -149,18 +163,18 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "ダイソン Dyson V8 Slim Fluffy 掃除機 コードレス掃除機 dyson SV25SLM ダイソン公式 新品 ダイソン掃除機 スティック掃除機 コードレス サイクロン ハンディクリーナー ハンディ掃除機 掃除機ダイソン",
-  "median": 44900,
+  "median": 46540,
   "siteCount": 3,
-  "itemCount": 41
+  "itemCount": 39
  },
  "usedSummary": {
-  "min": 16000,
-  "minSite": "yahoo_auction",
-  "minLabel": "Yahoo!オークション",
-  "minTitle": "簡易清掃済み 美品 2025年製 ダイソン マイクロ オリジン SV33 FF OR Dyson Micro Origin 掃除機 コードレス掃除機",
-  "median": 26490,
+  "min": 19800,
+  "minSite": "mercari",
+  "minLabel": "メルカリ",
+  "minTitle": "Dyson digital slim SV18 スティッククリーナー",
+  "median": 23225,
   "siteCount": 2,
-  "itemCount": 3
+  "itemCount": 5
  },
  "history": [
   {
@@ -910,6 +924,20 @@
     "yodobashi": 33880,
     "yahoo_auction": 16000,
     "mercari": 33980
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "newMin": 26932,
+   "newMedian": 46540,
+   "usedMin": 19800,
+   "usedMedian": 23225,
+   "sites": {
+    "rakuten": 26932,
+    "yahoo_shopping": 27900,
+    "yodobashi": 29650,
+    "mercari": 19800,
+    "yahoo_auction": 20900
    }
   }
  ]

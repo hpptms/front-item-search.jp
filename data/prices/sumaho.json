@@ -1,49 +1,17 @@
 {
  "slug": "sumaho",
  "term": "スマホ",
- "date": "2026-12-20",
- "capturedAt": "2026-12-19T20:10:07.403Z",
+ "date": "2026-12-21",
+ "capturedAt": "2026-12-20T20:10:07.607Z",
  "sites": [
-  {
-   "site": "rakuten",
-   "label": "楽天市場",
-   "used": false,
-   "count": 17,
-   "min": 19900,
-   "median": 26800,
-   "max": 112800,
-   "items": [
-    {
-     "title": "UMIDIGI スマホ 携帯電話 G100A/G9A 4+4GB RAM+64GB/128GB ROM 1TBまで拡張 120Hz画面リフレッシュレート Android 14 Go simフリー デュアルSIM 6.75インチ 13MP画素",
-     "price": 19900,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fumidigi%2Frt-g5a-8-64%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fumidigi%2Fi%2F10000066%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "UMIDIGI 楽天市場店",
-     "used": false
-    },
-    {
-     "title": "＼楽天ランキング入賞／ 「新品」SIMフリー Galaxy A25 5G スマホ 本体 simフリー スマホ本体 64GB au版/SoftBank版/ドコモ版/Y!Mobile版 SCG33 / SC-53F ブルー/ライトブルー/ブラッ",
-     "price": 21500,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ficockaden%2Fgalaxya25%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ficockaden%2Fi%2F10004918%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "家電問屋 楽天市場店",
-     "used": false
-    },
-    {
-     "title": "「未開封/未使用/国内版SIMフリー」Galaxy A25 5G 64GB docomo版 au/UQ版 ソフトバンク版 Yモバイル版 SIMフリー版 楽天版 ライトブルー ブルー ブラック 白ロム スマホ 本体 楽天モバイル対応",
-     "price": 21980,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbest1mobile%2Fgalaxya25%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbest1mobile%2Fi%2F10001575%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "デジタルトレーディング",
-     "used": false
-    }
-   ]
-  },
   {
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 5,
+   "count": 7,
    "min": 20680,
    "median": 24075,
-   "max": 43000,
+   "max": 85980,
    "items": [
     {
      "title": "motorola モトローラ moto g05(I) フレッシュラベンダー 本体 SIMフリー PB6N0002JP イオンモバイル",
@@ -53,17 +21,49 @@
      "used": false
     },
     {
+     "title": "Galaxy A25 5G SC-53F docomo ブラック スマホ スマートフォン 本体 SIMフリー [ラッピング可]",
+     "price": 21016,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokuteikiya%2F4942857242850.html",
+     "shop": "測定の森Yahoo!ショッピング店",
+     "used": false
+    },
+    {
      "title": "新品未開封品 Ymobile版SIMフリー Galaxy A25 5G SM-A253Z ブルー 4549046149640",
      "price": 22234,
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpanda-mobile%2F4549046149640-n.html",
      "shop": "panda mobile",
      "used": false
+    }
+   ]
+  },
+  {
+   "site": "rakuten",
+   "label": "楽天市場",
+   "used": false,
+   "count": 18,
+   "min": 21500,
+   "median": 26940,
+   "max": 133400,
+   "items": [
+    {
+     "title": "＼楽天ランキング入賞／ 「新品」SIMフリー Galaxy A25 5G スマホ 本体 simフリー スマホ本体 64GB au版/SoftBank版/ドコモ版/Y!Mobile版 SCG33 / SC-53F ブルー/ライトブルー/ブラッ",
+     "price": 21500,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ficockaden%2Fgalaxya25%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ficockaden%2Fi%2F10004918%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "家電問屋 楽天市場店",
+     "used": false
     },
     {
-     "title": "SIMフリー スマホ モトローラ motorola moto g06 PB9B0014JP スマートフォン Android メモリ 4GB 128GB タペストリーブルー",
-     "price": 24075,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftry3%2F4582239434185.html",
-     "shop": "トライスリー",
+     "title": "楽天大感謝祭★500円OFF Samsung Galaxy A25 5G GalaxyA25 Galaxy-A25 サムスン ギャラクシー A25 本体 スマホ スマートフォン AU版/SoftBank版/ドコモ版 SIMフリー 4GB +",
+     "price": 22400,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgojapanshop%2Fgalaxy-a25%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgojapanshop%2Fi%2F10002537%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "Go Japan 楽天市場店",
+     "used": false
+    },
+    {
+     "title": "楽天大感謝祭★1000円OFFクーポン moto g05 motorola SIMフリー版 8GB + 128GB スマホ本体 最大1年不良品保証 初期設定サポート docomo au SoftBank ahamo UQ Rakuten等回",
+     "price": 22800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgojapanshop%2Fmoto-g05%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgojapanshop%2Fi%2F10002706%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "Go Japan 楽天市場店",
      "used": false
     }
    ]
@@ -149,16 +149,16 @@
      "used": false
     },
     {
-     "title": "シャープ SIMフリースマホ[RAM6GB/ROM128GB] AQUOS sense9 シリーズ ブラック SH-M29A-B [SHM29AB]",
+     "title": "シャープ SIMフリースマホ[RAM6GB/ROM128GB] AQUOS sense9 シリーズ ホワイト SH-M29A-W [SHM29AW]",
      "price": 59300,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4550556144322%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10873025%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4550556144315%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10873027%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "エディオン 楽天市場店",
      "used": false
     },
     {
-     "title": "シャープ SIMフリースマホ[RAM6GB/ROM128GB] AQUOS sense9 シリーズ ホワイト SH-M29A-W [SHM29AW]",
+     "title": "シャープ SIMフリースマホ[RAM6GB/ROM128GB] AQUOS sense9 シリーズ ブラック SH-M29A-B [SHM29AB]",
      "price": 59300,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4550556144315%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10873027%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4550556144322%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10873025%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "エディオン 楽天市場店",
      "used": false
     }
@@ -208,78 +208,85 @@
    ]
   },
   {
-   "site": "yahoo_auction",
-   "label": "Yahoo!オークション",
+   "site": "mercari",
+   "label": "メルカリ",
    "used": true,
-   "count": 2,
-   "min": 10000,
-   "median": 16000,
-   "max": 22000,
+   "count": 11,
+   "min": 12300,
+   "median": 34000,
+   "max": 55000,
    "items": [
     {
-     "title": "Motorola スマートフォン 本体 Android SIMフリー moto g64y 5G",
-     "price": 10000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/f1256059313",
-     "shop": "",
+     "title": "Apple iPhoneX 本体 64G",
+     "price": 12300,
+     "url": "https://jp.mercari.com/item/m47157054316",
+     "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "OPPO A5 5G 128GB SIMフリー スマートフォン 新品未使用",
-     "price": 22000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/h1256896739",
-     "shop": "",
+     "title": "Apple iPhone 7 128GB ローズゴールド 本体 SIMフリー",
+     "price": 12900,
+     "url": "https://jp.mercari.com/item/m43717536471",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "OPPO RENO7A 本体 スマートフォン",
+     "price": 17000,
+     "url": "https://jp.mercari.com/item/m77546744455",
+     "shop": "メルカリ",
      "used": true
     }
    ]
   },
   {
-   "site": "mercari",
-   "label": "メルカリ",
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
    "used": true,
-   "count": 13,
-   "min": 11600,
-   "median": 18888,
-   "max": 115000,
+   "count": 4,
+   "min": 24000,
+   "median": 50750,
+   "max": 66500,
    "items": [
     {
-     "title": "●傷多め●SIMフリー●iPhone13 ●128gb ●グリーン●匿名配送●",
-     "price": 11600,
-     "url": "https://jp.mercari.com/item/m79761961454",
-     "shop": "メルカリ",
+     "title": "美品 SIMフリー AQUO R5G 256GB 本体1644 908SH アースブルー 動作良好 Android",
+     "price": 24000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/c1255949793",
+     "shop": "",
      "used": true
     },
     {
-     "title": "Apple iPhone12本体 SIMフリー 最終値下げ",
-     "price": 12000,
-     "url": "https://jp.mercari.com/item/m96597453252",
-     "shop": "メルカリ",
+     "title": "SHARP AQUOS wish6 スマートフォン スミ 128GB SIMフリー 新品",
+     "price": 39500,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/q1257011922",
+     "shop": "",
      "used": true
     },
     {
-     "title": "iPhone SE第3世代 SIMフリー 64GB ホワイト",
-     "price": 14000,
-     "url": "https://jp.mercari.com/item/m11074766290",
-     "shop": "メルカリ",
+     "title": "iPhone15Pro ホワイトチタニウム SIMフリー 128GB",
+     "price": 62000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/t1256948596",
+     "shop": "",
      "used": true
     }
    ]
   }
  ],
  "newSummary": {
-  "min": 19900,
-  "minSite": "rakuten",
-  "minLabel": "楽天市場",
-  "minTitle": "UMIDIGI スマホ 携帯電話 G100A/G9A 4+4GB RAM+64GB/128GB ROM 1TBまで拡張 120Hz画面リフレッシュレート Android 14 Go simフリー デュアルSIM 6.75インチ 13MP画素",
+  "min": 20680,
+  "minSite": "yahoo_shopping",
+  "minLabel": "Yahoo!ショッピング",
+  "minTitle": "motorola モトローラ moto g05(I) フレッシュラベンダー 本体 SIMフリー PB6N0002JP イオンモバイル",
   "median": 66000,
   "siteCount": 7,
-  "itemCount": 65
+  "itemCount": 68
  },
  "usedSummary": {
-  "min": 10000,
-  "minSite": "yahoo_auction",
-  "minLabel": "Yahoo!オークション",
-  "minTitle": "Motorola スマートフォン 本体 Android SIMフリー moto g64y 5G",
-  "median": 18888,
+  "min": 12300,
+  "minSite": "mercari",
+  "minLabel": "メルカリ",
+  "minTitle": "Apple iPhoneX 本体 64G",
+  "median": 39390,
   "siteCount": 3,
   "itemCount": 25
  },
@@ -1263,6 +1270,24 @@
     "joshin": 77880,
     "yahoo_auction": 10000,
     "mercari": 11600
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "newMin": 20680,
+   "newMedian": 66000,
+   "usedMin": 12300,
+   "usedMedian": 39390,
+   "sites": {
+    "yahoo_shopping": 20680,
+    "rakuten": 21500,
+    "yodobashi": 22800,
+    "biccamera": 57981,
+    "edion": 59300,
+    "sofmap": 66330,
+    "joshin": 77880,
+    "mercari": 12300,
+    "yahoo_auction": 24000
    }
   }
  ]
