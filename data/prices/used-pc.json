@@ -1,9 +1,41 @@
 {
  "slug": "used-pc",
  "term": "中古PC",
- "date": "2026-12-21",
- "capturedAt": "2026-12-20T20:10:07.607Z",
+ "date": "2026-12-22",
+ "capturedAt": "2026-12-21T20:10:04.281Z",
  "sites": [
+  {
+   "site": "rakuten",
+   "label": "楽天市場",
+   "used": false,
+   "count": 3,
+   "min": 17800,
+   "median": 28800,
+   "max": 32800,
+   "items": [
+    {
+     "title": "12月20日限定全品10倍！｜2027福袋ノートパソコン お得3点セット NEC富士通HP アウトレット 第8-12世代Corei5 DVD/テンキー/カメラ内蔵 大画面15型 日本語キーボード Windows11 最大メモリ32GB新品S",
+     "price": 17800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpc-eco2000%2Foutletnote-celeron-10%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpc-eco2000%2Fi%2F10000247%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "パソコン専門店pc-eco",
+     "used": false
+    },
+    {
+     "title": "中古ノートパソコン 中古パソコン 13.3インチ SSD128GB メモリ8GB Core i5 第10世代 Microsoft Office付き Windows11 東芝 dynabook G83 PC パソコン ノートPC ダイナブック",
+     "price": 25800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flelib%2Fi5-6gen-13inch%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flelib%2Fi%2F10000011%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "L.I.B",
+     "used": true
+    },
+    {
+     "title": "2in1 ノートパソコン 12インチ SSD256GB メモリ8GB Core i5 第10世代 Microsoft Office付き Windows11 Panasonic Let's Note CF-QV9 タブレットPC パソコン 最",
+     "price": 28800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flelib%2Foutlet-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flelib%2Fi%2F10000025%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "L.I.B",
+     "used": false
+    }
+   ]
+  },
   {
    "site": "sofmap",
    "label": "ソフマップ",
@@ -37,44 +69,12 @@
    ]
   },
   {
-   "site": "rakuten",
-   "label": "楽天市場",
-   "used": false,
-   "count": 1,
-   "min": 32800,
-   "median": 32800,
-   "max": 32800,
-   "items": [
-    {
-     "title": "クーポンで14800円 高性能 第8世代 Core i3 CPUにアップグレード中! 中古ノートパソコン Windows11 SSD128GB 中古パソコン ノート Windows11 おまかせパソコン 無線LAN DVDドライブ Offi",
-     "price": 19800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmantubiz%2F10002105%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmantubiz%2Fi%2F10006722%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "マンツウオンラインショップ",
-     "used": true
-    },
-    {
-     "title": "中古ノートパソコン 中古パソコン 13.3インチ SSD128GB メモリ8GB Core i5 第10世代 Microsoft Office付き Windows11 東芝 dynabook G83 PC パソコン ノートPC ダイナブック",
-     "price": 25800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flelib%2Fi5-6gen-13inch%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flelib%2Fi%2F10000011%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "L.I.B",
-     "used": true
-    },
-    {
-     "title": "レビュー投稿 5年保証｜MS Office 2024 H&B 搭載｜中古ノートパソコン Windows11 Core i5 第8世代 メモリ 8GB SSD 256GB 15.6型 HD液晶 テンキー DVDドライブ搭載｜店長厳選 LIFE",
-     "price": 29800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fupc1114%2Fcorei5-sale%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fupc1114%2Fi%2F10002905%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "中古パソコン 遼南商店",
-     "used": true
-    }
-   ]
-  },
-  {
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 1,
-   "min": 39800,
-   "median": 39800,
+   "count": 2,
+   "min": 33980,
+   "median": 36890,
    "max": 39800,
    "items": [
     {
@@ -106,8 +106,8 @@
    "used": false,
    "count": 11,
    "min": 62640,
-   "median": 164780,
-   "max": 269800,
+   "median": 157980,
+   "max": 229800,
    "items": [
     {
      "title": "Chromebook CX14/14.0型 /インテル N50/メモリ 8GB /eMMC 64GB/ChromeOS/ピュアグレー CX1405CTA-S60592",
@@ -124,43 +124,11 @@
      "used": false
     },
     {
-     "title": "Chromebook CM15/15.6型/Kompanio 540/メモリ 8GB/eMMC 128GB/ChromeOS/ミスティグリーン CM1505CM4A-8128GR",
+     "title": "Chromebook CM15/15.6型/Kompanio 540/メモリ 8GB/eMMC 128GB/ChromeOS/ピュアグレー CM1505CM4A-8128GY",
      "price": 73080,
-     "url": "https://www.yodobashi.com/product/100000001009946614/",
+     "url": "https://www.yodobashi.com/product/100000001009946615/",
      "shop": "",
      "used": false
-    }
-   ]
-  },
-  {
-   "site": "yahoo_auction",
-   "label": "Yahoo!オークション",
-   "used": true,
-   "count": 9,
-   "min": 11561,
-   "median": 22500,
-   "max": 53000,
-   "items": [
-    {
-     "title": "1円~ Wi-Fi有 高スペック 中古ノートパソコン 東芝 P55/HT Core i7 1195G7 16GB 512GB 高速SSD 無線LAN カメラ Windows11 Office 即使用可",
-     "price": 11561,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/g1256802007",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "1円~ Wi-Fi有 高スペック 中古ノートパソコン 東芝 G83/FR Core i7 10510U 16GB 512GB 高速SSD 無線LAN カメラ Windows11 Office 即使用可",
-     "price": 13200,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/f1256652480",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "冬セール WiFi有 中古ノートパソコン パナソニック SV9RFLVS Core i5 10310U 8GB 256GB 高速SSD 無線LAN カメラ Windows11 Office 即使用可",
-     "price": 14850,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/d1255569146",
-     "shop": "",
-     "used": true
     }
    ]
   },
@@ -168,15 +136,22 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 15,
-   "min": 15000,
-   "median": 25000,
-   "max": 68000,
+   "count": 14,
+   "min": 11000,
+   "median": 21500,
+   "max": 39999,
    "items": [
     {
-     "title": "ソニーVAIOノートPC/SVF15A18CJB/ ノートパソコン本体",
-     "price": 15000,
-     "url": "https://jp.mercari.com/item/m40802315139",
+     "title": "DELL Vostro 3582 ノートPC",
+     "price": 11000,
+     "url": "https://jp.mercari.com/item/m51760303373",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "すぐ使えるノートパソコン❤️NEC LAVIE i7 8GB SSD256GB",
+     "price": 14300,
+     "url": "https://jp.mercari.com/item/m82717219874",
      "shop": "メルカリ",
      "used": true
     },
@@ -186,34 +161,59 @@
      "url": "https://jp.mercari.com/item/m94976696808",
      "shop": "メルカリ",
      "used": true
+    }
+   ]
+  },
+  {
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
+   "used": true,
+   "count": 7,
+   "min": 14300,
+   "median": 31000,
+   "max": 53000,
+   "items": [
+    {
+     "title": "1円~ Wi-Fi有 高スペック 中古ノートパソコン 東芝 G83/FR Core i7 10510U 16GB 512GB 高速SSD 無線LAN カメラ Windows11 Office 即使用可",
+     "price": 14300,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/f1256652480",
+     "shop": "",
+     "used": true
     },
     {
-     "title": "Core i5 DELL 8GB SSD256GB Office2016",
-     "price": 19000,
-     "url": "https://jp.mercari.com/item/m10562349610",
-     "shop": "メルカリ",
+     "title": "hp pavilion laptop 15 cc108TU 中古パソコン i5-8th gen i5第8世代 ノートPC Core i5-8250U メモリ8GB SSD256GB カメラ 15.6 フルHD",
+     "price": 22000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/s1256616508",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "中古パソコン dell latitude 3500 i5 8th gen dell laptop i5 第8世代 ノートpc 中古 i5-8265U メモリ8GB ストレージ 522gb 15.6インチ PC",
+     "price": 22500,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/g1256617553",
+     "shop": "",
      "used": true
     }
    ]
   }
  ],
  "newSummary": {
-  "min": 20545,
-  "minSite": "sofmap",
-  "minLabel": "ソフマップ",
-  "minTitle": "ASUS(エイスース) 〔展示品〕 PCモニター Eye Care VY279HF [27型 ／フルHD(1920×1080) ／ワイド ／100Hz]",
-  "median": 36300,
+  "min": 17800,
+  "minSite": "rakuten",
+  "minLabel": "楽天市場",
+  "minTitle": "12月20日限定全品10倍！｜2027福袋ノートパソコン お得3点セット NEC富士通HP アウトレット 第8-12世代Corei5 DVD/テンキー/カメラ内蔵 大画面15型 日本語キーボード Windows11 最大メモリ32GB新品S",
+  "median": 32845,
   "siteCount": 4,
-  "itemCount": 16
+  "itemCount": 19
  },
  "usedSummary": {
-  "min": 11561,
-  "minSite": "yahoo_auction",
-  "minLabel": "Yahoo!オークション",
-  "minTitle": "1円~ Wi-Fi有 高スペック 中古ノートパソコン 東芝 P55/HT Core i7 1195G7 16GB 512GB 高速SSD 無線LAN カメラ Windows11 Office 即使用可",
-  "median": 23750,
+  "min": 11000,
+  "minSite": "mercari",
+  "minLabel": "メルカリ",
+  "minTitle": "DELL Vostro 3582 ノートPC",
+  "median": 26250,
   "siteCount": 4,
-  "itemCount": 57
+  "itemCount": 52
  },
  "history": [
   {
@@ -1036,6 +1036,21 @@
     "yodobashi": 62640,
     "yahoo_auction": 11561,
     "mercari": 15000
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "newMin": 17800,
+   "newMedian": 32845,
+   "usedMin": 11000,
+   "usedMedian": 26250,
+   "sites": {
+    "rakuten": 17800,
+    "sofmap": 20545,
+    "yahoo_shopping": 33980,
+    "yodobashi": 62640,
+    "mercari": 11000,
+    "yahoo_auction": 14300
    }
   }
  ]

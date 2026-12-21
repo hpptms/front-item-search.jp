@@ -1,29 +1,22 @@
 {
  "slug": "laptop",
  "term": "ノートパソコン",
- "date": "2026-12-21",
- "capturedAt": "2026-12-20T20:10:07.607Z",
+ "date": "2026-12-22",
+ "capturedAt": "2026-12-21T20:10:04.281Z",
  "sites": [
   {
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 6,
+   "count": 7,
    "min": 42980,
-   "median": 129850,
-   "max": 153780,
+   "median": 139900,
+   "max": 159800,
    "items": [
     {
-     "title": "新古品2027福袋 ノートパソコン Windows11 15.6インチ ノートPC 最大16GB 1TB パソコン Office搭載 中古ノートPC インテルCeleron Corei7 初期設定済み FU27爆買",
-     "price": 25980,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsowa-shop%2Fchristmasn4000.html",
-     "shop": "VETESA",
-     "used": true
-    },
-    {
-     "title": "ノートパソコン 中古 i5 富士通 A5511 第11世代Corei5 15.6型 中古パソコン HDMI Win11 MS Office2024 中古ノートパソコン",
-     "price": 39999,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feco-stage-japan%2Ffujitsu-i5-002.html",
+     "title": "ノートパソコン office搭載 東芝 ダイナブック B65 第11世代Corei5 大画面 メモリ8GB SSD256GB 中古パソコン MS office2024 Bluetooth Win11 中古ノートパソコン",
+     "price": 32999,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feco-stage-japan%2F20213150.html",
      "shop": "Ecostation Store",
      "used": true
     },
@@ -33,6 +26,13 @@
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecoren-ys%2F81-63-627.html",
      "shop": "エコレンヤフーショップ",
      "used": false
+    },
+    {
+     "title": "ノートパソコン HP ProBook450G9 15.6型 第12世代Corei5 Office2024付き SSD512GB メモリ16GB Bluetooth Windows11 美品 軽量 中古 IrisXe",
+     "price": 79800,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fomlstore%2Fprobook450g9-51216.html",
+     "shop": "高性能パソコン専門店OMLサービス",
+     "used": true
     }
    ]
   },
@@ -40,10 +40,10 @@
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 9,
+   "count": 10,
    "min": 60680,
-   "median": 139900,
-   "max": 159900,
+   "median": 122500,
+   "max": 142780,
    "items": [
     {
      "title": "2026年モデル ノートパソコン Windows11 第14世代 Intel Core i3/i5/i7 15.6型/16型/17型 メモリ16GB/32GB SSD最大1TB 日本語キーボード フルHD 高性能PC 在宅勤務 テレワーク ",
@@ -73,10 +73,17 @@
    "label": "ヨドバシ.com",
    "used": false,
    "count": 20,
-   "min": 66970,
+   "min": 62640,
    "median": 169800,
-   "max": 572730,
+   "max": 415910,
    "items": [
+    {
+     "title": "Chromebook CX14/14.0型 /インテル N50/メモリ 8GB /eMMC 64GB/ChromeOS/ピュアグレー CX1405CTA-S60592",
+     "price": 62640,
+     "url": "https://www.yodobashi.com/product/100000001009439094/",
+     "shop": "",
+     "used": false
+    },
     {
      "title": "Chromebook DuetGen9/10.95型/Kompanio 838/メモリ 4GB/eMMC 128GB/ChromeOS/ルナグレー 83HH000UJP",
      "price": 66970,
@@ -88,13 +95,6 @@
      "title": "ノートパソコン/IdeaPad Slim3i Gen11/16型/Core 3-304/メモリ 8GB/SSD 256GB/Windows 11 Home/Microsoft 365 試用版/ルナグレー 83RS003EJP",
      "price": 126280,
      "url": "https://www.yodobashi.com/product/100000001009950761/",
-     "shop": "",
-     "used": false
-    },
-    {
-     "title": "ノートパソコン/Copilot＋ PC/16型/Ryzen AI 5 330/メモリ 16GB/SSD 512GB/Windows 11 Home/NPU搭載/クワイエットブルー M1607KA-AI5165W3",
-     "price": 141470,
-     "url": "https://www.yodobashi.com/product/100000001009293516/",
      "shop": "",
      "used": false
     }
@@ -168,9 +168,9 @@
    "site": "edion",
    "label": "エディオン",
    "used": false,
-   "count": 5,
+   "count": 6,
    "min": 190728,
-   "median": 207893,
+   "median": 208402,
    "max": 259800,
    "items": [
     {
@@ -197,32 +197,50 @@
    ]
   },
   {
+   "site": "sofmap",
+   "label": "ソフマップ",
+   "used": false,
+   "count": 1,
+   "min": 322790,
+   "median": 322790,
+   "max": 322790,
+   "items": [
+    {
+     "title": "Microsoft(マイクロソフト) ノートパソコン Surface Laptop 13.8 インチ（第 8 世代） プラチナ EP2-59027 [Copilot+ PC /13.8型 /Windows11 Home /Snapdrago",
+     "price": 322790,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F4549576273150%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13166900%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "ソフマップ楽天市場店",
+     "used": false
+    }
+   ]
+  },
+  {
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 5,
-   "min": 25000,
-   "median": 32500,
+   "count": 8,
+   "min": 20000,
+   "median": 29400,
    "max": 39999,
    "items": [
     {
-     "title": "Microsoft Surface Laptop 3 本体",
-     "price": 25000,
-     "url": "https://jp.mercari.com/item/m82361677541",
+     "title": "Dell ノートパソコン メモリ8GB Windows11 SSD256GB",
+     "price": 20000,
+     "url": "https://jp.mercari.com/item/m65368491484",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "ノートパソコン[Core i5-1135G7] dynabook G83/HS",
-     "price": 30000,
-     "url": "https://jp.mercari.com/item/m79852422523",
+     "title": "Surface Laptop Go 12.4インチ Core i5初期化済み",
+     "price": 22500,
+     "url": "https://jp.mercari.com/item/m87762590578",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "ノートパソコン office搭載 ノートPC Core i3 15.6インチ",
-     "price": 32500,
-     "url": "https://jp.mercari.com/item/m69287344796",
+     "title": "高速✨Core i7ノートパソコン Win11 SSD512GB Office",
+     "price": 23500,
+     "url": "https://jp.mercari.com/item/m62680520640",
      "shop": "メルカリ",
      "used": true
     }
@@ -232,11 +250,18 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 4,
-   "min": 26000,
-   "median": 31400,
-   "max": 53000,
+   "count": 3,
+   "min": 20000,
+   "median": 26000,
+   "max": 30921,
    "items": [
+    {
+     "title": "美品 NEC LAVIE ノートパソコン ゴールド PC-N 1355HAC-Y 売切出品",
+     "price": 20000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/p1257054416",
+     "shop": "",
+     "used": true
+    },
     {
      "title": "NEC LAVIE NS630/J PC-NS630JAW ノートパソコン中古 i7第8世代 メモリ8GB SSD256GB 15.6 ノートPC i7 8th generation laptop PC",
      "price": 26000,
@@ -245,16 +270,9 @@
      "used": true
     },
     {
-     "title": "ほぼ未使用SSD COREi7-第8世代CPU メモリ8GB ブルーレイ搭載 ☆Windows11 Office2024☆ig 即決/HDMI搭載/即日発送☆",
-     "price": 26800,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/1256726058",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "富士通 LIFEBOOK U9313/N 13世代 Core i5-1345U 2.5G/8GB/256GB/Windows11 Pro ③",
-     "price": 36000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/o1257005336",
+     "title": "1円~ 中古美品 Wi-Fi有 ノートパソコン 2022年製 HP 450 G9 Core i7 1255U 16GB 512GB 高速SSD 無線LAN カメラ Windows11 Office 即使用可",
+     "price": 30921,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/f1256796607",
      "shop": "",
      "used": true
     }
@@ -266,18 +284,18 @@
   "minSite": "yahoo_shopping",
   "minLabel": "Yahoo!ショッピング",
   "minTitle": "ノートパソコン ダイナブック dynabook G83/L 13世代Corei5 Corei3 メモリ16G 8G 256G 13.3FHD Wi-Fi6E office 東芝 爆買 2024年モデル",
-  "median": 154850,
-  "siteCount": 6,
-  "itemCount": 52
+  "median": 169800,
+  "siteCount": 7,
+  "itemCount": 56
  },
  "usedSummary": {
-  "min": 25000,
+  "min": 20000,
   "minSite": "mercari",
   "minLabel": "メルカリ",
-  "minTitle": "Microsoft Surface Laptop 3 本体",
-  "median": 32500,
+  "minTitle": "Dell ノートパソコン メモリ8GB Windows11 SSD256GB",
+  "median": 29400,
   "siteCount": 3,
-  "itemCount": 12
+  "itemCount": 13
  },
  "history": [
   {
@@ -1264,6 +1282,24 @@
     "edion": 190728,
     "mercari": 25000,
     "yahoo_auction": 26000
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "newMin": 42980,
+   "newMedian": 169800,
+   "usedMin": 20000,
+   "usedMedian": 29400,
+   "sites": {
+    "yahoo_shopping": 42980,
+    "rakuten": 60680,
+    "yodobashi": 62640,
+    "joshin": 66970,
+    "biccamera": 81180,
+    "edion": 190728,
+    "sofmap": 322790,
+    "mercari": 20000,
+    "yahoo_auction": 20000
    }
   }
  ]
