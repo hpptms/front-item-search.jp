@@ -1,17 +1,17 @@
 {
  "slug": "comic-set",
  "term": "コミック 全巻セット",
- "date": "2026-12-22",
- "capturedAt": "2026-12-21T20:10:04.281Z",
+ "date": "2026-12-23",
+ "capturedAt": "2026-12-22T20:10:06.192Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 5,
+   "count": 8,
    "min": 4799,
-   "median": 5500,
-   "max": 25366,
+   "median": 8125,
+   "max": 26634,
    "items": [
     {
      "title": "あひるの空 コミック 1-50巻セット（コミック） 全巻セット",
@@ -42,7 +42,7 @@
    "used": false,
    "count": 20,
    "min": 11154,
-   "median": 16707,
+   "median": 15574,
    "max": 41316,
    "items": [
     {
@@ -53,16 +53,16 @@
      "used": false
     },
     {
-     "title": "新品 / メダリスト (1-15巻 最新刊) 全巻セット",
-     "price": 11572,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm2560433870.html",
+     "title": "新品 / ドラゴンボール超 (1-24巻 最新刊) 全巻セット",
+     "price": 11902,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm8880471660.html",
      "shop": "漫画全巻ドットコム Yahoo!ショッピング店",
      "used": false
     },
     {
-     "title": "新品 / ドラゴンボール超 (1-24巻 最新刊) 全巻セット",
-     "price": 11902,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm8880471660.html",
+     "title": "新品 / 特典あり / 薬屋のひとりごと (1-17巻 最新刊)[コミッパ2026冬クリアカード8種付] 全巻セット",
+     "price": 13090,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm5757449845a.html",
      "shop": "漫画全巻ドットコム Yahoo!ショッピング店",
      "used": false
     }
@@ -108,15 +108,22 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 10,
+   "count": 13,
    "min": 2000,
-   "median": 3150,
-   "max": 6955,
+   "median": 3000,
+   "max": 8000,
    "items": [
     {
-     "title": "魔法先生ネギま！ 1～38巻 全巻セット 赤松健 講談社 013",
+     "title": "講談社 モーニングKC 上京生活録イチジョウ 1巻～6巻 全巻セット",
      "price": 2000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/e1254436728",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/h1256934163",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "行け！稲中卓球部 全13巻セット 古谷実 ヤンマガKCスペシャル 古谷実 行け 稲中卓球部 全巻 完結 全巻セット 送料無料",
+     "price": 2000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/w1257275757",
      "shop": "",
      "used": true
     },
@@ -126,13 +133,6 @@
      "url": "https://auctions.yahoo.co.jp/jp/auction/k1252258682",
      "shop": "",
      "used": true
-    },
-    {
-     "title": "中島敦全集 全巻セット／3巻揃 中島敦／著 ちくま文庫 筑摩書房",
-     "price": 2200,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/w1257119025",
-     "shop": "",
-     "used": true
     }
    ]
   },
@@ -140,29 +140,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 9,
-   "min": 2450,
-   "median": 5500,
+   "count": 12,
+   "min": 2222,
+   "median": 5250,
    "max": 19999,
    "items": [
     {
-     "title": "ダーリン・イン・ザ・フランキス 1巻〜8巻 全巻 セット",
-     "price": 2450,
-     "url": "https://jp.mercari.com/item/m74228797354",
+     "title": "五等分の花嫁全巻+ミニイラスト集・各キャラクターブック",
+     "price": 2222,
+     "url": "https://jp.mercari.com/item/m51718251470",
      "shop": "メルカリ",
      "used": true
     },
     {
      "title": "はたらく細胞 1〜6巻 全巻セット 清水茜 漫画",
-     "price": 2800,
+     "price": 2500,
      "url": "https://jp.mercari.com/item/m85203786503",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "黒子のバスケ 全巻セット 1-30巻+関連本3巻+扉絵切抜",
-     "price": 3400,
-     "url": "https://jp.mercari.com/item/m73899968908",
+     "title": "クラスの大嫌いな女子と結婚することになった。 全巻セット",
+     "price": 2500,
+     "url": "https://jp.mercari.com/item/m11424574988",
      "shop": "メルカリ",
      "used": true
     }
@@ -174,18 +174,18 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "あひるの空 コミック 1-50巻セット（コミック） 全巻セット",
-  "median": 18804,
+  "median": 18237,
   "siteCount": 4,
-  "itemCount": 27
+  "itemCount": 30
  },
  "usedSummary": {
   "min": 2000,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "魔法先生ネギま！ 1～38巻 全巻セット 赤松健 講談社 013",
-  "median": 4325,
+  "minTitle": "講談社 モーニングKC 上京生活録イチジョウ 1巻～6巻 全巻セット",
+  "median": 4125,
   "siteCount": 2,
-  "itemCount": 19
+  "itemCount": 25
  },
  "history": [
   {
@@ -1015,6 +1015,21 @@
     "yodobashi": 24948,
     "yahoo_auction": 2000,
     "mercari": 2450
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "newMin": 4799,
+   "newMedian": 18237,
+   "usedMin": 2000,
+   "usedMedian": 4125,
+   "sites": {
+    "rakuten": 4799,
+    "yahoo_shopping": 11154,
+    "biccamera": 20900,
+    "yodobashi": 24948,
+    "yahoo_auction": 2000,
+    "mercari": 2222
    }
   }
  ]
