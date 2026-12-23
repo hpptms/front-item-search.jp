@@ -1,18 +1,25 @@
 {
  "slug": "macbook",
  "term": "MacBook",
- "date": "2026-12-23",
- "capturedAt": "2026-12-22T20:10:06.192Z",
+ "date": "2026-12-24",
+ "capturedAt": "2026-12-23T20:10:05.335Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 9,
+   "count": 8,
    "min": 117800,
-   "median": 142979,
+   "median": 141865,
    "max": 339800,
    "items": [
+    {
+     "title": "中古 Apple MacBook Air 13インチ 2020 i3 i5 i7 M1 メモリ8GB 〜 16GB SSD256GB 〜 2TB ゴールド シルバー スペースグレイ WQXGA 1年保証 ノートパソコン パソコン ノートパソ",
+     "price": 49800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshop-inverse%2Fsku-macbookair-13-2020%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshop-inverse%2Fi%2F10065081%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "ショップ・インバース楽天市場店",
+     "used": true
+    },
     {
      "title": "中古 Apple MacBook Pro 13インチ 2020 i5 i7 M1 メモリ8GB 〜 32GB SSD256GB 〜 4TB シルバー スペースグレイ WQXGA 1年保証 ノートパソコン パソコン ノートpc アップル 中古",
      "price": 99800,
@@ -21,18 +28,11 @@
      "used": true
     },
     {
-     "title": "APPLE アップル MACBOOK AIR SSD256GB メモリ16GB APPLE Mac OS X 中古 アウトレット 返品 送料無料 中古ノートパソコン 中古パソコン ノートパソコン ノート ノートPC",
-     "price": 115500,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpcwrap%2F5aapb5-001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpcwrap%2Fi%2F10902780%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "中古パソコン PC-WRAP",
+     "title": "中古 Apple MacBook Air 13インチ 2022 M2 メモリ8GB 〜 24GB SSD256GB 〜 2TB シルバー スターライト スペースグレイ ミッドナイト 1年保証 ノートパソコン アップルノートパソコン 中古PC",
+     "price": 106800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshop-inverse%2Fsku-macbookair-13-2022%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshop-inverse%2Fi%2F10065103%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "ショップ・インバース楽天市場店",
      "used": true
-    },
-    {
-     "title": "Apple アップル 13.6インチ MacBook Air Liquid Retinaディスプレイ M3チップ 8コアCPUと8コアGPU/ メモリ 8GB/ SSD 256GB/ 日本語キーボード/ MRXV3J/A ミッドナイト",
-     "price": 117800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbjy-shop%2F10003186%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbjy-shop%2Fi%2F10003248%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "BJY通販ショップ",
-     "used": false
     }
    ]
   },
@@ -40,10 +40,10 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 8,
+   "count": 6,
    "min": 118999,
-   "median": 138785,
-   "max": 209940,
+   "median": 148390,
+   "max": 219800,
    "items": [
     {
      "title": "MacBook Neo 256GB SSD 8GB メモリ Apple A18 Proチップ MHFA4J/A 13インチ 6コア シルバー Liquid Retina ディスプレイ 新品 13型 MHFA4JA アップル",
@@ -72,11 +72,18 @@
    "site": "yodobashi",
    "label": "ヨドバシ.com",
    "used": false,
-   "count": 17,
+   "count": 18,
    "min": 119800,
-   "median": 264800,
+   "median": 244800,
    "max": 707800,
    "items": [
+    {
+     "title": "MacBook Neo 13インチ Apple A18 Proチップ/SSD 256GB/メモリ 8GB/Magic Keyboard インディゴ MHFF4J/A",
+     "price": 119800,
+     "url": "https://www.yodobashi.com/product/100000001009758046/",
+     "shop": "",
+     "used": false
+    },
     {
      "title": "MacBook Neo 13インチ Apple A18 Proチップ/SSD 256GB/メモリ 8GB/Magic Keyboard ブラッシュ MHFH4J/A",
      "price": 119800,
@@ -90,13 +97,6 @@
      "url": "https://www.yodobashi.com/product/100000001009758047/",
      "shop": "",
      "used": false
-    },
-    {
-     "title": "MacBook Neo 13インチ Apple A18 Proチップ/SSD 512GB/メモリ 8GB/Touch ID搭載Magic Keyboard シトラス MHFE4J/A",
-     "price": 137800,
-     "url": "https://www.yodobashi.com/product/100000001009758045/",
-     "shop": "",
-     "used": false
     }
    ]
   },
@@ -104,29 +104,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 11,
-   "min": 29000,
-   "median": 90000,
-   "max": 155000,
+   "count": 14,
+   "min": 28000,
+   "median": 89900,
+   "max": 200000,
    "items": [
     {
-     "title": "Apple MacBook Air Retina 13インチ 2019",
-     "price": 29000,
-     "url": "https://jp.mercari.com/item/m41379274919",
+     "title": "MacBook lntel Core m3 8GB/256GB 12インチ",
+     "price": 28000,
+     "url": "https://jp.mercari.com/item/m71271427869",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "MacBook Pro 2019 13インチ 8GB 128GB 充放電99回",
-     "price": 29800,
-     "url": "https://jp.mercari.com/item/m27206292364",
+     "title": "Apple MacBook Air 本体",
+     "price": 28000,
+     "url": "https://jp.mercari.com/item/m95280080864",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Apple MacBook Air Retina 13-inch 2020",
-     "price": 32000,
-     "url": "https://jp.mercari.com/item/m72005342755",
+     "title": "MacBookPro (16インチ, 2019)32GB 1TB Corei7",
+     "price": 39000,
+     "url": "https://jp.mercari.com/item/m16366389964",
      "shop": "メルカリ",
      "used": true
     }
@@ -136,18 +136,11 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 14,
-   "min": 29000,
-   "median": 66550,
-   "max": 154000,
+   "count": 8,
+   "min": 33000,
+   "median": 55000,
+   "max": 156000,
    "items": [
-    {
-     "title": "中古 MacBook Air 13 (Mid 2019) Core i5/16GB/1TB Sonoma A1932 ノートパソコン PC 充放電9回 領収書可",
-     "price": 29000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/d1256977630",
-     "shop": "",
-     "used": true
-    },
     {
      "title": "TN1202 3 Apple / MacBook Air A2337(M1,2020) / APPLE M1 / メモリ：16GB / SSD：256GB",
      "price": 33000,
@@ -161,6 +154,13 @@
      "url": "https://auctions.yahoo.co.jp/jp/auction/r1256086841",
      "shop": "",
      "used": true
+    },
+    {
+     "title": "MacBook Pro M1 2020 13inch Apple M1 メモリ16GB SSD512GB NVMe macOS 27.0.1 中古PC",
+     "price": 50050,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/h1257281133",
+     "shop": "",
+     "used": true
     }
    ]
   }
@@ -170,18 +170,18 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "Apple アップル 13.6インチ MacBook Air Liquid Retinaディスプレイ M3チップ 8コアCPUと8コアGPU/ メモリ 8GB/ SSD 256GB/ 日本語キーボード/ MRXV3J/A ミッドナイト",
-  "median": 142979,
+  "median": 148390,
   "siteCount": 3,
-  "itemCount": 34
+  "itemCount": 32
  },
  "usedSummary": {
-  "min": 29000,
+  "min": 28000,
   "minSite": "mercari",
   "minLabel": "メルカリ",
-  "minTitle": "Apple MacBook Air Retina 13インチ 2019",
-  "median": 111100,
+  "minTitle": "MacBook lntel Core m3 8GB/256GB 12インチ",
+  "median": 104850,
   "siteCount": 4,
-  "itemCount": 34
+  "itemCount": 32
  },
  "history": [
   {
@@ -1006,6 +1006,20 @@
     "yodobashi": 119800,
     "mercari": 29000,
     "yahoo_auction": 29000
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "newMin": 117800,
+   "newMedian": 148390,
+   "usedMin": 28000,
+   "usedMedian": 104850,
+   "sites": {
+    "rakuten": 117800,
+    "yahoo_shopping": 118999,
+    "yodobashi": 119800,
+    "mercari": 28000,
+    "yahoo_auction": 33000
    }
   }
  ]
