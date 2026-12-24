@@ -1,8 +1,8 @@
 {
  "slug": "pixel",
  "term": "Google Pixel",
- "date": "2026-12-24",
- "capturedAt": "2026-12-23T20:10:05.335Z",
+ "date": "2026-12-25",
+ "capturedAt": "2026-12-24T20:10:06.712Z",
  "sites": [
   {
    "site": "rakuten",
@@ -10,8 +10,8 @@
    "used": false,
    "count": 13,
    "min": 27800,
-   "median": 83980,
-   "max": 129800,
+   "median": 85790,
+   "max": 112800,
    "items": [
     {
      "title": "Google Pixel 7a 128GB チャコール スノー シー コーラル docomo au SIMフリー G82U8",
@@ -40,10 +40,10 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 9,
-   "min": 40190,
-   "median": 64980,
-   "max": 129800,
+   "count": 8,
+   "min": 29900,
+   "median": 54990,
+   "max": 86980,
    "items": [
     {
      "title": "Google Pixel 7a 128GB Bランク スマホ 本体 SIMフリー 美品 にこスマ認定整備済み品(リファービッシュ 整備済品)",
@@ -60,43 +60,11 @@
      "used": true
     },
     {
-     "title": "Google Pixel 7a 128GB Aランク スマホ 本体 SIMフリー 美品 にこスマ認定整備済み品(リファービッシュ 整備済品)",
-     "price": 32800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnicosuma%2Fpxl-7a-128-a.html",
-     "shop": "にこスマ",
-     "used": true
-    }
-   ]
-  },
-  {
-   "site": "yahoo_auction",
-   "label": "Yahoo!オークション",
-   "used": true,
-   "count": 9,
-   "min": 15510,
-   "median": 25000,
-   "max": 35200,
-   "items": [
-    {
-     "title": "★ 完動品 SoftBank Google Pixel 8 オブシディアン 128GB SIMロック解除済 1円 ! 1スタ !",
-     "price": 15510,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/x1257080077",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "Google Pixel 6a 128GB Chalk チョーク 国内SIMフリー Googleストア購入 初期化済み",
-     "price": 18000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/b1256971738",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "Google Pixel 9 128GB SIMフリー 初期化済み スマートフォン Android #oo #62571",
-     "price": 22540,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/e1257256509",
-     "shop": "",
-     "used": true
+     "title": "Google Pixel 7a 128GB Sea SIMフリー",
+     "price": 29900,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdensidonya%2F0840244702182-d.html",
+     "shop": "電子問屋",
+     "used": false
     }
    ]
   },
@@ -104,29 +72,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 13,
-   "min": 17000,
-   "median": 33000,
-   "max": 115500,
+   "count": 12,
+   "min": 15000,
+   "median": 28500,
+   "max": 65000,
    "items": [
     {
+     "title": "Google Pixel 本体",
+     "price": 15000,
+     "url": "https://jp.mercari.com/item/m70582062533",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
      "title": "Google Pixel 6a 本体 シムフリー",
-     "price": 17000,
+     "price": 16000,
      "url": "https://jp.mercari.com/item/m71852907139",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Google Pixel 7a 本体",
-     "price": 18000,
-     "url": "https://jp.mercari.com/item/m33264780639",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "Google Pixel 6a 本体 ホワイト",
-     "price": 18000,
-     "url": "https://jp.mercari.com/item/m84216790486",
+     "title": "Google Pixel 6a 美品",
+     "price": 17480,
+     "url": "https://jp.mercari.com/item/m44492305766",
      "shop": "メルカリ",
      "used": true
     }
@@ -138,18 +106,18 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "Google Pixel 7a 128GB チャコール スノー シー コーラル docomo au SIMフリー G82U8",
-  "median": 74480,
+  "median": 70390,
   "siteCount": 2,
-  "itemCount": 22
+  "itemCount": 21
  },
  "usedSummary": {
-  "min": 15510,
-  "minSite": "yahoo_auction",
-  "minLabel": "Yahoo!オークション",
-  "minTitle": "★ 完動品 SoftBank Google Pixel 8 オブシディアン 128GB SIMロック解除済 1円 ! 1スタ !",
-  "median": 33650,
-  "siteCount": 4,
-  "itemCount": 33
+  "min": 15000,
+  "minSite": "mercari",
+  "minLabel": "メルカリ",
+  "minTitle": "Google Pixel 本体",
+  "median": 34300,
+  "siteCount": 3,
+  "itemCount": 24
  },
  "history": [
   {
@@ -913,6 +881,18 @@
     "yahoo_shopping": 40190,
     "yahoo_auction": 15510,
     "mercari": 17000
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "newMin": 27800,
+   "newMedian": 70390,
+   "usedMin": 15000,
+   "usedMedian": 34300,
+   "sites": {
+    "rakuten": 27800,
+    "yahoo_shopping": 29900,
+    "mercari": 15000
    }
   }
  ]
