@@ -1,16 +1,16 @@
 {
  "slug": "kirby-discovery",
  "term": "星のカービィ ディスカバリー",
- "date": "2026-12-25",
- "capturedAt": "2026-12-24T20:10:06.712Z",
+ "date": "2026-12-26",
+ "capturedAt": "2026-12-25T20:10:06.666Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 13,
+   "count": 14,
    "min": 4518,
-   "median": 5914,
+   "median": 5817,
    "max": 8140,
    "items": [
     {
@@ -21,17 +21,17 @@
      "used": false
     },
     {
+     "title": "Switch 星のカービィ ディスカバリー (ニンテンドースイッチ)",
+     "price": 4518,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frenet20%2Fr0013441182%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frenet20%2Fi%2F11725443%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "ネットオフ 送料がお得店",
+     "used": false
+    },
+    {
      "title": "星のカービィ ディスカバリー Switch ソフト",
      "price": 5649,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flcs-live%2F10009657%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flcs-live%2Fi%2F10009657%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "らいぶshop",
-     "used": false
-    },
-    {
-     "title": "Switch ゲームソフト星のカービィディスカバリー メール便",
-     "price": 5700,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-worldichi%2F4902370549454%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-worldichi%2Fi%2F10013038%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "電子問屋ワールドいち",
      "used": false
     }
    ]
@@ -40,30 +40,30 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 12,
-   "min": 5660,
-   "median": 7648,
+   "count": 14,
+   "min": 4518,
+   "median": 7492,
    "max": 8577,
    "items": [
+    {
+     "title": "Switch／星のカービィ ディスカバリー",
+     "price": 4518,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnetoff%2F0013441182.html",
+     "shop": "ネットオフ ヤフー店",
+     "used": false
+    },
+    {
+     "title": "Switch／星のカービィ ディスカバリー",
+     "price": 4518,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnetoff2%2Ft0013441182.html",
+     "shop": "ネットオフ まとめてお得店",
+     "used": false
+    },
     {
      "title": "任天堂 星のカービィ ディスカバリー Switch用ソフト（パッケージ版）",
      "price": 5660,
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flight-hikari%2F4902370549454.html",
      "shop": "らいぶshop",
-     "used": false
-    },
-    {
-     "title": "Switch ゲームソフト星のカービィディスカバリー",
-     "price": 5800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdensidonya%2F4902370549454.html",
-     "shop": "電子問屋",
-     "used": false
-    },
-    {
-     "title": "任天堂 (Switch)星のカービィ ディスカバリー星のカービィ 返品種別B",
-     "price": 5850,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4902370549454-54-40560.html",
-     "shop": "Joshin web",
      "used": false
     }
    ]
@@ -167,8 +167,8 @@
    "used": true,
    "count": 14,
    "min": 2550,
-   "median": 4000,
-   "max": 7590,
+   "median": 3695,
+   "max": 5380,
    "items": [
     {
      "title": "ジャンク ソフトのみ ニンテンドースイッチ 星のカービィ ディスカバリー",
@@ -178,16 +178,16 @@
      "used": true
     },
     {
-     "title": "1円～ Nintendo Switch2 星のカービィ ディスカバリー Nintendo Switch2 Edition + スターリーワールド",
-     "price": 3190,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/r1257412342",
+     "title": "SW SWITCH 星のカービィ ディスカバリー ソフトのみ",
+     "price": 3000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/g1252795538",
      "shop": "",
      "used": true
     },
     {
-     "title": "ニンテンドースイッチ 星のカービィ ディスカバリー",
-     "price": 3448,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/h1250689750",
+     "title": "SWITCH 星のカービィ ディスカバリー",
+     "price": 3420,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/w1257705206",
      "shop": "",
      "used": true
     }
@@ -197,29 +197,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 17,
-   "min": 3250,
-   "median": 5200,
+   "count": 15,
+   "min": 3837,
+   "median": 6666,
    "max": 8000,
    "items": [
     {
-     "title": "星のカービィ ディスカバリー Nintendo Switch ソフト",
-     "price": 3250,
-     "url": "https://jp.mercari.com/item/m15808589852",
+     "title": "ニンテンドースイッチソフト 星のカービィ ディスカバリー",
+     "price": 3837,
+     "url": "https://jp.mercari.com/shops/product/2JYRmDDY8KkUG9CHXvL6gA",
      "shop": "メルカリ",
      "used": true
     },
     {
      "title": "ニンテンドースイッチソフト 星のカービィ ディスカバリー",
-     "price": 3566,
-     "url": "https://jp.mercari.com/shops/product/2JYRq9uvP9oLBzhk9Gv7Tu",
+     "price": 3848,
+     "url": "https://jp.mercari.com/shops/product/2JYSoLt4AgRSKhbXwjHBq3",
      "shop": "メルカリ",
      "used": true
     },
     {
      "title": "ニンテンドースイッチソフト 星のカービィ ディスカバリー",
-     "price": 3566,
-     "url": "https://jp.mercari.com/shops/product/2JYUcmBcBi3Yf3oP6QZBcZ",
+     "price": 4100,
+     "url": "https://jp.mercari.com/shops/product/FMWFaDJrrmi4m3rh7BzF9X",
      "shop": "メルカリ",
      "used": true
     }
@@ -231,18 +231,18 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "Switch 星のカービィ ディスカバリー (ニンテンドースイッチ)",
-  "median": 6542,
+  "median": 6494,
   "siteCount": 6,
-  "itemCount": 33
+  "itemCount": 36
  },
  "usedSummary": {
   "min": 2550,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
   "minTitle": "ジャンク ソフトのみ ニンテンドースイッチ 星のカービィ ディスカバリー",
-  "median": 4600,
-  "siteCount": 2,
-  "itemCount": 31
+  "median": 6666,
+  "siteCount": 3,
+  "itemCount": 30
  },
  "history": [
   {
@@ -1241,6 +1241,23 @@
     "biccamera": 6240,
     "yahoo_auction": 2550,
     "mercari": 3250
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "newMin": 4518,
+   "newMedian": 6494,
+   "usedMin": 2550,
+   "usedMedian": 6666,
+   "sites": {
+    "rakuten": 4518,
+    "yahoo_shopping": 4518,
+    "joshin": 5720,
+    "edion": 5720,
+    "yodobashi": 5740,
+    "biccamera": 6240,
+    "yahoo_auction": 2550,
+    "mercari": 3837
    }
   }
  ]

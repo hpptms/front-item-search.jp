@@ -1,16 +1,16 @@
 {
  "slug": "comic-set",
  "term": "コミック 全巻セット",
- "date": "2026-12-25",
- "capturedAt": "2026-12-24T20:10:06.712Z",
+ "date": "2026-12-26",
+ "capturedAt": "2026-12-25T20:10:06.666Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 9,
+   "count": 8,
    "min": 5500,
-   "median": 16769,
+   "median": 14559,
    "max": 43868,
    "items": [
     {
@@ -22,7 +22,7 @@
     },
     {
      "title": "バガボンド ＜1〜37巻＞ 井上 雄彦",
-     "price": 6250,
+     "price": 6200,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomicset%2F10000341%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcomicset%2Fi%2F10000341%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "もったいない本舗 楽天市場店",
      "used": false
@@ -41,10 +41,17 @@
    "label": "Yahoo!ショッピング",
    "used": false,
    "count": 20,
-   "min": 12595,
-   "median": 18167,
-   "max": 41316,
+   "min": 11154,
+   "median": 16324,
+   "max": 30844,
    "items": [
+    {
+     "title": "新品 / 鬼滅の刃 (1-23巻 全巻) 全巻セット",
+     "price": 11154,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm8880423270.html",
+     "shop": "漫画全巻ドットコム Yahoo!ショッピング店",
+     "used": false
+    },
     {
      "title": "1月上旬より発送予定 / 新品 / ちいかわ なんか小さくてかわいいやつ (1-9巻 最新刊) 全巻セット / 入荷予約",
      "price": 12595,
@@ -57,13 +64,6 @@
      "price": 13090,
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm5757449845a.html",
      "shop": "漫画全巻ドットコム Yahoo!ショッピング店",
-     "used": false
-    },
-    {
-     "title": "Dr.STONE ドクターストーン 1巻〜27巻（完結）コミック全巻セット（新品）",
-     "price": 13112,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbooks-sanseido%2F9784088811840-set.html",
-     "shop": "三省堂書店 Yahoo!ショッピング店",
      "used": false
     }
    ]
@@ -105,21 +105,46 @@
    ]
   },
   {
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
+   "used": true,
+   "count": 13,
+   "min": 2200,
+   "median": 2200,
+   "max": 5600,
+   "items": [
+    {
+     "title": "バカボンド 1巻～37巻 井上雄彦 -送料無料 コミックセット-",
+     "price": 2200,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/w1257622100",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "極主夫道 1巻～17巻 おおのこうすけ -送料無料 コミックセット-",
+     "price": 2200,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/t1257277489",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "ミステリと言う勿れ 1巻～16巻 田村由美 -送料無料 コミックセット-",
+     "price": 2200,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/o1257414724",
+     "shop": "",
+     "used": true
+    }
+   ]
+  },
+  {
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 15,
-   "min": 2200,
-   "median": 3500,
-   "max": 16000,
+   "count": 13,
+   "min": 2300,
+   "median": 4500,
+   "max": 17000,
    "items": [
-    {
-     "title": "みにあまる彼氏 全13巻セット 全巻セット",
-     "price": 2200,
-     "url": "https://jp.mercari.com/item/m46969987990",
-     "shop": "メルカリ",
-     "used": true
-    },
     {
      "title": "四月は君の嘘 全巻セット 1-11巻 Coda",
      "price": 2300,
@@ -128,42 +153,17 @@
      "used": true
     },
     {
-     "title": "鬼滅の刃全巻セット 1-23巻",
-     "price": 2890,
-     "url": "https://jp.mercari.com/item/m54615753041",
+     "title": "ガクラン八年組 全巻セット 11巻",
+     "price": 3400,
+     "url": "https://jp.mercari.com/item/m31106209918",
      "shop": "メルカリ",
      "used": true
-    }
-   ]
-  },
-  {
-   "site": "yahoo_auction",
-   "label": "Yahoo!オークション",
-   "used": true,
-   "count": 16,
-   "min": 2200,
-   "median": 2750,
-   "max": 5600,
-   "items": [
-    {
-     "title": "鬼滅の刃 1巻～23巻+5冊 吾峠呼世晴 ジャンプコミックス -送料無料 コミックセット-",
-     "price": 2200,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/x1257408324",
-     "shop": "",
-     "used": true
     },
     {
-     "title": "極主夫道 1巻～17巻 おおのこうすけ -送料無料 コミックセット-",
-     "price": 2200,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/g1257284730",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "バカボンド 1巻～37巻 井上雄彦 -送料無料 コミックセット-",
-     "price": 2200,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/x1257408771",
-     "shop": "",
+     "title": "かぐや様は告らせたい～天才たちの恋愛頭脳戦～ 1〜18巻全巻セット",
+     "price": 3600,
+     "url": "https://jp.mercari.com/item/m70365856352",
+     "shop": "メルカリ",
      "used": true
     }
    ]
@@ -174,18 +174,18 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "封神演義 ＜1〜23巻完結＞ 藤崎竜",
-  "median": 19534,
+  "median": 18612,
   "siteCount": 4,
-  "itemCount": 31
+  "itemCount": 30
  },
  "usedSummary": {
   "min": 2200,
-  "minSite": "mercari",
-  "minLabel": "メルカリ",
-  "minTitle": "みにあまる彼氏 全13巻セット 全巻セット",
-  "median": 3125,
+  "minSite": "yahoo_auction",
+  "minLabel": "Yahoo!オークション",
+  "minTitle": "バカボンド 1巻～37巻 井上雄彦 -送料無料 コミックセット-",
+  "median": 3350,
   "siteCount": 2,
-  "itemCount": 31
+  "itemCount": 26
  },
  "history": [
   {
@@ -1060,6 +1060,21 @@
     "yodobashi": 24948,
     "mercari": 2200,
     "yahoo_auction": 2200
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "newMin": 5500,
+   "newMedian": 18612,
+   "usedMin": 2200,
+   "usedMedian": 3350,
+   "sites": {
+    "rakuten": 5500,
+    "yahoo_shopping": 11154,
+    "biccamera": 20900,
+    "yodobashi": 24948,
+    "yahoo_auction": 2200,
+    "mercari": 2300
    }
   }
  ]

@@ -1,8 +1,8 @@
 {
  "slug": "dyson-cleaner",
  "term": "ダイソン 掃除機",
- "date": "2026-12-25",
- "capturedAt": "2026-12-24T20:10:06.712Z",
+ "date": "2026-12-26",
+ "capturedAt": "2026-12-25T20:10:06.666Z",
  "sites": [
   {
    "site": "rakuten",
@@ -11,7 +11,7 @@
    "count": 7,
    "min": 29900,
    "median": 33988,
-   "max": 64801,
+   "max": 350000,
    "items": [
     {
      "title": "ダイソン Dyson Cyclone V10 Fluffy 掃除機 コードレス掃除機 dyson SV58 AD-A NKLCPR ダイソン公式 新品 ダイソン掃除機 スティック掃除機 ハンディクリーナー ハンディ掃除機 コードレス サイク",
@@ -40,9 +40,9 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 15,
+   "count": 14,
    "min": 30000,
-   "median": 44900,
+   "median": 45045,
    "max": 80780,
    "items": [
     {
@@ -73,13 +73,13 @@
    "label": "ヨドバシ.com",
    "used": false,
    "count": 14,
-   "min": 37180,
-   "median": 65015,
+   "min": 33880,
+   "median": 64720,
    "max": 135600,
    "items": [
     {
      "title": "掃除機 コードレススティッククリーナー Dyson V8 Slim Fluffy（ダイソンV8 スリムフラフィ） サイクロン式 2.15kg SV25 SLM",
-     "price": 37180,
+     "price": 33880,
      "url": "https://www.yodobashi.com/product/100000001010108865/",
      "shop": "",
      "used": false
@@ -104,9 +104,9 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 3,
+   "count": 4,
    "min": 16500,
-   "median": 31800,
+   "median": 23200,
    "max": 33400,
    "items": [
     {
@@ -117,16 +117,16 @@
      "used": true
     },
     {
-     "title": "Dysonコードレス掃除機",
-     "price": 31800,
-     "url": "https://jp.mercari.com/item/m60471552783",
+     "title": "Dyson WashG1 スティッククリーナー 本体 WR01新品未開封",
+     "price": 16600,
+     "url": "https://jp.mercari.com/item/m85530417951",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "新品・未開封 最軽量 ダイソン pencilvac fluffy SV50 FF",
-     "price": 33400,
-     "url": "https://jp.mercari.com/item/m56921779594",
+     "title": "Dyson Cyclone V10 Fluffy SV58-A",
+     "price": 29800,
+     "url": "https://jp.mercari.com/item/m57257009443",
      "shop": "メルカリ",
      "used": true
     }
@@ -138,18 +138,18 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "ダイソン Dyson Cyclone V10 Fluffy 掃除機 コードレス掃除機 dyson SV58 AD-A NKLCPR ダイソン公式 新品 ダイソン掃除機 スティック掃除機 ハンディクリーナー ハンディ掃除機 コードレス サイク",
-  "median": 44900,
+  "median": 45045,
   "siteCount": 3,
-  "itemCount": 36
+  "itemCount": 35
  },
  "usedSummary": {
   "min": 16500,
   "minSite": "mercari",
   "minLabel": "メルカリ",
   "minTitle": "ダイソン コードレス掃除機 セット LEDライト付ヘッド",
-  "median": 31800,
+  "median": 23200,
   "siteCount": 1,
-  "itemCount": 3
+  "itemCount": 4
  },
  "history": [
   {
@@ -966,6 +966,19 @@
     "rakuten": 29900,
     "yahoo_shopping": 30000,
     "yodobashi": 37180,
+    "mercari": 16500
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "newMin": 29900,
+   "newMedian": 45045,
+   "usedMin": 16500,
+   "usedMedian": 23200,
+   "sites": {
+    "rakuten": 29900,
+    "yahoo_shopping": 30000,
+    "yodobashi": 33880,
     "mercari": 16500
    }
   }

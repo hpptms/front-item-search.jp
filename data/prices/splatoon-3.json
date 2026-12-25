@@ -1,16 +1,16 @@
 {
  "slug": "splatoon-3",
  "term": "スプラトゥーン3",
- "date": "2026-12-25",
- "capturedAt": "2026-12-24T20:10:06.712Z",
+ "date": "2026-12-26",
+ "capturedAt": "2026-12-25T20:10:06.666Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 12,
+   "count": 13,
    "min": 4620,
-   "median": 5784,
+   "median": 5758,
    "max": 6198,
    "items": [
     {
@@ -40,9 +40,9 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 10,
+   "count": 11,
    "min": 5196,
-   "median": 5895,
+   "median": 5850,
    "max": 14780,
    "items": [
     {
@@ -87,24 +87,6 @@
    ]
   },
   {
-   "site": "joshin",
-   "label": "ジョーシン",
-   "used": false,
-   "count": 1,
-   "min": 5780,
-   "median": 5780,
-   "max": 5780,
-   "items": [
-    {
-     "title": "任天堂 スプラトゥーン3 [HAC-P-AV5JA NSW スプラトゥーン3]",
-     "price": 5780,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4902370550337-54-40560-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F13463165%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "Joshin web 家電とPCの大型専門店",
-     "used": false
-    }
-   ]
-  },
-  {
    "site": "yodobashi",
    "label": "ヨドバシ.com",
    "used": false,
@@ -133,29 +115,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 15,
-   "min": 2860,
-   "median": 3980,
-   "max": 4400,
+   "count": 11,
+   "min": 2585,
+   "median": 4200,
+   "max": 8200,
    "items": [
     {
+     "title": "e17631 Nintendo Switch 『スプラトゥーン3』スイッチ ソフトのみ (14)",
+     "price": 2585,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/c1257269838",
+     "shop": "",
+     "used": true
+    },
+    {
      "title": "e17638 Nintendo Switch 『スプラトゥーン3』任天堂 スイッチ パッケージ版 (21)",
-     "price": 2860,
+     "price": 3410,
      "url": "https://auctions.yahoo.co.jp/jp/auction/x1257267792",
      "shop": "",
      "used": true
     },
     {
-     "title": "□ 任天堂 スプラトゥーン3 HAC-P-AV5JA(JPN) Nintendo Switch用 パッケージ版 ゲームカード付属 アクションシューティング CERO A",
-     "price": 3050,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/l1256893871",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "201★100円～★ニンテンドースイッチソフト スプラトゥーン3■美品",
-     "price": 3200,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/h1257411023",
+     "title": "Nintendo Switch スプラトゥーン3 ソフトのみ",
+     "price": 4000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z755673952",
      "shop": "",
      "used": true
     }
@@ -166,28 +148,28 @@
    "label": "メルカリ",
    "used": true,
    "count": 16,
-   "min": 3800,
+   "min": 3700,
    "median": 4150,
-   "max": 4500,
+   "max": 4800,
    "items": [
     {
-     "title": "Nintendo Switch スプラトゥーン3",
-     "price": 3800,
-     "url": "https://jp.mercari.com/item/m70995527295",
+     "title": "スプラトゥーン3 Nintendo Switch ソフト",
+     "price": 3700,
+     "url": "https://jp.mercari.com/item/m39483097594",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Nintendo Switch スプラトゥーン3 ソフトのみ",
-     "price": 3800,
-     "url": "https://jp.mercari.com/item/m70125104941",
+     "title": "スプラトゥーン3 Nintendo Switch ソフト",
+     "price": 3733,
+     "url": "https://jp.mercari.com/item/m98204212536",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Nintendo Switch スプラトゥーン3",
-     "price": 3900,
-     "url": "https://jp.mercari.com/item/m72574404439",
+     "title": "スプラトゥーン3 Nintendo Switch ソフト",
+     "price": 3750,
+     "url": "https://jp.mercari.com/item/m73805994202",
      "shop": "メルカリ",
      "used": true
     }
@@ -199,18 +181,18 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "スプラトゥーン 3ソフト:ニンテンドーSwitchソフト／任天堂キャラクター・ゲーム",
-  "median": 5784,
-  "siteCount": 5,
-  "itemCount": 26
+  "median": 5804,
+  "siteCount": 4,
+  "itemCount": 27
  },
  "usedSummary": {
-  "min": 2860,
+  "min": 2585,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "e17638 Nintendo Switch 『スプラトゥーン3』任天堂 スイッチ パッケージ版 (21)",
-  "median": 4150,
+  "minTitle": "e17631 Nintendo Switch 『スプラトゥーン3』スイッチ ソフトのみ (14)",
+  "median": 4200,
   "siteCount": 3,
-  "itemCount": 33
+  "itemCount": 29
  },
  "history": [
   {
@@ -1143,6 +1125,21 @@
     "yodobashi": 5980,
     "yahoo_auction": 2860,
     "mercari": 3800
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "newMin": 4620,
+   "newMedian": 5804,
+   "usedMin": 2585,
+   "usedMedian": 4200,
+   "sites": {
+    "rakuten": 4620,
+    "yahoo_shopping": 5196,
+    "edion": 5680,
+    "yodobashi": 5980,
+    "yahoo_auction": 2585,
+    "mercari": 3700
    }
   }
  ]

@@ -1,8 +1,8 @@
 {
  "slug": "macbook",
  "term": "MacBook",
- "date": "2026-12-25",
- "capturedAt": "2026-12-24T20:10:06.712Z",
+ "date": "2026-12-26",
+ "capturedAt": "2026-12-25T20:10:06.666Z",
  "sites": [
   {
    "site": "rakuten",
@@ -21,16 +21,16 @@
      "used": true
     },
     {
-     "title": "中古 Apple MacBook Air 13インチ 2022 M2 メモリ8GB 〜 24GB SSD256GB 〜 2TB シルバー スターライト スペースグレイ ミッドナイト 1年保証 ノートパソコン アップルノートパソコン 中古PC",
-     "price": 89800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshop-inverse%2Fsku-macbookair-13-2022%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshop-inverse%2Fi%2F10065103%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "ショップ・インバース楽天市場店",
+     "title": "美品 3K対応 16インチ Apple MacBook Pro 2019 (A2141 TouchBar) グレー / macOS 26 Tahoe / 超高性能 第9世代Core i7-9750H/ 16GB/ 爆速NVMe式512GB-",
+     "price": 57990,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frainbowpc%2Fapple7-xxx%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frainbowpc%2Fi%2F10016060%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "レインボー家電",
      "used": true
     },
     {
-     "title": "中古 Apple MacBook Pro 13インチ 2020 i5 i7 M1 メモリ8GB 〜 32GB SSD256GB 〜 4TB シルバー スペースグレイ WQXGA 1年保証 ノートパソコン パソコン ノートpc アップル 中古",
-     "price": 99800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshop-inverse%2Fsku-macbookpro-13-2020%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshop-inverse%2Fi%2F10065147%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "title": "中古 Apple MacBook Air 13インチ 2022 M2 メモリ8GB 〜 24GB SSD256GB 〜 2TB シルバー スターライト スペースグレイ ミッドナイト 1年保証 ノートパソコン アップルノートパソコン 中古PC",
+     "price": 89800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshop-inverse%2Fsku-macbookair-13-2022%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshop-inverse%2Fi%2F10065103%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "ショップ・インバース楽天市場店",
      "used": true
     }
@@ -40,9 +40,9 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 7,
+   "count": 5,
    "min": 119000,
-   "median": 189180,
+   "median": 176980,
    "max": 233800,
    "items": [
     {
@@ -101,65 +101,65 @@
    ]
   },
   {
-   "site": "yahoo_auction",
-   "label": "Yahoo!オークション",
+   "site": "mercari",
+   "label": "メルカリ",
    "used": true,
-   "count": 10,
-   "min": 33000,
-   "median": 47250,
-   "max": 105798,
+   "count": 12,
+   "min": 29800,
+   "median": 58183,
+   "max": 185000,
    "items": [
     {
-     "title": "MacBook Pro 13インチ 2018 i5 16GB 512GB",
-     "price": 33000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/b1256641140",
-     "shop": "",
+     "title": "MacBook Air 13インチ シルバー",
+     "price": 29800,
+     "url": "https://jp.mercari.com/item/m35740161430",
+     "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "TN1202 3 Apple / MacBook Pro A2251(13-inch,2020,4TBT3) / core i7-2.3GHz / メモリ:16GB / SSD:512GB",
-     "price": 33000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/x1256871186",
-     "shop": "",
+     "title": "MacBook Pro 13インチ 2016 i7 16GB 256GB 78回",
+     "price": 30000,
+     "url": "https://jp.mercari.com/item/m59334417111",
+     "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "TN1202 3 Apple / MacBook Air A2337(M1,2020) / APPLE M1 / メモリ：16GB / SSD：256GB",
-     "price": 33550,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/o1256887853",
-     "shop": "",
+     "title": "Apple MacBook Air 13インチ 2020 A2179 ゴールド",
+     "price": 30000,
+     "url": "https://jp.mercari.com/item/m54452380320",
+     "shop": "メルカリ",
      "used": true
     }
    ]
   },
   {
-   "site": "mercari",
-   "label": "メルカリ",
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
    "used": true,
-   "count": 13,
-   "min": 34999,
-   "median": 74500,
-   "max": 190000,
+   "count": 7,
+   "min": 34650,
+   "median": 89800,
+   "max": 110000,
    "items": [
     {
-     "title": "MacBook Air 2020/i5/16GB/SSD256GB",
-     "price": 34999,
-     "url": "https://jp.mercari.com/item/m80463111909",
-     "shop": "メルカリ",
+     "title": "TN1202 3 Apple / MacBook Air A2337(M1,2020) / APPLE M1 / メモリ：16GB / SSD：256GB",
+     "price": 34650,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/o1256887853",
+     "shop": "",
      "used": true
     },
     {
-     "title": "MacBook Air2020 i3 16GB SSD256GB 13インチ箱有",
-     "price": 42000,
-     "url": "https://jp.mercari.com/item/m29531291842",
-     "shop": "メルカリ",
+     "title": "1円スタート 液晶割れ 動作品 Apple MacBook Air 13インチ M4 2025 A3240 MC6T4J/A 16GB SSD256GB スカイブルー 充放電111回 元箱付",
+     "price": 56100,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/v1257523562",
+     "shop": "",
      "used": true
     },
     {
-     "title": "Apple MacBook Pro 13インチ（8GB/256GB）",
-     "price": 45000,
-     "url": "https://jp.mercari.com/item/m61527882489",
-     "shop": "メルカリ",
+     "title": "■MacBook Pro 16インチ（i9 2.3GHz/32GB/1TB）2019年CTO■",
+     "price": 60000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/l1257470960",
+     "shop": "",
      "used": true
     }
    ]
@@ -170,18 +170,18 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "Apple アップル 13.6インチ MacBook Air Liquid Retinaディスプレイ M3チップ 8コアCPUと8コアGPU/ メモリ 8GB/ SSD 256GB/ 日本語キーボード/ MRXV3J/A ミッドナイト",
-  "median": 189180,
+  "median": 176980,
   "siteCount": 3,
-  "itemCount": 33
+  "itemCount": 31
  },
  "usedSummary": {
-  "min": 33000,
-  "minSite": "yahoo_auction",
-  "minLabel": "Yahoo!オークション",
-  "minTitle": "MacBook Pro 13インチ 2018 i5 16GB 512GB",
-  "median": 97575,
+  "min": 29800,
+  "minSite": "mercari",
+  "minLabel": "メルカリ",
+  "minTitle": "MacBook Air 13インチ シルバー",
+  "median": 101225,
   "siteCount": 4,
-  "itemCount": 32
+  "itemCount": 30
  },
  "history": [
   {
@@ -1034,6 +1034,20 @@
     "yodobashi": 119800,
     "yahoo_auction": 33000,
     "mercari": 34999
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "newMin": 117800,
+   "newMedian": 176980,
+   "usedMin": 29800,
+   "usedMedian": 101225,
+   "sites": {
+    "rakuten": 117800,
+    "yahoo_shopping": 119000,
+    "yodobashi": 119800,
+    "mercari": 29800,
+    "yahoo_auction": 34650
    }
   }
  ]

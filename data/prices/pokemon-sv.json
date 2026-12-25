@@ -1,8 +1,8 @@
 {
  "slug": "pokemon-sv",
  "term": "ポケモン スカーレット・バイオレット",
- "date": "2026-12-25",
- "capturedAt": "2026-12-24T20:10:06.712Z",
+ "date": "2026-12-26",
+ "capturedAt": "2026-12-25T20:10:06.666Z",
  "sites": [
   {
    "site": "yodobashi",
@@ -76,11 +76,18 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 1,
-   "min": 5380,
-   "median": 5380,
+   "count": 2,
+   "min": 3334,
+   "median": 4357,
    "max": 5380,
    "items": [
+    {
+     "title": "ニンテンドースイッチハード Joy-Con (L)「ポケットモンスター スカーレット・バイオレットエディション」",
+     "price": 3334,
+     "url": "https://jp.mercari.com/shops/product/2JNExG4gj756qxF5NX4r3b",
+     "shop": "メルカリ",
+     "used": true
+    },
     {
      "title": "Nintendo Switch スイッチソフトポケットモンスター バイオレット(ポケモンSV / 朱紫) 任天堂",
      "price": 5380,
@@ -94,15 +101,22 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 1,
+   "count": 2,
    "min": 6666,
-   "median": 6666,
-   "max": 6666,
+   "median": 7222,
+   "max": 7777,
    "items": [
     {
      "title": "①Switch ジョイコン ポケモンSV 左右LR ポケットモンスター スカーレット・バイオレットエディション 赤 紫",
      "price": 6666,
      "url": "https://auctions.yahoo.co.jp/jp/auction/p1256991388",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "Switch ポケットモンスター スカーレット バイオレット",
+     "price": 7777,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z755728644",
      "shop": "",
      "used": true
     }
@@ -119,13 +133,13 @@
   "itemCount": 7
  },
  "usedSummary": {
-  "min": 5380,
+  "min": 3334,
   "minSite": "mercari",
   "minLabel": "メルカリ",
-  "minTitle": "Nintendo Switch スイッチソフトポケットモンスター バイオレット(ポケモンSV / 朱紫) 任天堂",
-  "median": 6023,
+  "minTitle": "ニンテンドースイッチハード Joy-Con (L)「ポケットモンスター スカーレット・バイオレットエディション」",
+  "median": 5790,
   "siteCount": 2,
-  "itemCount": 2
+  "itemCount": 4
  },
  "history": [
   {
@@ -947,6 +961,20 @@
     "rakuten": 3500,
     "yahoo_shopping": 8400,
     "mercari": 5380,
+    "yahoo_auction": 6666
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "newMin": 3460,
+   "newMedian": 5980,
+   "usedMin": 3334,
+   "usedMedian": 5790,
+   "sites": {
+    "yodobashi": 3460,
+    "rakuten": 3500,
+    "yahoo_shopping": 8400,
+    "mercari": 3334,
     "yahoo_auction": 6666
    }
   }
