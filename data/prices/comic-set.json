@@ -1,36 +1,36 @@
 {
  "slug": "comic-set",
  "term": "コミック 全巻セット",
- "date": "2026-12-26",
- "capturedAt": "2026-12-25T20:10:06.666Z",
+ "date": "2026-12-27",
+ "capturedAt": "2026-12-26T20:10:06.977Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 8,
-   "min": 5500,
-   "median": 14559,
+   "count": 6,
+   "min": 9724,
+   "median": 19718,
    "max": 43868,
    "items": [
-    {
-     "title": "封神演義 ＜1〜23巻完結＞ 藤崎竜",
-     "price": 5500,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomicset%2F10000309%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcomicset%2Fi%2F10000309%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "もったいない本舗 楽天市場店",
-     "used": false
-    },
-    {
-     "title": "バガボンド ＜1〜37巻＞ 井上 雄彦",
-     "price": 6200,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomicset%2F10000341%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcomicset%2Fi%2F10000341%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "もったいない本舗 楽天市場店",
-     "used": false
-    },
     {
      "title": "約束のネバーランド 全巻セット(1-20巻) （ジャンプコミックス） [ 出水 ぽすか ]",
      "price": 9724,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F16769026%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F20380490%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "楽天ブックス",
+     "used": false
+    },
+    {
+     "title": "MAJOR（メジャー） ＜1〜78巻完結＞ 満田拓也",
+     "price": 10000,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomicset%2F10000532%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcomicset%2Fi%2F10000532%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "もったいない本舗 楽天市場店",
+     "used": false
+    },
+    {
+     "title": "ザ・ファブル 全巻セット(1-22巻セット) （ヤンマガKCスペシャル） [ 南勝久 ]",
+     "price": 19118,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F16976258%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F20534383%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "楽天ブックス",
      "used": false
     }
@@ -42,8 +42,8 @@
    "used": false,
    "count": 20,
    "min": 11154,
-   "median": 16324,
-   "max": 30844,
+   "median": 17457,
+   "max": 41316,
    "items": [
     {
      "title": "新品 / 鬼滅の刃 (1-23巻 全巻) 全巻セット",
@@ -90,15 +90,22 @@
    "site": "yodobashi",
    "label": "ヨドバシ.com",
    "used": false,
-   "count": 1,
+   "count": 2,
    "min": 24948,
-   "median": 24948,
-   "max": 24948,
+   "median": 34974,
+   "max": 44999,
    "items": [
     {
      "title": "DRAGON BALL カラー版 全巻セット [電子書籍]",
      "price": 24948,
      "url": "https://www.yodobashi.com/product/200000000100261112/",
+     "shop": "",
+     "used": false
+    },
+    {
+     "title": "『からくりサーカス 完全版』全26巻 専用ボックス入り全巻セット(少年サンデーコミックス) [コミック]",
+     "price": 44999,
+     "url": "https://www.yodobashi.com/product/100000009004153697/",
      "shop": "",
      "used": false
     }
@@ -108,15 +115,15 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 13,
-   "min": 2200,
-   "median": 2200,
+   "count": 12,
+   "min": 2036,
+   "median": 2590,
    "max": 5600,
    "items": [
     {
-     "title": "バカボンド 1巻～37巻 井上雄彦 -送料無料 コミックセット-",
-     "price": 2200,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/w1257622100",
+     "title": "愛と誠 全巻セット／16巻揃 梶原一騎・ながやす巧／著 講談社漫画文庫",
+     "price": 2036,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/n1257446667",
      "shop": "",
      "used": true
     },
@@ -128,9 +135,9 @@
      "used": true
     },
     {
-     "title": "ミステリと言う勿れ 1巻～16巻 田村由美 -送料無料 コミックセット-",
+     "title": "黒執事 1巻～36巻 枢やな -送料無料 コミックセット-",
      "price": 2200,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/o1257414724",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/u1257416276",
      "shop": "",
      "used": true
     }
@@ -140,29 +147,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 13,
-   "min": 2300,
-   "median": 4500,
-   "max": 17000,
+   "count": 14,
+   "min": 2400,
+   "median": 4250,
+   "max": 15500,
    "items": [
     {
-     "title": "四月は君の嘘 全巻セット 1-11巻 Coda",
-     "price": 2300,
-     "url": "https://jp.mercari.com/item/m35319594751",
+     "title": "100% 1〜14巻 全巻セット 柳沢きみお",
+     "price": 2400,
+     "url": "https://jp.mercari.com/item/m90238380100",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "ガクラン八年組 全巻セット 11巻",
-     "price": 3400,
-     "url": "https://jp.mercari.com/item/m31106209918",
+     "title": "はたらく細胞 01-06 全巻セット",
+     "price": 2500,
+     "url": "https://jp.mercari.com/item/m91224043641",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "かぐや様は告らせたい～天才たちの恋愛頭脳戦～ 1〜18巻全巻セット",
-     "price": 3600,
-     "url": "https://jp.mercari.com/item/m70365856352",
+     "title": "ハカイジュウ 1-21巻 全巻セット 本田真吾",
+     "price": 2500,
+     "url": "https://jp.mercari.com/item/m58291439376",
      "shop": "メルカリ",
      "used": true
     }
@@ -170,20 +177,20 @@
   }
  ],
  "newSummary": {
-  "min": 5500,
+  "min": 9724,
   "minSite": "rakuten",
   "minLabel": "楽天市場",
-  "minTitle": "封神演義 ＜1〜23巻完結＞ 藤崎竜",
-  "median": 18612,
+  "minTitle": "約束のネバーランド 全巻セット(1-20巻) （ジャンプコミックス） [ 出水 ぽすか ]",
+  "median": 20309,
   "siteCount": 4,
-  "itemCount": 30
+  "itemCount": 29
  },
  "usedSummary": {
-  "min": 2200,
+  "min": 2036,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "バカボンド 1巻～37巻 井上雄彦 -送料無料 コミックセット-",
-  "median": 3350,
+  "minTitle": "愛と誠 全巻セット／16巻揃 梶原一騎・ながやす巧／著 講談社漫画文庫",
+  "median": 3420,
   "siteCount": 2,
   "itemCount": 26
  },
@@ -1075,6 +1082,21 @@
     "yodobashi": 24948,
     "yahoo_auction": 2200,
     "mercari": 2300
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "newMin": 9724,
+   "newMedian": 20309,
+   "usedMin": 2036,
+   "usedMedian": 3420,
+   "sites": {
+    "rakuten": 9724,
+    "yahoo_shopping": 11154,
+    "biccamera": 20900,
+    "yodobashi": 24948,
+    "yahoo_auction": 2036,
+    "mercari": 2400
    }
   }
  ]

@@ -1,8 +1,8 @@
 {
  "slug": "used-pc",
  "term": "中古PC",
- "date": "2026-12-26",
- "capturedAt": "2026-12-25T20:10:06.666Z",
+ "date": "2026-12-27",
+ "capturedAt": "2026-12-26T20:10:06.977Z",
  "sites": [
   {
    "site": "sofmap",
@@ -46,7 +46,7 @@
    "max": 32800,
    "items": [
     {
-     "title": "クーポンで14800円 高性能 第8世代 Core i3 CPUにアップグレード中! 中古ノートパソコン Windows11 SSD128GB 中古パソコン ノート Windows11 おまかせパソコン 無線LAN DVDドライブ Offi",
+     "title": "年末クーポンで16300円 高性能 第8世代 Core i3 CPUにアップグレード中! 中古ノートパソコン Windows11 SSD128GB 中古パソコン ノート Windows11 おまかせパソコン 無線LAN DVDドライブ Of",
      "price": 19800,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmantubiz%2F10002105%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmantubiz%2Fi%2F10006722%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "マンツウオンラインショップ",
@@ -104,10 +104,10 @@
    "site": "yodobashi",
    "label": "ヨドバシ.com",
    "used": false,
-   "count": 10,
+   "count": 12,
    "min": 62640,
-   "median": 207555,
-   "max": 269800,
+   "median": 139535,
+   "max": 281780,
    "items": [
     {
      "title": "Chromebook CX14/14.0型 /インテル N50/メモリ 8GB /eMMC 64GB/ChromeOS/ピュアグレー CX1405CTA-S60592",
@@ -136,10 +136,10 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 16,
+   "count": 19,
    "min": 10000,
-   "median": 25000,
-   "max": 49800,
+   "median": 22800,
+   "max": 39999,
    "items": [
     {
      "title": "Fujitsu LIFEBOOK E Series ノートPC 本体",
@@ -149,16 +149,16 @@
      "used": true
     },
     {
-     "title": "NEC VersaPro 第8世代i5 8GB SSD256GB Win11",
-     "price": 13000,
-     "url": "https://jp.mercari.com/item/m13317018678",
+     "title": "✨️NEC VK18EAZCF SSD搭載 CPU交換済✨️",
+     "price": 10000,
+     "url": "https://jp.mercari.com/item/m30243404177",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "ヌ*I様 第10世代iCore 5 VersaPro VX-7 256G+500",
-     "price": 16500,
-     "url": "https://jp.mercari.com/item/m45052391865",
+     "title": "Lenovo V330 15.6型 テンキー i3 SSD128 Win11",
+     "price": 15800,
+     "url": "https://jp.mercari.com/item/m97373194168",
      "shop": "メルカリ",
      "used": true
     }
@@ -168,10 +168,10 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 8,
+   "count": 9,
    "min": 12100,
    "median": 22000,
-   "max": 35000,
+   "max": 50728,
    "items": [
     {
      "title": "福袋 35％OFF 大赤字宣言 Wi-Fi有 中古ノートパソコン 東芝 R35/M Core i5 4210U 8GB 256GB 高速SSD 無線LAN Windows11 Office済 即使用可",
@@ -204,16 +204,16 @@
   "minTitle": "ASUS(エイスース) 〔展示品〕 PCモニター Eye Care VY279HF [27型 ／フルHD(1920×1080) ／ワイド ／100Hz]",
   "median": 34845,
   "siteCount": 4,
-  "itemCount": 16
+  "itemCount": 18
  },
  "usedSummary": {
   "min": 10000,
   "minSite": "mercari",
   "minLabel": "メルカリ",
   "minTitle": "Fujitsu LIFEBOOK E Series ノートPC 本体",
-  "median": 23500,
+  "median": 22400,
   "siteCount": 4,
-  "itemCount": 56
+  "itemCount": 60
  },
  "history": [
   {
@@ -1104,6 +1104,21 @@
    "newMedian": 34845,
    "usedMin": 10000,
    "usedMedian": 23500,
+   "sites": {
+    "sofmap": 20545,
+    "rakuten": 32800,
+    "yahoo_shopping": 33980,
+    "yodobashi": 62640,
+    "mercari": 10000,
+    "yahoo_auction": 12100
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "newMin": 20545,
+   "newMedian": 34845,
+   "usedMin": 10000,
+   "usedMedian": 22400,
    "sites": {
     "sofmap": 20545,
     "rakuten": 32800,
