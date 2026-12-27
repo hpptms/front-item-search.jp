@@ -1,8 +1,8 @@
 {
  "slug": "used-pc",
  "term": "中古PC",
- "date": "2026-12-27",
- "capturedAt": "2026-12-26T20:10:06.977Z",
+ "date": "2026-12-28",
+ "capturedAt": "2026-12-27T20:10:07.151Z",
  "sites": [
   {
    "site": "sofmap",
@@ -60,10 +60,10 @@
      "used": true
     },
     {
-     "title": "ノートパソコン 15.6インチ SSD512GB メモリ16GB Core i5 第10世代 Microsoft Office2024付き Windows11 富士通 Lifebook A5510 ノートパソコン 中古 PC パソコン 中古",
+     "title": "レビュー投稿 5年保証｜MS Office 2024 H&B 搭載｜中古ノートパソコン Windows11 Core i5 第8世代 メモリ 8GB SSD 256GB 15.6型 HD液晶 テンキー DVDドライブ搭載｜店長厳選 LIFE",
      "price": 29800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flelib%2Fb552-i7%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flelib%2Fi%2F10000001%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "L.I.B",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fupc1114%2Fcorei5-sale%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fupc1114%2Fi%2F10002905%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "中古パソコン 遼南商店",
      "used": true
     }
    ]
@@ -104,10 +104,10 @@
    "site": "yodobashi",
    "label": "ヨドバシ.com",
    "used": false,
-   "count": 12,
+   "count": 10,
    "min": 62640,
-   "median": 139535,
-   "max": 281780,
+   "median": 207555,
+   "max": 340780,
    "items": [
     {
      "title": "Chromebook CX14/14.0型 /インテル N50/メモリ 8GB /eMMC 64GB/ChromeOS/ピュアグレー CX1405CTA-S60592",
@@ -136,29 +136,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 19,
-   "min": 10000,
-   "median": 22800,
+   "count": 13,
+   "min": 12800,
+   "median": 25000,
    "max": 39999,
    "items": [
     {
-     "title": "Fujitsu LIFEBOOK E Series ノートPC 本体",
-     "price": 10000,
-     "url": "https://jp.mercari.com/item/m74310642475",
+     "title": "NEC VersaPro VRT25/F-5 Windows 11 Pro",
+     "price": 12800,
+     "url": "https://jp.mercari.com/item/m37212999324",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "✨️NEC VK18EAZCF SSD搭載 CPU交換済✨️",
-     "price": 10000,
-     "url": "https://jp.mercari.com/item/m30243404177",
+     "title": "dynabook K2 A6K2HYT8114A ノートpc",
+     "price": 13000,
+     "url": "https://jp.mercari.com/item/m97813419196",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Lenovo V330 15.6型 テンキー i3 SSD128 Win11",
-     "price": 15800,
-     "url": "https://jp.mercari.com/item/m97373194168",
+     "title": "mouse ノートパソコン Corei5 メモリ8GB SSD128G",
+     "price": 13500,
+     "url": "https://jp.mercari.com/item/m95465595480",
      "shop": "メルカリ",
      "used": true
     }
@@ -168,18 +168,11 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 9,
-   "min": 12100,
-   "median": 22000,
-   "max": 50728,
+   "count": 11,
+   "min": 14850,
+   "median": 24000,
+   "max": 35000,
    "items": [
-    {
-     "title": "福袋 35％OFF 大赤字宣言 Wi-Fi有 中古ノートパソコン 東芝 R35/M Core i5 4210U 8GB 256GB 高速SSD 無線LAN Windows11 Office済 即使用可",
-     "price": 12100,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/k1257105010",
-     "shop": "",
-     "used": true
-    },
     {
      "title": "福袋 40％OFF 赤字覚悟 Wi-Fi有 パナソニック 中古ノートパソコン SV9RFLVS Core i5 10310U 8GB 256GB 高速SSD 無線LAN Windows11 Office済",
      "price": 14850,
@@ -189,8 +182,15 @@
     },
     {
      "title": "中古パソコン dell latitude 3500 i5 8th gen dell laptop i5 第8世代 ノートpc 中古 i5-8265U メモリ8GB ストレージ 522gb 15.6 インチ HD",
-     "price": 19000,
+     "price": 18619,
      "url": "https://auctions.yahoo.co.jp/jp/auction/s1257548324",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "中古パソコン dell latitude 3500 i5 8th gen dell laptop i5 第8世代 ノートpc 中古 i5-8265U メモリ8GB ストレージ 522gb 15.6インチ PC",
+     "price": 22000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/g1256617553",
      "shop": "",
      "used": true
     }
@@ -204,16 +204,16 @@
   "minTitle": "ASUS(エイスース) 〔展示品〕 PCモニター Eye Care VY279HF [27型 ／フルHD(1920×1080) ／ワイド ／100Hz]",
   "median": 34845,
   "siteCount": 4,
-  "itemCount": 18
+  "itemCount": 16
  },
  "usedSummary": {
-  "min": 10000,
+  "min": 12800,
   "minSite": "mercari",
   "minLabel": "メルカリ",
-  "minTitle": "Fujitsu LIFEBOOK E Series ノートPC 本体",
-  "median": 22400,
+  "minTitle": "NEC VersaPro VRT25/F-5 Windows 11 Pro",
+  "median": 24500,
   "siteCount": 4,
-  "itemCount": 60
+  "itemCount": 56
  },
  "history": [
   {
@@ -1126,6 +1126,21 @@
     "yodobashi": 62640,
     "mercari": 10000,
     "yahoo_auction": 12100
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "newMin": 20545,
+   "newMedian": 34845,
+   "usedMin": 12800,
+   "usedMedian": 24500,
+   "sites": {
+    "sofmap": 20545,
+    "rakuten": 32800,
+    "yahoo_shopping": 33980,
+    "yodobashi": 62640,
+    "mercari": 12800,
+    "yahoo_auction": 14850
    }
   }
  ]

@@ -1,8 +1,8 @@
 {
  "slug": "pokemon-sv",
  "term": "ポケモン スカーレット・バイオレット",
- "date": "2026-12-27",
- "capturedAt": "2026-12-26T20:10:06.977Z",
+ "date": "2026-12-28",
+ "capturedAt": "2026-12-27T20:10:07.151Z",
  "sites": [
   {
    "site": "yodobashi",
@@ -76,29 +76,15 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 4,
+   "count": 1,
    "min": 3878,
-   "median": 5573,
-   "max": 7777,
+   "median": 3878,
+   "max": 3878,
    "items": [
     {
      "title": "ポケットモンスター スカーレット・バイオレット ゼロの秘宝 ポケモン",
      "price": 3878,
      "url": "https://auctions.yahoo.co.jp/jp/auction/z756276632",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "多機能マクロコントローラー マイコン ポケットモンスター スカーレット バイオレット ポケモンSV",
-     "price": 4480,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z755919808",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "①Switch ジョイコン ポケモンSV 左右LR ポケットモンスター スカーレット・バイオレットエディション 赤 紫",
-     "price": 6666,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/q1257770042",
      "shop": "",
      "used": true
     }
@@ -137,9 +123,9 @@
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
   "minTitle": "ポケットモンスター スカーレット・バイオレット ゼロの秘宝 ポケモン",
-  "median": 5477,
+  "median": 4629,
   "siteCount": 2,
-  "itemCount": 5
+  "itemCount": 2
  },
  "history": [
   {
@@ -984,6 +970,20 @@
    "newMedian": 5980,
    "usedMin": 3878,
    "usedMedian": 5477,
+   "sites": {
+    "yodobashi": 3460,
+    "rakuten": 3500,
+    "yahoo_shopping": 8400,
+    "yahoo_auction": 3878,
+    "mercari": 5380
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "newMin": 3460,
+   "newMedian": 5980,
+   "usedMin": 3878,
+   "usedMedian": 4629,
    "sites": {
     "yodobashi": 3460,
     "rakuten": 3500,

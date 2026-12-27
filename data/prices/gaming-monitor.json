@@ -1,41 +1,9 @@
 {
  "slug": "gaming-monitor",
  "term": "ゲーミングモニター",
- "date": "2026-12-27",
- "capturedAt": "2026-12-26T20:10:06.977Z",
+ "date": "2026-12-28",
+ "capturedAt": "2026-12-27T20:10:07.151Z",
  "sites": [
-  {
-   "site": "yahoo_shopping",
-   "label": "Yahoo!ショッピング",
-   "used": false,
-   "count": 20,
-   "min": 10980,
-   "median": 21390,
-   "max": 64980,
-   "items": [
-    {
-     "title": "モニター 23.8インチ 144Hz FHD IPS フリッカーレス MAXZEN pcモニター ゲーミングモニター 23.8型 フルHD ノングレア HDMI MJM24IC01",
-     "price": 10980,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F4571495436712.html",
-     "shop": "XPRICE Yahoo!店",
-     "used": false
-    },
-    {
-     "title": "期間限定ポイント5倍！ ゲーミングモニター 24.5インチ モニター MAXZEN ディスプレイ FHD 240Hz 1ms フリッカーフリー ブルーライトカット MGM25IC04-F240",
-     "price": 13980,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F4571495438198.html",
-     "shop": "XPRICE Yahoo!店",
-     "used": false
-    },
-    {
-     "title": "JAPANNEXT 23.8インチ IPSパネル搭載 144Hz/0.5ms(MPRT)対応 フルHD解像度 ゲーミングモニター JN-Ei238G144F ジャパンネクスト",
-     "price": 14270,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjapannext%2F4589511174043.html",
-     "shop": "JAPANNEXTオンラインストア",
-     "used": false
-    }
-   ]
-  },
   {
    "site": "rakuten",
    "label": "楽天市場",
@@ -72,9 +40,9 @@
    "site": "yodobashi",
    "label": "ヨドバシ.com",
    "used": false,
-   "count": 19,
+   "count": 20,
    "min": 13480,
-   "median": 27220,
+   "median": 29890,
    "max": 149800,
    "items": [
     {
@@ -85,17 +53,49 @@
      "used": false
     },
     {
-     "title": "液晶モニター/ASUS Eye Care/24.5型/フルHD（1920×1080）/IPSパネル/ノングレア/120Hz/1ms（MPRT）/HDMI×1 VGA×1/スピーカー内蔵/国内正規品 VA259HGA",
-     "price": 14300,
-     "url": "https://www.yodobashi.com/product/100000001009296629/",
+     "title": "ゲーミングモニター/24.5型/IPS/144Hz/1ms/フルHD：120Hz接続/2年保証 JN-IPS245G144F-Y",
+     "price": 15980,
+     "url": "https://www.yodobashi.com/product/100000001009352113/",
      "shop": "",
      "used": false
     },
     {
-     "title": "ゲーミングモニター 24.5インチ VAパネル搭載 240Hz/1ms（MPRT） フルHD（1920×1080） HDMI DisplayPort HDR PS5 フルHD：120Hz接続 2年保証 JN-V245G240F",
-     "price": 15370,
-     "url": "https://www.yodobashi.com/product/100000001009817217/",
+     "title": "ゲーミングモニター/24.5型/IPS/144Hz/1ms/フルHD：120Hz接続/2年保証 JN-IPS245G144F-Y",
+     "price": 15980,
+     "url": "https://www.yodobashi.com/product/100000001009352113/",
      "shop": "",
+     "used": false
+    }
+   ]
+  },
+  {
+   "site": "yahoo_shopping",
+   "label": "Yahoo!ショッピング",
+   "used": false,
+   "count": 19,
+   "min": 13980,
+   "median": 20980,
+   "max": 64980,
+   "items": [
+    {
+     "title": "期間限定ポイント5倍！ ゲーミングモニター 24.5インチ モニター MAXZEN ディスプレイ FHD 240Hz 1ms フリッカーフリー ブルーライトカット MGM25IC04-F240",
+     "price": 13980,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F4571495438198.html",
+     "shop": "XPRICE Yahoo!店",
+     "used": false
+    },
+    {
+     "title": "JAPANNEXT 23.8インチ IPSパネル搭載 144Hz/0.5ms(MPRT)対応 フルHD解像度 ゲーミングモニター JN-Ei238G144F ジャパンネクスト",
+     "price": 14270,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjapannext%2F4589511174043.html",
+     "shop": "JAPANNEXTオンラインストア",
+     "used": false
+    },
+    {
+     "title": "期間限定ポイント10倍！ ゲーミングモニター 23.8インチ MAXZEN ホワイト 180Hz FHD (1920×1080) ブルーライトカット フリッカーフリー MGM24CH01-F180-WH",
+     "price": 15480,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F4571495438174.html",
+     "shop": "総合通販PREMOA Yahoo!店",
      "used": false
     }
    ]
@@ -138,7 +138,7 @@
    "used": false,
    "count": 20,
    "min": 16760,
-   "median": 37949,
+   "median": 43889,
    "max": 188800,
    "items": [
     {
@@ -232,10 +232,10 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 14,
+   "count": 15,
    "min": 8000,
-   "median": 9550,
-   "max": 17800,
+   "median": 11800,
+   "max": 15500,
    "items": [
     {
      "title": "KTC 24.5インチ ゲーミングモニター",
@@ -245,16 +245,16 @@
      "used": true
     },
     {
-     "title": "ゲーミングモニター",
+     "title": "Acer KG251Q 24.5インチ ゲーミングモニター 165Hz",
      "price": 8000,
-     "url": "https://jp.mercari.com/item/m47925736402",
+     "url": "https://jp.mercari.com/item/m28324905502",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Pixio PXC243 湾曲ゲーミングモニター 本体",
+     "title": "MSI MAG 244F ゲーミングモニター",
      "price": 8000,
-     "url": "https://jp.mercari.com/item/m52033479772",
+     "url": "https://jp.mercari.com/item/m33371934602",
      "shop": "メルカリ",
      "used": true
     }
@@ -264,29 +264,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 10,
-   "min": 8500,
-   "median": 11490,
-   "max": 18800,
+   "count": 12,
+   "min": 8800,
+   "median": 10890,
+   "max": 24500,
    "items": [
     {
-     "title": "IODATA ゲーミングモニター 24.5インチ GigaCrysta GD251SH 120Hz PS5対応 アイオーデータ",
-     "price": 8500,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/q1256854855",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "Lenovo レノボ Legion R27q-30 67B4GAC1 ゲーミングモニター 液晶 ディスプレイ 2023年製 ブラック 261215RM380057",
+     "title": "iiyama ProLite GB2888UHSU PL2888UH 28インチ 4K 液晶ディスプレイ ゲーミングモニター",
      "price": 8800,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/d1257198188",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/s1256251436",
      "shop": "",
      "used": true
     },
     {
-     "title": "★未開封品ACER KG251QP3bmiipx 24.5インチ 1920×1080 180Hz VAパネル採用 Nitro KG1ゲーミングモニター/4515777611206-2210445",
-     "price": 9500,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/g1257240258",
+     "title": "MSI MAG 276CXF 湾曲モニター 27インチ フルHD ゲーミングモニター 2025年製 中古 楽 W11967772",
+     "price": 8943,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/p1256468990",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "IODATA EX-LDGCWF291SDB GigaCrysta 29インチ ウルトラワイド ゲーミングモニター アイオーデータ 中古 S11976204",
+     "price": 9405,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/m1257409701",
      "shop": "",
      "used": true
     }
@@ -294,10 +294,10 @@
   }
  ],
  "newSummary": {
-  "min": 10980,
-  "minSite": "yahoo_shopping",
-  "minLabel": "Yahoo!ショッピング",
-  "minTitle": "モニター 23.8インチ 144Hz FHD IPS フリッカーレス MAXZEN pcモニター ゲーミングモニター 23.8型 フルHD ノングレア HDMI MJM24IC01",
+  "min": 11999,
+  "minSite": "rakuten",
+  "minLabel": "楽天市場",
+  "minTitle": "☆仕事～ゲーム 一台で全般対応！モニター 23.8インチ 21.5インチ 24.5インチ 27インチ ゲーミングモニター 1ms HDMI フルHD 非光沢 薄型2mmベゼル 液晶 pcモニター パソコンモニター HDR/チルト/スピーカー",
   "median": 34300,
   "siteCount": 7,
   "itemCount": 125
@@ -307,9 +307,9 @@
   "minSite": "mercari",
   "minLabel": "メルカリ",
   "minTitle": "KTC 24.5インチ ゲーミングモニター",
-  "median": 10520,
+  "median": 11345,
   "siteCount": 2,
-  "itemCount": 24
+  "itemCount": 27
  },
  "history": [
   {
@@ -1423,6 +1423,24 @@
     "edion": 31801,
     "mercari": 8000,
     "yahoo_auction": 8500
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "newMin": 11999,
+   "newMedian": 34300,
+   "usedMin": 8000,
+   "usedMedian": 11345,
+   "sites": {
+    "rakuten": 11999,
+    "yodobashi": 13480,
+    "yahoo_shopping": 13980,
+    "biccamera": 16445,
+    "sofmap": 16760,
+    "joshin": 18867,
+    "edion": 31801,
+    "mercari": 8000,
+    "yahoo_auction": 8800
    }
   }
  ]

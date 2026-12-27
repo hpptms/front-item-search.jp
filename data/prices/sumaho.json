@@ -1,17 +1,17 @@
 {
  "slug": "sumaho",
  "term": "スマホ",
- "date": "2026-12-27",
- "capturedAt": "2026-12-26T20:10:06.977Z",
+ "date": "2026-12-28",
+ "capturedAt": "2026-12-27T20:10:07.151Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 16,
+   "count": 17,
    "min": 21500,
-   "median": 41490,
-   "max": 156700,
+   "median": 39980,
+   "max": 142980,
    "items": [
     {
      "title": "＼楽天ランキング入賞／ 「新品」SIMフリー Galaxy A25 5G スマホ 本体 simフリー スマホ本体 64GB au版/SoftBank版/ドコモ版/Y!Mobile版 SCG33 / SC-53F ブルー/ライトブルー/ブラッ",
@@ -41,10 +41,17 @@
    "label": "Yahoo!ショッピング",
    "used": false,
    "count": 7,
-   "min": 23254,
+   "min": 22500,
    "median": 30800,
    "max": 259800,
    "items": [
+    {
+     "title": "SIMフリー スマホ モトローラ motorola moto g06 PB9B0014JP スマートフォン Android メモリ 4GB 128GB タペストリーブルー",
+     "price": 22500,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftry3%2F4582239434185.html",
+     "shop": "トライスリー",
+     "used": false
+    },
     {
      "title": "新品未開封品 Ymobile版SIMフリー Galaxy A25 5G SM-A253Z ブルー 4549046149640",
      "price": 23254,
@@ -57,13 +64,6 @@
      "price": 26800,
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Femedama%2F6939093046333.html",
      "shop": "カメラのキタムラヤフー店",
-     "used": false
-    },
-    {
-     "title": "新品未使用品 docomo版SIMフリー FCNT arrows We3 F-52G ライトブルー 4942857251722",
-     "price": 26814,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpanda-mobile%2F4942857251722-s.html",
-     "shop": "panda mobile",
      "used": false
     }
    ]
@@ -86,14 +86,14 @@
     },
     {
      "title": "AQUOS wish6/6.6インチ/Dimensity 6300/RAM 4GB/ROM 128GB/Android 16/SIMフリースマートフォン/キヌ SH-M36-W",
-     "price": 54340,
+     "price": 54220,
      "url": "https://www.yodobashi.com/product/100000001010197976/",
      "shop": "",
      "used": false
     },
     {
      "title": "AQUOS wish6/6.6インチ/Dimensity 6300/RAM 4GB/ROM 128GB/Android 16/SIMフリースマートフォン/スミ SH-M36-B",
-     "price": 54340,
+     "price": 54220,
      "url": "https://www.yodobashi.com/product/100000001010197975/",
      "shop": "",
      "used": false
@@ -139,7 +139,7 @@
    "count": 10,
    "min": 60383,
    "median": 80975,
-   "max": 164968,
+   "max": 163455,
    "items": [
     {
      "title": "Xiaomi｜シャオミ REDMI（レッドミ） Note 15 Pro 5G Titanium Gray 8G+256G SIMフリースマートフォン Titanium Gray",
@@ -150,14 +150,14 @@
     },
     {
      "title": "Xiaomi｜シャオミ REDMI（レッドミ） Note 15 Pro 5G Titanium Gray 8G+512G SIMフリースマートフォン Titanium Gray",
-     "price": 68608,
+     "price": 69884,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F6932554485146%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15335393%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "楽天ビック(ビックカメラ×楽天)",
      "used": false
     },
     {
      "title": "Xiaomi｜シャオミ REDMI（レッドミ） Note 15 Pro 5G Black 8G+512G SIMフリースマートフォン Black",
-     "price": 68608,
+     "price": 69884,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F6932554478490%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15335395%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "楽天ビック(ビックカメラ×楽天)",
      "used": false
@@ -211,29 +211,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 13,
-   "min": 12000,
-   "median": 30000,
-   "max": 77800,
+   "count": 6,
+   "min": 10800,
+   "median": 37400,
+   "max": 85000,
    "items": [
     {
-     "title": "HUAWEI P30 Pro HW-02L 本体 docomo",
-     "price": 12000,
-     "url": "https://jp.mercari.com/item/m37113386510",
+     "title": "Motorola moto g32 128GB シルバー SIMフリー",
+     "price": 10800,
+     "url": "https://jp.mercari.com/item/m96635738489",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "iPhone 13 128GB グリーン SIMフリー 本体 動作確認済",
-     "price": 12700,
-     "url": "https://jp.mercari.com/item/m88566869026",
+     "title": "iphone12 初期化済み 64GB ホワイト SIMフリー 本体",
+     "price": 15000,
+     "url": "https://jp.mercari.com/item/m69689713480",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Xiaomi Redmi Note 11 Pro 5G SIMフリー 128GB",
-     "price": 16980,
-     "url": "https://jp.mercari.com/item/m57263054638",
+     "title": "Apple iPhone 11 グリーン 本体 64GB",
+     "price": 18800,
+     "url": "https://jp.mercari.com/item/m76318834890",
      "shop": "メルカリ",
      "used": true
     }
@@ -243,22 +243,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 2,
-   "min": 12050,
-   "median": 21025,
-   "max": 30000,
+   "count": 3,
+   "min": 16800,
+   "median": 17500,
+   "max": 18000,
    "items": [
     {
-     "title": "Apple iPhone 13 128GB SIMフリー 本体のみ",
-     "price": 12050,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/x1257737623",
+     "title": "motorola moto g06 ローレルオーク 4GB/128G PB9B0013JP SIMフリー",
+     "price": 16800,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/j1257728751",
      "shop": "",
      "used": true
     },
     {
-     "title": "Google Pixel 8 128GB SIMフリー オブシディアン",
-     "price": 30000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/h1257129250",
+     "title": "OPPO Reno9A ナイトブラック SIMフリー(IIJmio版) 128GB CPH2523 おまけ付き",
+     "price": 17500,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/k1257874973",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "nubia S2 Y!mobile版 SIMフリー スマートフォン 本体 ホワイト",
+     "price": 18000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/b1255943681",
      "shop": "",
      "used": true
     }
@@ -272,16 +279,16 @@
   "minTitle": "＼楽天ランキング入賞／ 「新品」SIMフリー Galaxy A25 5G スマホ 本体 simフリー スマホ本体 64GB au版/SoftBank版/ドコモ版/Y!Mobile版 SCG33 / SC-53F ブルー/ライトブルー/ブラッ",
   "median": 75565,
   "siteCount": 7,
-  "itemCount": 62
+  "itemCount": 63
  },
  "usedSummary": {
-  "min": 12000,
+  "min": 10800,
   "minSite": "mercari",
   "minLabel": "メルカリ",
-  "minTitle": "HUAWEI P30 Pro HW-02L 本体 docomo",
-  "median": 30000,
+  "minTitle": "Motorola moto g32 128GB シルバー SIMフリー",
+  "median": 37400,
   "siteCount": 3,
-  "itemCount": 24
+  "itemCount": 20
  },
  "history": [
   {
@@ -1389,6 +1396,24 @@
     "joshin": 77880,
     "mercari": 12000,
     "yahoo_auction": 12050
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "newMin": 21500,
+   "newMedian": 75565,
+   "usedMin": 10800,
+   "usedMedian": 37400,
+   "sites": {
+    "rakuten": 21500,
+    "yahoo_shopping": 22500,
+    "yodobashi": 31430,
+    "edion": 59300,
+    "biccamera": 60383,
+    "sofmap": 66330,
+    "joshin": 77880,
+    "mercari": 10800,
+    "yahoo_auction": 16800
    }
   }
  ]

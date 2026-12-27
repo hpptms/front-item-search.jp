@@ -1,16 +1,16 @@
 {
  "slug": "macbook",
  "term": "MacBook",
- "date": "2026-12-27",
- "capturedAt": "2026-12-26T20:10:06.977Z",
+ "date": "2026-12-28",
+ "capturedAt": "2026-12-27T20:10:07.151Z",
  "sites": [
   {
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 5,
+   "count": 7,
    "min": 119000,
-   "median": 149999,
+   "median": 189500,
    "max": 233800,
    "items": [
     {
@@ -42,7 +42,7 @@
    "used": false,
    "count": 18,
    "min": 119800,
-   "median": 278800,
+   "median": 296800,
    "max": 499800,
    "items": [
     {
@@ -74,7 +74,7 @@
    "used": false,
    "count": 7,
    "min": 137800,
-   "median": 204850,
+   "median": 204380,
    "max": 474800,
    "items": [
     {
@@ -104,29 +104,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 12,
-   "min": 25884,
-   "median": 60250,
-   "max": 93002,
+   "count": 15,
+   "min": 29800,
+   "median": 84241,
+   "max": 187000,
    "items": [
     {
-     "title": "美品!!メーカー保証あり!! Apple MDHE4J/A Apple MacBook Air M5 RAM:16GB SSD:512GB 格安1円START!! MA-J724404-C 関西",
-     "price": 25884,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/q1257729361",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "MacBook Pro 15インチ 2017 i7 16GB 512GB 充電9回",
+     "title": "MacBook Pro 13-inch 2017",
      "price": 29800,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/d1257670334",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/m1255977427",
      "shop": "",
      "used": true
     },
     {
-     "title": "Macbook Pro 2020 メモリ32GB Co512GBre i7 (2.3GHz) クアッドコア 512GB battery service recommended タッチバー若干難あり",
-     "price": 42000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/r1257763439",
+     "title": "Apple MacBook Pro 15インチ 2019 i7 (6コア12スレッド 9750H) メモリ16GB SSD256GB シルバー MV922J/A",
+     "price": 29800,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/g1257733586",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "Apple MacBook Pro 16-inch 2019 ノートPC i7 9750H 16GB SSD 512GB Pro 5300M Sonoma 中古 T11833454",
+     "price": 33110,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/r1257543375",
      "shop": "",
      "used": true
     }
@@ -136,22 +136,15 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 9,
-   "min": 30000,
-   "median": 57500,
-   "max": 158000,
+   "count": 13,
+   "min": 30800,
+   "median": 50000,
+   "max": 143800,
    "items": [
     {
-     "title": "Apple MacBook Air M1 13インチ 本体 ゴールド",
-     "price": 30000,
-     "url": "https://jp.mercari.com/item/m65757799482",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "Apple MacBook Pro 13インチ A2159 本体",
-     "price": 33000,
-     "url": "https://jp.mercari.com/item/m51747489026",
+     "title": "MacBook Pro Core i7 16GB SSD256GB Touch付",
+     "price": 30800,
+     "url": "https://jp.mercari.com/item/m86313701711",
      "shop": "メルカリ",
      "used": true
     },
@@ -159,6 +152,13 @@
      "title": "Apple MacBook 本体",
      "price": 35000,
      "url": "https://jp.mercari.com/item/m45609900682",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "MacBook Air13インチ ゴールド ピンク",
+     "price": 38000,
+     "url": "https://jp.mercari.com/item/m99586145630",
      "shop": "メルカリ",
      "used": true
     }
@@ -170,18 +170,18 @@
   "minSite": "yahoo_shopping",
   "minLabel": "Yahoo!ショッピング",
   "minTitle": "Appple MacBook NEO MHFA4J/A | アップル マックブック ノートパソコン 軽量 初心者 学生 新生活 新社会人 入学祝い プレゼント 大容量",
-  "median": 204850,
+  "median": 204380,
   "siteCount": 3,
-  "itemCount": 30
+  "itemCount": 32
  },
  "usedSummary": {
-  "min": 25884,
+  "min": 29800,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "美品!!メーカー保証あり!! Apple MDHE4J/A Apple MacBook Air M5 RAM:16GB SSD:512GB 格安1円START!! MA-J724404-C 関西",
-  "median": 86450,
+  "minTitle": "MacBook Pro 13-inch 2017",
+  "median": 99871,
   "siteCount": 4,
-  "itemCount": 32
+  "itemCount": 38
  },
  "history": [
   {
@@ -1062,6 +1062,20 @@
     "rakuten": 137800,
     "yahoo_auction": 25884,
     "mercari": 30000
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "newMin": 119000,
+   "newMedian": 204380,
+   "usedMin": 29800,
+   "usedMedian": 99871,
+   "sites": {
+    "yahoo_shopping": 119000,
+    "yodobashi": 119800,
+    "rakuten": 137800,
+    "yahoo_auction": 29800,
+    "mercari": 30800
    }
   }
  ]

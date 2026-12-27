@@ -1,41 +1,9 @@
 {
  "slug": "nike-sneakers",
  "term": "スニーカー ナイキ",
- "date": "2026-12-27",
- "capturedAt": "2026-12-26T20:10:06.977Z",
+ "date": "2026-12-28",
+ "capturedAt": "2026-12-27T20:10:07.151Z",
  "sites": [
-  {
-   "site": "rakuten",
-   "label": "楽天市場",
-   "used": false,
-   "count": 19,
-   "min": 3290,
-   "median": 8096,
-   "max": 16940,
-   "items": [
-    {
-     "title": "ナイキ（NIKE）（キッズ）ジュニア スポーツシューズ スニーカー コスミック ランナー GS HM4402-001",
-     "price": 3290,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsupersportsxebio%2F108748203011%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsupersportsxebio%2Fi%2F21222000%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "SuperSportsXEBIO楽天市場支店",
-     "used": false
-    },
-    {
-     "title": "NIKE スニーカー ナイキ メンズ デファイ HM9594 002 Nike Run Defy",
-     "price": 4400,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftry%2F4-nc-m-hm9594-002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftry%2Fi%2F10036071%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "つるや",
-     "used": false
-    },
-    {
-     "title": "ナイキ（NIKE）（メンズ）スポーツシューズ ランニングシューズ レボリューション 8 イージーオン ブラック HQ2414-001 スニーカー",
-     "price": 4490,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsupersportsxebio%2F108934362011%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsupersportsxebio%2Fi%2F21263383%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "SuperSportsXEBIO楽天市場支店",
-     "used": false
-    }
-   ]
-  },
   {
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
@@ -43,7 +11,7 @@
    "count": 20,
    "min": 3795,
    "median": 8301,
-   "max": 19404,
+   "max": 20130,
    "items": [
     {
      "title": "ナイキ(NIKE) ジュニアスニーカー 25HO スターランナー5 GS HF7004-001",
@@ -64,6 +32,38 @@
      "price": 4928,
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftry-group%2F4-nc-m-hj9198-003.html",
      "shop": "つるや 靴のTSURUYA",
+     "used": false
+    }
+   ]
+  },
+  {
+   "site": "rakuten",
+   "label": "楽天市場",
+   "used": false,
+   "count": 19,
+   "min": 4180,
+   "median": 8096,
+   "max": 16940,
+   "items": [
+    {
+     "title": "NIKE ナイキ スニーカー レディース レボリューション 8 HJ8485 ナイキ Nike Revolution 8 ランニング",
+     "price": 4180,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftry%2F4-nc-w-hj8485-001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftry%2Fi%2F10036385%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "つるや",
+     "used": false
+    },
+    {
+     "title": "NIKE スニーカー メンズ ナイキ ラン デファイ HM9594 004 ランニング Nike Run Defy",
+     "price": 4400,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftry%2F4-nc-m-hm9594-004%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftry%2Fi%2F10036022%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "つるや",
+     "used": false
+    },
+    {
+     "title": "ナイキ（NIKE）（メンズ）スポーツシューズ ランニングシューズ レボリューション 8 イージーオン ブラック HQ2414-001 スニーカー",
+     "price": 4490,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsupersportsxebio%2F108934362011%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsupersportsxebio%2Fi%2F21263383%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "SuperSportsXEBIO楽天市場支店",
      "used": false
     }
    ]
@@ -104,22 +104,15 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 17,
-   "min": 3200,
-   "median": 4500,
-   "max": 10500,
+   "count": 16,
+   "min": 3000,
+   "median": 6300,
+   "max": 16000,
    "items": [
     {
-     "title": "NIKE ナイキ ブラックスニーカー 23cm",
-     "price": 3200,
-     "url": "https://jp.mercari.com/item/m93707819946",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "NIKE ナイキ スニーカー 28cm ネイビー グレー ホワイト 美品",
-     "price": 3800,
-     "url": "https://jp.mercari.com/item/m76353338047",
+     "title": "NIKEスニーカー",
+     "price": 3000,
+     "url": "https://jp.mercari.com/item/m98444160469",
      "shop": "メルカリ",
      "used": true
     },
@@ -129,6 +122,13 @@
      "url": "https://jp.mercari.com/item/m88895943815",
      "shop": "メルカリ",
      "used": true
+    },
+    {
+     "title": "ナイキエアマックスNIKEAIRMAXスニーカー国旗メンズ26.5希少柄綺麗美品",
+     "price": 4100,
+     "url": "https://jp.mercari.com/item/m95275159400",
+     "shop": "メルカリ",
+     "used": true
     }
    ]
   },
@@ -136,29 +136,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 15,
-   "min": 3200,
-   "median": 4800,
-   "max": 15000,
+   "count": 14,
+   "min": 3300,
+   "median": 5970,
+   "max": 13200,
    "items": [
     {
-     "title": "NIKE AIR FORCE 1 LOW 07 YEAR OF THE DRAGON ナイキ エア フォース ワン チャイニーズニューイヤー FZ5052-131 メンズ 26.5cm",
-     "price": 3200,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/b1257604199",
+     "title": "ナイキ NIKE エア マックス 90 AIR MAX スニーカー シューズ US8 26.0cm 黒 ブラック CN8490-003 /AN メンズ",
+     "price": 3300,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/h1252851427",
      "shop": "",
      "used": true
     },
     {
-     "title": "NIKE SPACE HIPPIE 01 ナイキ スペースヒッピー 01 スニーカー",
-     "price": 3500,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/d1255981522",
+     "title": "K■ ナイキ/NIKE 315123 AIR FORCE 1 MID エアフォース スニーカー/白/MENS■28",
+     "price": 3300,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/s1256380904",
      "shop": "",
      "used": true
     },
     {
-     "title": "ナイキ プレゲーム ミュール マインド 001 メンズ SIZE M 8 NIKE",
-     "price": 3850,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/x1257786060",
+     "title": "スニーカー2足セット 新品リーバイス 美品ナイキ NIKE Levi's",
+     "price": 3480,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/h1257892142",
      "shop": "",
      "used": true
     }
@@ -166,22 +166,22 @@
   }
  ],
  "newSummary": {
-  "min": 3290,
-  "minSite": "rakuten",
-  "minLabel": "楽天市場",
-  "minTitle": "ナイキ（NIKE）（キッズ）ジュニア スポーツシューズ スニーカー コスミック ランナー GS HM4402-001",
+  "min": 3795,
+  "minSite": "yahoo_shopping",
+  "minLabel": "Yahoo!ショッピング",
+  "minTitle": "ナイキ(NIKE) ジュニアスニーカー 25HO スターランナー5 GS HF7004-001",
   "median": 8301,
   "siteCount": 3,
   "itemCount": 46
  },
  "usedSummary": {
-  "min": 3200,
+  "min": 3000,
   "minSite": "mercari",
   "minLabel": "メルカリ",
-  "minTitle": "NIKE ナイキ ブラックスニーカー 23cm",
-  "median": 4650,
+  "minTitle": "NIKEスニーカー",
+  "median": 6135,
   "siteCount": 2,
-  "itemCount": 32
+  "itemCount": 30
  },
  "history": [
   {
@@ -1047,6 +1047,20 @@
     "joshin": 5980,
     "mercari": 3200,
     "yahoo_auction": 3200
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "newMin": 3795,
+   "newMedian": 8301,
+   "usedMin": 3000,
+   "usedMedian": 6135,
+   "sites": {
+    "yahoo_shopping": 3795,
+    "rakuten": 4180,
+    "joshin": 5980,
+    "mercari": 3000,
+    "yahoo_auction": 3300
    }
   }
  ]

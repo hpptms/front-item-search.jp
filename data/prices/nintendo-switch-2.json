@@ -1,8 +1,8 @@
 {
  "slug": "nintendo-switch-2",
  "term": "Nintendo Switch 2",
- "date": "2026-12-27",
- "capturedAt": "2026-12-26T20:10:06.977Z",
+ "date": "2026-12-28",
+ "capturedAt": "2026-12-27T20:10:07.151Z",
  "sites": [
   {
    "site": "rakuten",
@@ -10,7 +10,7 @@
    "used": false,
    "count": 16,
    "min": 52800,
-   "median": 60874,
+   "median": 60839,
    "max": 67860,
    "items": [
     {
@@ -54,7 +54,7 @@
     },
     {
      "title": "Nintendo Switch 2 日本語・国内専用 BEE-S-KB6CA 本体 任天堂 スイッチ2 平日14時までのご注文で当日発送 全国送料無料（一部地域を除く）",
-     "price": 59770,
+     "price": 59670,
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flight-hikari%2F4902370553024.html",
      "shop": "らいぶshop",
      "used": false
@@ -136,29 +136,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 15,
-   "min": 42500,
-   "median": 51980,
-   "max": 60000,
+   "count": 16,
+   "min": 41000,
+   "median": 48500,
+   "max": 57000,
    "items": [
     {
-     "title": "Nintendo Switch2 本体 スプラトゥーン レイターズ セット 日本語・国内専用 初期化/動作確認済 スイッチ2",
-     "price": 42500,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/l1257498089",
+     "title": "☆Nintendo Switch2☆初期化済み☆日本国内専用☆ニンテンドースイッチ2☆",
+     "price": 41000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/x1257648044",
      "shop": "",
      "used": true
     },
     {
-     "title": "即日発送 Nintendo Switch2 本体 日本語・国内専用版 ニンテンドースイッチ2 本体",
-     "price": 45000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/k1256905580",
+     "title": "Nintendo Switch2 スイッチ 本体 Joy-Con2 セット 任天堂 ニンテンドー SWITCH ゲーム機",
+     "price": 43000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z757001902",
      "shop": "",
      "used": true
     },
     {
-     "title": "Nintendo Switch2 スイッチ2 日本語・国内専用 任天堂",
-     "price": 46800,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/g1257542531",
+     "title": "ニンテンドースイッチ2 日本語・国内専用 中古動作品",
+     "price": 43500,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/j1257663673",
      "shop": "",
      "used": true
     }
@@ -168,29 +168,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 15,
-   "min": 49000,
-   "median": 52000,
-   "max": 56800,
+   "count": 12,
+   "min": 42000,
+   "median": 50400,
+   "max": 54900,
    "items": [
     {
+     "title": "Nintendo Switch2 日本語・国内専用",
+     "price": 42000,
+     "url": "https://jp.mercari.com/item/m50178342050",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "Switch 2 日本語・国内専用 付属品完備",
+     "price": 45000,
+     "url": "https://jp.mercari.com/item/m99437281138",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
      "title": "Nintendo Switch 2 本体",
-     "price": 49000,
-     "url": "https://jp.mercari.com/item/m59197054474",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "任天堂 Switch２ スイッチ２ 本体とJoy-Con２",
-     "price": 49999,
-     "url": "https://jp.mercari.com/item/m57985038268",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "Nintendo Switch 2(日本語/国内専用) マリオカート ワールド…",
-     "price": 50000,
-     "url": "https://jp.mercari.com/item/m25741141501",
+     "price": 46999,
+     "url": "https://jp.mercari.com/item/m36945740773",
      "shop": "メルカリ",
      "used": true
     }
@@ -207,13 +207,13 @@
   "itemCount": 37
  },
  "usedSummary": {
-  "min": 42500,
+  "min": 41000,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "Nintendo Switch2 本体 スプラトゥーン レイターズ セット 日本語・国内専用 初期化/動作確認済 スイッチ2",
-  "median": 51990,
+  "minTitle": "☆Nintendo Switch2☆初期化済み☆日本国内専用☆ニンテンドースイッチ2☆",
+  "median": 49450,
   "siteCount": 2,
-  "itemCount": 30
+  "itemCount": 28
  },
  "history": [
   {
@@ -1158,6 +1158,21 @@
     "joshin": 59980,
     "yahoo_auction": 42500,
     "mercari": 49000
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "newMin": 52800,
+   "newMedian": 62173,
+   "usedMin": 41000,
+   "usedMedian": 49450,
+   "sites": {
+    "rakuten": 52800,
+    "yahoo_shopping": 59499,
+    "yodobashi": 59980,
+    "joshin": 59980,
+    "yahoo_auction": 41000,
+    "mercari": 42000
    }
   }
  ]
