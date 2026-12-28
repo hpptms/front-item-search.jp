@@ -1,38 +1,70 @@
 {
  "slug": "mario-kart-8-deluxe",
  "term": "マリオカート8 デラックス",
- "date": "2026-12-28",
- "capturedAt": "2026-12-27T20:10:07.151Z",
+ "date": "2026-12-29",
+ "capturedAt": "2026-12-28T20:10:06.441Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 15,
-   "min": 3980,
-   "median": 5890,
+   "count": 16,
+   "min": 4202,
+   "median": 5825,
    "max": 6240,
    "items": [
-    {
-     "title": "マリオカート8 デラックスソフト:ニンテンドーSwitchソフト／任天堂キャラクター・ゲーム",
-     "price": 3980,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgeoonline1%2F515310102%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgeoonline1%2Fi%2F11773843%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "ゲオオンラインストア 楽天市場店",
-     "used": false
-    },
-    {
-     "title": "Switch マリオカート8 デラックス (ニンテンドースイッチ)",
-     "price": 4066,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frenet3%2F0012548771%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frenet3%2Fi%2F11168108%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "ネットオフ楽天市場支店",
-     "used": false
-    },
     {
      "title": "任天堂 『マリオカート8 デラックス』HAC-P-AABPA Switch ゲームソフト 1週間保証",
      "price": 4202,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftakayama78%2F4902370536486%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftakayama78%2Fi%2F10869226%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "高山質店",
      "used": false
+    },
+    {
+     "title": "マリオカート8 デラックス／NintendoSwitch",
+     "price": 4719,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbookoffonline%2F0018833151%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbookoffonline%2Fi%2F15001205%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "ブックオフ 楽天市場店",
+     "used": false
+    },
+    {
+     "title": "[Switch] マリオカート8 デラックス(Mariokart 8 deluxe) 任天堂 (20170428)",
+     "price": 5348,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmediaworldkaitoriworld%2F10460004001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmediaworldkaitoriworld%2Fi%2F10165740%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "メディアワールド 販売&買取SHOP",
+     "used": false
+    }
+   ]
+  },
+  {
+   "site": "yahoo_shopping",
+   "label": "Yahoo!ショッピング",
+   "used": false,
+   "count": 11,
+   "min": 4719,
+   "median": 5900,
+   "max": 6240,
+   "items": [
+    {
+     "title": "マリオカート8 デラックス/NintendoSwitch",
+     "price": 4719,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbookoffonline%2F0018833151.html",
+     "shop": "ブックオフ1号館 ヤフーショッピング店",
+     "used": false
+    },
+    {
+     "title": "マリオカート8 デラックス Nintendo Switch",
+     "price": 4980,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fexcellar%2F1350002708.html",
+     "shop": "エクセラー",
+     "used": false
+    },
+    {
+     "title": "『中古即納』{Switch} マリオカート8 デラックス(Mariokart 8 deluxe) 任天堂 (20170428)",
+     "price": 5096,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmediaworld-plus%2F10460004001.html",
+     "shop": "メディアワールドプラス",
+     "used": true
     }
    ]
   },
@@ -50,38 +82,6 @@
      "price": 5890,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4902370536485%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10393262%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "エディオン 楽天市場店",
-     "used": false
-    }
-   ]
-  },
-  {
-   "site": "yahoo_shopping",
-   "label": "Yahoo!ショッピング",
-   "used": false,
-   "count": 9,
-   "min": 5900,
-   "median": 5980,
-   "max": 6880,
-   "items": [
-    {
-     "title": "『中古即納』{Switch} マリオカート8 デラックス(Mariokart 8 deluxe) 任天堂 (20170428)",
-     "price": 5096,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmediaworld-plus%2F10460004001.html",
-     "shop": "メディアワールドプラス",
-     "used": true
-    },
-    {
-     "title": "『中古即納』{Switch} マリオカート8 デラックス(Mariokart 8 deluxe) 任天堂 (20170428)",
-     "price": 5148,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmedia-world%2F10460004001.html",
-     "shop": "メディアワールド",
-     "used": true
-    },
-    {
-     "title": "任天堂 マリオカート8 デラックス Nintendo Switch用ソフト メール便 新品",
-     "price": 5900,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdensidonya%2F4902370536485.html",
-     "shop": "電子問屋",
      "used": false
     }
    ]
@@ -151,21 +151,14 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 9,
-   "min": 2530,
-   "median": 3500,
-   "max": 3800,
+   "count": 11,
+   "min": 2800,
+   "median": 3600,
+   "max": 5775,
    "items": [
     {
-     "title": "Nintendo Switch ニンテンドースイッチ ゲームソフトのみ マリオカート8 デラックス 中古品 1円スタート",
-     "price": 2530,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/f1257349534",
-     "shop": "",
-     "used": true
-    },
-    {
      "title": "Nintendo SWITCH/ニンテンドースイッチ ソフト マリオカート8 デラックス",
-     "price": 2600,
+     "price": 2800,
      "url": "https://auctions.yahoo.co.jp/jp/auction/v1257279184",
      "shop": "",
      "used": true
@@ -176,6 +169,13 @@
      "url": "https://auctions.yahoo.co.jp/jp/auction/u1257928862",
      "shop": "",
      "used": true
+    },
+    {
+     "title": "Nintendo Switch マリオカート8 デラックス ソフトのみ",
+     "price": 3150,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z757823542",
+     "shop": "",
+     "used": true
     }
    ]
   },
@@ -183,29 +183,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 8,
-   "min": 3500,
-   "median": 4000,
-   "max": 4499,
+   "count": 10,
+   "min": 3100,
+   "median": 3925,
+   "max": 4000,
    "items": [
     {
-     "title": "マリオカート8デラックス（パッケージ版）",
-     "price": 3500,
-     "url": "https://jp.mercari.com/item/m17536942390",
+     "title": "マリオカート8 デラックス Switch ソフト",
+     "price": 3100,
+     "url": "https://jp.mercari.com/item/m68822634684",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "ニンテンドースイッチソフト マリオカート8 デラックス",
-     "price": 3696,
-     "url": "https://jp.mercari.com/shops/product/2JYU6eWDgBq632pGUaXzMN",
+     "title": "N】Switchソフト マリオカート8 デラックス ソフトのみ",
+     "price": 3100,
+     "url": "https://jp.mercari.com/item/m58704227378",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "マリオカート8 デラックス Switch",
-     "price": 3800,
-     "url": "https://jp.mercari.com/item/m35729029814",
+     "title": "Nintendo Switch マリオカート8 デラックス ソフト",
+     "price": 3200,
+     "url": "https://jp.mercari.com/item/m96197762023",
      "shop": "メルカリ",
      "used": true
     }
@@ -213,22 +213,22 @@
   }
  ],
  "newSummary": {
-  "min": 3980,
+  "min": 4202,
   "minSite": "rakuten",
   "minLabel": "楽天市場",
-  "minTitle": "マリオカート8 デラックスソフト:ニンテンドーSwitchソフト／任天堂キャラクター・ゲーム",
-  "median": 5940,
+  "minTitle": "任天堂 『マリオカート8 デラックス』HAC-P-AABPA Switch ゲームソフト 1週間保証",
+  "median": 5900,
   "siteCount": 6,
-  "itemCount": 29
+  "itemCount": 32
  },
  "usedSummary": {
-  "min": 2530,
+  "min": 2800,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "Nintendo Switch ニンテンドースイッチ ゲームソフトのみ マリオカート8 デラックス 中古品 1円スタート",
-  "median": 4000,
+  "minTitle": "Nintendo SWITCH/ニンテンドースイッチ ソフト マリオカート8 デラックス",
+  "median": 3925,
   "siteCount": 3,
-  "itemCount": 19
+  "itemCount": 23
  },
  "history": [
   {
@@ -1280,6 +1280,23 @@
     "biccamera": 6240,
     "yahoo_auction": 2530,
     "mercari": 3500
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "newMin": 4202,
+   "newMedian": 5900,
+   "usedMin": 2800,
+   "usedMedian": 3925,
+   "sites": {
+    "rakuten": 4202,
+    "yahoo_shopping": 4719,
+    "edion": 5890,
+    "joshin": 5900,
+    "yodobashi": 6040,
+    "biccamera": 6240,
+    "yahoo_auction": 2800,
+    "mercari": 3100
    }
   }
  ]

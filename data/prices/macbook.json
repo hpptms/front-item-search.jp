@@ -1,16 +1,16 @@
 {
  "slug": "macbook",
  "term": "MacBook",
- "date": "2026-12-28",
- "capturedAt": "2026-12-27T20:10:07.151Z",
+ "date": "2026-12-29",
+ "capturedAt": "2026-12-28T20:10:06.441Z",
  "sites": [
   {
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 7,
+   "count": 6,
    "min": 119000,
-   "median": 189500,
+   "median": 169590,
    "max": 233800,
    "items": [
     {
@@ -28,11 +28,11 @@
      "used": false
     },
     {
-     "title": "APPLE MACBOOK PRO 13インチ 2022 Z16R0004VJ/A M2 中古 ノートパソコン",
-     "price": 138600,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpcwrap%2F4at265269.html",
-     "shop": "中古パソコンショップ PC-WRAP",
-     "used": true
+     "title": "MacBook Neo 512GB SSD 8GB メモリ Apple A18 Proチップ MHFC4J/A 13インチ 6コア シルバー Liquid Retina ディスプレイ 新品 13型 MHFC4JA アップル",
+     "price": 149999,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftry3%2F4549995664607.html",
+     "shop": "トライスリー",
+     "used": false
     }
    ]
   },
@@ -42,7 +42,7 @@
    "used": false,
    "count": 18,
    "min": 119800,
-   "median": 296800,
+   "median": 264800,
    "max": 499800,
    "items": [
     {
@@ -74,7 +74,7 @@
    "used": false,
    "count": 7,
    "min": 137800,
-   "median": 204380,
+   "median": 204000,
    "max": 474800,
    "items": [
     {
@@ -104,29 +104,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 15,
-   "min": 29800,
-   "median": 84241,
-   "max": 187000,
+   "count": 16,
+   "min": 25000,
+   "median": 56651,
+   "max": 265000,
    "items": [
     {
-     "title": "MacBook Pro 13-inch 2017",
-     "price": 29800,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/m1255977427",
+     "title": "Apple MacBook Air M2 2022 A2681 13.6インチ ジャンク品",
+     "price": 25000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/x1258056490",
      "shop": "",
      "used": true
     },
     {
-     "title": "Apple MacBook Pro 15インチ 2019 i7 (6コア12スレッド 9750H) メモリ16GB SSD256GB シルバー MV922J/A",
-     "price": 29800,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/g1257733586",
+     "title": "N 1 Apple / MacBook Air A2179(Retina,13-inch,2020) / CPU：core i7-1.2GHz / メモリ：16GB / SSD：512GB",
+     "price": 27500,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/d1257283462",
      "shop": "",
      "used": true
     },
     {
-     "title": "Apple MacBook Pro 16-inch 2019 ノートPC i7 9750H 16GB SSD 512GB Pro 5300M Sonoma 中古 T11833454",
-     "price": 33110,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/r1257543375",
+     "title": "Apple MacBook Pro 13-inch 2019 4 TBT3 A1989 メモリ16GB ストレージ512GB 2.4 GHz クアッドコア Intel core i5",
+     "price": 28600,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/m1257732189",
      "shop": "",
      "used": true
     }
@@ -136,11 +136,18 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 13,
-   "min": 30800,
-   "median": 50000,
-   "max": 143800,
+   "count": 12,
+   "min": 29800,
+   "median": 46000,
+   "max": 110000,
    "items": [
+    {
+     "title": "MacBook Pro 13 2019 A2159 i5/8GB/128GB",
+     "price": 29800,
+     "url": "https://jp.mercari.com/item/m58485983829",
+     "shop": "メルカリ",
+     "used": true
+    },
     {
      "title": "MacBook Pro Core i7 16GB SSD256GB Touch付",
      "price": 30800,
@@ -149,16 +156,9 @@
      "used": true
     },
     {
-     "title": "Apple MacBook 本体",
-     "price": 35000,
-     "url": "https://jp.mercari.com/item/m45609900682",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "MacBook Air13インチ ゴールド ピンク",
-     "price": 38000,
-     "url": "https://jp.mercari.com/item/m99586145630",
+     "title": "Apple MacBook Air M1(2020) 韓国語",
+     "price": 31500,
+     "url": "https://jp.mercari.com/item/m67780212626",
      "shop": "メルカリ",
      "used": true
     }
@@ -170,18 +170,18 @@
   "minSite": "yahoo_shopping",
   "minLabel": "Yahoo!ショッピング",
   "minTitle": "Appple MacBook NEO MHFA4J/A | アップル マックブック ノートパソコン 軽量 初心者 学生 新生活 新社会人 入学祝い プレゼント 大容量",
-  "median": 204380,
+  "median": 204000,
   "siteCount": 3,
-  "itemCount": 32
+  "itemCount": 31
  },
  "usedSummary": {
-  "min": 29800,
+  "min": 25000,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "MacBook Pro 13-inch 2017",
-  "median": 99871,
-  "siteCount": 4,
-  "itemCount": 38
+  "minTitle": "Apple MacBook Air M2 2022 A2681 13.6インチ ジャンク品",
+  "median": 56651,
+  "siteCount": 3,
+  "itemCount": 37
  },
  "history": [
   {
@@ -1076,6 +1076,20 @@
     "rakuten": 137800,
     "yahoo_auction": 29800,
     "mercari": 30800
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "newMin": 119000,
+   "newMedian": 204000,
+   "usedMin": 25000,
+   "usedMedian": 56651,
+   "sites": {
+    "yahoo_shopping": 119000,
+    "yodobashi": 119800,
+    "rakuten": 137800,
+    "yahoo_auction": 25000,
+    "mercari": 29800
    }
   }
  ]

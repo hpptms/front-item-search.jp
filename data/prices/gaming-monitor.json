@@ -1,8 +1,8 @@
 {
  "slug": "gaming-monitor",
  "term": "ゲーミングモニター",
- "date": "2026-12-28",
- "capturedAt": "2026-12-27T20:10:07.151Z",
+ "date": "2026-12-29",
+ "capturedAt": "2026-12-28T20:10:06.441Z",
  "sites": [
   {
    "site": "rakuten",
@@ -42,7 +42,7 @@
    "used": false,
    "count": 20,
    "min": 13480,
-   "median": 29890,
+   "median": 30540,
    "max": 149800,
    "items": [
     {
@@ -74,8 +74,8 @@
    "used": false,
    "count": 19,
    "min": 13980,
-   "median": 20980,
-   "max": 64980,
+   "median": 21800,
+   "max": 64800,
    "items": [
     {
      "title": "期間限定ポイント5倍！ ゲーミングモニター 24.5インチ モニター MAXZEN ディスプレイ FHD 240Hz 1ms フリッカーフリー ブルーライトカット MGM25IC04-F240",
@@ -92,10 +92,10 @@
      "used": false
     },
     {
-     "title": "期間限定ポイント10倍！ ゲーミングモニター 23.8インチ MAXZEN ホワイト 180Hz FHD (1920×1080) ブルーライトカット フリッカーフリー MGM24CH01-F180-WH",
-     "price": 15480,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F4571495438174.html",
-     "shop": "総合通販PREMOA Yahoo!店",
+     "title": "JAPANNEXT 24.5インチ IPSパネル搭載 200Hz/1ms(MPRT)対応 フルHD解像度 ゲーミングモニター JN-IPS245G200F ジャパンネクスト",
+     "price": 16470,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjapannext%2F4589511173817.html",
+     "shop": "JAPANNEXTオンラインストア",
      "used": false
     }
    ]
@@ -232,29 +232,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 15,
+   "count": 14,
    "min": 8000,
-   "median": 11800,
-   "max": 15500,
+   "median": 12000,
+   "max": 20300,
    "items": [
-    {
-     "title": "KTC 24.5インチ ゲーミングモニター",
-     "price": 8000,
-     "url": "https://jp.mercari.com/item/m26907681712",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "Acer KG251Q 24.5インチ ゲーミングモニター 165Hz",
-     "price": 8000,
-     "url": "https://jp.mercari.com/item/m28324905502",
-     "shop": "メルカリ",
-     "used": true
-    },
     {
      "title": "MSI MAG 244F ゲーミングモニター",
      "price": 8000,
      "url": "https://jp.mercari.com/item/m33371934602",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "ゲーミングモニター I-O DATA GigaCrysta GD251SH",
+     "price": 9000,
+     "url": "https://jp.mercari.com/item/m82805201548",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "ASUS ゲーミングモニター VG258 24.5インチ",
+     "price": 9000,
+     "url": "https://jp.mercari.com/item/m87501851625",
      "shop": "メルカリ",
      "used": true
     }
@@ -264,11 +264,18 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 12,
-   "min": 8800,
-   "median": 10890,
-   "max": 24500,
+   "count": 13,
+   "min": 8000,
+   "median": 11000,
+   "max": 20900,
    "items": [
+    {
+     "title": "美品/LG/UltraGear/ウルトラギア/ゲーミングモニター/液晶モニター/27インチ/27型/165Hz/27GP83B-B/1218b4",
+     "price": 8000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/c1257941035",
+     "shop": "",
+     "used": true
+    },
     {
      "title": "iiyama ProLite GB2888UHSU PL2888UH 28インチ 4K 液晶ディスプレイ ゲーミングモニター",
      "price": 8800,
@@ -277,16 +284,9 @@
      "used": true
     },
     {
-     "title": "MSI MAG 276CXF 湾曲モニター 27インチ フルHD ゲーミングモニター 2025年製 中古 楽 W11967772",
-     "price": 8943,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/p1256468990",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "IODATA EX-LDGCWF291SDB GigaCrysta 29インチ ウルトラワイド ゲーミングモニター アイオーデータ 中古 S11976204",
-     "price": 9405,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/m1257409701",
+     "title": "★未開封品ACER KG251QP3bmiipx 24.5インチ 1920×1080 180Hz VAパネル採用 Nitro KG1ゲーミングモニター/4515777611206-2210445",
+     "price": 9000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/g1257240258",
      "shop": "",
      "used": true
     }
@@ -306,8 +306,8 @@
   "min": 8000,
   "minSite": "mercari",
   "minLabel": "メルカリ",
-  "minTitle": "KTC 24.5インチ ゲーミングモニター",
-  "median": 11345,
+  "minTitle": "MSI MAG 244F ゲーミングモニター",
+  "median": 11500,
   "siteCount": 2,
   "itemCount": 27
  },
@@ -1441,6 +1441,24 @@
     "edion": 31801,
     "mercari": 8000,
     "yahoo_auction": 8800
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "newMin": 11999,
+   "newMedian": 34300,
+   "usedMin": 8000,
+   "usedMedian": 11500,
+   "sites": {
+    "rakuten": 11999,
+    "yodobashi": 13480,
+    "yahoo_shopping": 13980,
+    "biccamera": 16445,
+    "sofmap": 16760,
+    "joshin": 18867,
+    "edion": 31801,
+    "mercari": 8000,
+    "yahoo_auction": 8000
    }
   }
  ]
