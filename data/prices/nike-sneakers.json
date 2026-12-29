@@ -1,16 +1,16 @@
 {
  "slug": "nike-sneakers",
  "term": "スニーカー ナイキ",
- "date": "2026-12-29",
- "capturedAt": "2026-12-28T20:10:06.441Z",
+ "date": "2026-12-30",
+ "capturedAt": "2026-12-29T20:10:06.857Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 19,
+   "count": 18,
    "min": 3290,
-   "median": 7568,
+   "median": 8043,
    "max": 16940,
    "items": [
     {
@@ -21,10 +21,10 @@
      "used": false
     },
     {
-     "title": "NIKE ナイキ スニーカー レディース レボリューション 8 HJ8485 ナイキ Nike Revolution 8 ランニング",
-     "price": 4180,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftry%2F4-nc-w-hj8485-001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftry%2Fi%2F10036385%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "つるや",
+     "title": "ナイキ（NIKE）（キッズ）ジュニア キッズ スポーツシューズ ベルクロ ベルト付き スニーカー スター ランナー 5 PS ブラック HF7005-002",
+     "price": 3980,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsupersportsxebio%2F108888919011%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsupersportsxebio%2Fi%2F21249254%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "SuperSportsXEBIO楽天市場支店",
      "used": false
     },
     {
@@ -42,8 +42,8 @@
    "used": false,
    "count": 20,
    "min": 3795,
-   "median": 5885,
-   "max": 9527,
+   "median": 6435,
+   "max": 25520,
    "items": [
     {
      "title": "ナイキ(NIKE) ジュニアスニーカー 25HO スターランナー5 GS HF7004-001",
@@ -101,65 +101,65 @@
    ]
   },
   {
-   "site": "yahoo_auction",
-   "label": "Yahoo!オークション",
+   "site": "mercari",
+   "label": "メルカリ",
    "used": true,
-   "count": 14,
+   "count": 15,
    "min": 3000,
-   "median": 4995,
-   "max": 9800,
+   "median": 5000,
+   "max": 14500,
    "items": [
     {
-     "title": "NIKE AIR JORDAN OL SKOOL ナイキ エアジョーダン スニーカー 26cm ホワイト 331819-161 ストリート 完売モデル クリーニング済み",
+     "title": "NIKE ナイキ コートロイヤル2 NN スニーカー 28cm ブラック 黒",
      "price": 3000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/e1244377732",
-     "shop": "",
+     "url": "https://jp.mercari.com/item/m12967951531",
+     "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Nike Air Max 2021 Black/Mystic Red/Cosmic Clay/White ナイキ エアマックス 2021 26.0cm",
-     "price": 3190,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/s1255962084",
-     "shop": "",
+     "title": "NIKE ナイキ スニーカー 25.5センチ メンズ シューズ",
+     "price": 3000,
+     "url": "https://jp.mercari.com/item/m62586889064",
+     "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "K■ ナイキ/NIKE 315123 AIR FORCE 1 MID エアフォース スニーカー/白/MENS■28",
-     "price": 3300,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/s1256380904",
-     "shop": "",
+     "title": "ナイキNIKE AIR MAX 270 スニーカー 24.5 エアーマックス",
+     "price": 3480,
+     "url": "https://jp.mercari.com/item/m75371621670",
+     "shop": "メルカリ",
      "used": true
     }
    ]
   },
   {
-   "site": "mercari",
-   "label": "メルカリ",
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
    "used": true,
-   "count": 17,
-   "min": 3200,
-   "median": 6000,
-   "max": 14500,
+   "count": 18,
+   "min": 3000,
+   "median": 5000,
+   "max": 15500,
    "items": [
     {
-     "title": "NIKE ナイキ スニーカー DD1399-105 DUNK HI RETRO",
-     "price": 3200,
-     "url": "https://jp.mercari.com/item/m69860340112",
-     "shop": "メルカリ",
+     "title": "NIKE ナイキ スニーカー SB VERTEBRAE FD4691-004",
+     "price": 3000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/x1257930023",
+     "shop": "",
      "used": true
     },
     {
-     "title": "ナイキ コート ビジョン スニーカー 28.0cm",
-     "price": 3500,
-     "url": "https://jp.mercari.com/item/m97596431248",
-     "shop": "メルカリ",
+     "title": "ナイキ マックス エアマックス スニーカー メンズ ２７ｃｍ",
+     "price": 3800,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/d1258172263",
+     "shop": "",
      "used": true
     },
     {
-     "title": "NIKE スニーカー ホワイト ブラック",
-     "price": 3900,
-     "url": "https://jp.mercari.com/item/m88895943815",
-     "shop": "メルカリ",
+     "title": "NIKE CLASSIC CORTEZ NYLON*26cm*スニーカー/靴*807472-410*ナイキ コルテッツ**ネイビー",
+     "price": 3800,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/v1256495572",
+     "shop": "",
      "used": true
     }
    ]
@@ -170,18 +170,18 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "ナイキ（NIKE）（キッズ）ジュニア スポーツシューズ スニーカー コスミック ランナー GS HM4402-001",
-  "median": 7568,
+  "median": 8043,
   "siteCount": 3,
-  "itemCount": 46
+  "itemCount": 45
  },
  "usedSummary": {
   "min": 3000,
-  "minSite": "yahoo_auction",
-  "minLabel": "Yahoo!オークション",
-  "minTitle": "NIKE AIR JORDAN OL SKOOL ナイキ エアジョーダン スニーカー 26cm ホワイト 331819-161 ストリート 完売モデル クリーニング済み",
-  "median": 5498,
+  "minSite": "mercari",
+  "minLabel": "メルカリ",
+  "minTitle": "NIKE ナイキ コートロイヤル2 NN スニーカー 28cm ブラック 黒",
+  "median": 5000,
   "siteCount": 2,
-  "itemCount": 31
+  "itemCount": 33
  },
  "history": [
   {
@@ -1075,6 +1075,20 @@
     "joshin": 5980,
     "yahoo_auction": 3000,
     "mercari": 3200
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "newMin": 3290,
+   "newMedian": 8043,
+   "usedMin": 3000,
+   "usedMedian": 5000,
+   "sites": {
+    "rakuten": 3290,
+    "yahoo_shopping": 3795,
+    "joshin": 5980,
+    "mercari": 3000,
+    "yahoo_auction": 3000
    }
   }
  ]

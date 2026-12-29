@@ -1,9 +1,41 @@
 {
  "slug": "dyson-cleaner",
  "term": "ダイソン 掃除機",
- "date": "2026-12-29",
- "capturedAt": "2026-12-28T20:10:06.441Z",
+ "date": "2026-12-30",
+ "capturedAt": "2026-12-29T20:10:06.857Z",
  "sites": [
+  {
+   "site": "yahoo_shopping",
+   "label": "Yahoo!ショッピング",
+   "used": false,
+   "count": 16,
+   "min": 27600,
+   "median": 42405,
+   "max": 80780,
+   "items": [
+    {
+     "title": "ダイソン Dyson V8 Slim Fluffy(SV25 SLM)",
+     "price": 27600,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fendless%2F5025155139639.html",
+     "shop": "エンドレスYahoo!店",
+     "used": false
+    },
+    {
+     "title": "掃除機 コードレス掃除機 ダイソン Dyson Cyclone V10 Fluffy SV58AD-A NKLCPR ダイソン掃除機",
+     "price": 30000,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdyson%2F593813-01.html",
+     "shop": "Dyson公式Yahoo!ショッピング店",
+     "used": false
+    },
+    {
+     "title": "掃除機 ハンディクリーナー ダイソン Dyson V8 Focus Clean コードレス掃除機 サイクロン式掃除機 HH15",
+     "price": 30963,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdyson%2F447815-01.html",
+     "shop": "Dyson公式Yahoo!ショッピング店",
+     "used": false
+    }
+   ]
+  },
   {
    "site": "rakuten",
    "label": "楽天市場",
@@ -37,44 +69,12 @@
    ]
   },
   {
-   "site": "yahoo_shopping",
-   "label": "Yahoo!ショッピング",
-   "used": false,
-   "count": 15,
-   "min": 30000,
-   "median": 42900,
-   "max": 80780,
-   "items": [
-    {
-     "title": "掃除機 コードレス掃除機 ダイソン Dyson Cyclone V10 Fluffy SV58AD-A NKLCPR ダイソン掃除機",
-     "price": 30000,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdyson%2F593813-01.html",
-     "shop": "Dyson公式Yahoo!ショッピング店",
-     "used": false
-    },
-    {
-     "title": "掃除機 ハンディクリーナー ダイソン Dyson V8 Focus Clean コードレス掃除機 サイクロン式掃除機 HH15",
-     "price": 30963,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdyson%2F447815-01.html",
-     "shop": "Dyson公式Yahoo!ショッピング店",
-     "used": false
-    },
-    {
-     "title": "掃除機 コードレス掃除機 ダイソン Dyson V8 Slim Fluffy ダイソン掃除機 dyson SV25SLM 軽量モデル",
-     "price": 33880,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdyson%2F631031-01.html",
-     "shop": "Dyson公式Yahoo!ショッピング店",
-     "used": false
-    }
-   ]
-  },
-  {
    "site": "yodobashi",
    "label": "ヨドバシ.com",
    "used": false,
    "count": 14,
    "min": 30580,
-   "median": 64720,
+   "median": 63360,
    "max": 135600,
    "items": [
     {
@@ -93,7 +93,7 @@
     },
     {
      "title": "掃除機 コードレススティッククリーナー Dyson W1 PencilWash＋Dok（ダイソン W1 ペンシルウォッシュ＋ドック） 2.6kg WR04DK",
-     "price": 46200,
+     "price": 43890,
      "url": "https://www.yodobashi.com/product/100000001010221832/",
      "shop": "",
      "used": false
@@ -101,32 +101,43 @@
    ]
   },
   {
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
+   "used": true,
+   "count": 1,
+   "min": 20750,
+   "median": 20750,
+   "max": 20750,
+   "items": [
+    {
+     "title": "Dyson ダイソン コードレス掃除機 V8 Origin SV25 未使用品",
+     "price": 20750,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/x1258050080",
+     "shop": "",
+     "used": true
+    }
+   ]
+  },
+  {
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 4,
-   "min": 19800,
-   "median": 24300,
-   "max": 33700,
+   "count": 2,
+   "min": 25000,
+   "median": 26400,
+   "max": 27800,
    "items": [
-    {
-     "title": "ダイソン 掃除機 コードレス V11 Fluffy SV14",
-     "price": 19800,
-     "url": "https://jp.mercari.com/item/m14968621164",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "Dyson micro 掃除機 （SV33）グリーンライト付き 超綺麗",
-     "price": 23600,
-     "url": "https://jp.mercari.com/item/m68472500149",
-     "shop": "メルカリ",
-     "used": true
-    },
     {
      "title": "Dyson V8 Fluffy",
      "price": 25000,
      "url": "https://jp.mercari.com/item/m87459602571",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "Dyson Cyclone V10 Fluffy SV58-A",
+     "price": 27800,
+     "url": "https://jp.mercari.com/item/m57257009443",
      "shop": "メルカリ",
      "used": true
     }
@@ -134,22 +145,22 @@
   }
  ],
  "newSummary": {
-  "min": 29900,
-  "minSite": "rakuten",
-  "minLabel": "楽天市場",
-  "minTitle": "ダイソン Dyson Cyclone V10 Fluffy 掃除機 コードレス掃除機 dyson SV58 AD-A NKLCPR ダイソン公式 新品 ダイソン掃除機 スティック掃除機 ハンディクリーナー ハンディ掃除機 コードレス サイク",
-  "median": 42900,
+  "min": 27600,
+  "minSite": "yahoo_shopping",
+  "minLabel": "Yahoo!ショッピング",
+  "minTitle": "ダイソン Dyson V8 Slim Fluffy(SV25 SLM)",
+  "median": 42405,
   "siteCount": 3,
-  "itemCount": 36
+  "itemCount": 37
  },
  "usedSummary": {
-  "min": 19800,
-  "minSite": "mercari",
-  "minLabel": "メルカリ",
-  "minTitle": "ダイソン 掃除機 コードレス V11 Fluffy SV14",
-  "median": 24300,
-  "siteCount": 1,
-  "itemCount": 4
+  "min": 20750,
+  "minSite": "yahoo_auction",
+  "minLabel": "Yahoo!オークション",
+  "minTitle": "Dyson ダイソン コードレス掃除機 V8 Origin SV25 未使用品",
+  "median": 23575,
+  "siteCount": 2,
+  "itemCount": 3
  },
  "history": [
   {
@@ -1021,6 +1032,20 @@
     "yahoo_shopping": 30000,
     "yodobashi": 30580,
     "mercari": 19800
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "newMin": 27600,
+   "newMedian": 42405,
+   "usedMin": 20750,
+   "usedMedian": 23575,
+   "sites": {
+    "yahoo_shopping": 27600,
+    "rakuten": 29900,
+    "yodobashi": 30580,
+    "yahoo_auction": 20750,
+    "mercari": 25000
    }
   }
  ]

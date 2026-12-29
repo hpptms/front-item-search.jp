@@ -1,21 +1,21 @@
 {
  "slug": "mirrorless",
  "term": "ミラーレス一眼",
- "date": "2026-12-29",
- "capturedAt": "2026-12-28T20:10:06.441Z",
+ "date": "2026-12-30",
+ "capturedAt": "2026-12-29T20:10:06.857Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
    "count": 17,
-   "min": 71800,
+   "min": 69980,
    "median": 115800,
    "max": 308670,
    "items": [
     {
      "title": "オリンパス PEN E-P7 ボディ シルバー ミラーレス一眼カメラ ペン OLYMPUS（出荷後転送不可）",
-     "price": 71800,
+     "price": 69980,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Finsight-shop%2Fe-p7-bd-sl%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Finsight-shop%2Fi%2F10000462%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "インサイト・カメラワークス",
      "used": false
@@ -170,7 +170,7 @@
    "used": false,
    "count": 20,
    "min": 108900,
-   "median": 234595,
+   "median": 245120,
    "max": 858540,
    "items": [
     {
@@ -181,16 +181,16 @@
      "used": false
     },
     {
-     "title": "SONY(ソニー) α6400 ボディ ILCE-6400-S シルバー [ソニーEマウント(APS-C)] ミラーレスカメラ ILCE6400S",
-     "price": 118890,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F4548736092051%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F11640002%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "title": "SONY(ソニー) α6400 高倍率ズームレンズキット ILCE-6400M-B ブラック [ソニーEマウント(APS-C)] ミラーレスカメラ ILCE6400M",
+     "price": 160220,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F4548736092204%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F11640003%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "ソフマップ楽天市場店",
      "used": false
     },
     {
-     "title": "SONY(ソニー) α6400 高倍率ズームレンズキット ILCE-6400M-B ブラック [ソニーEマウント(APS-C)] ミラーレスカメラ ILCE6400M",
-     "price": 160220,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F4548736092204%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F11640003%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "title": "OMSYSTEM OM-5 Mark II 14-150mm II レンズキット ミラーレス一眼カメラ ブラック ［ズームレンズ］ OM5MarkII14-150mBLK",
+     "price": 163283,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F4545350056827%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13137158%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "ソフマップ楽天市場店",
      "used": false
     }
@@ -201,10 +201,17 @@
    "label": "ジョーシン",
    "used": false,
    "count": 20,
-   "min": 119900,
-   "median": 169654,
-   "max": 575300,
+   "min": 113300,
+   "median": 196536,
+   "max": 399000,
    "items": [
+    {
+     "title": "キヤノン ミラーレス一眼カメラ「EOS R50 V」ボディ EOSR50V Canon",
+     "price": 113300,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4549292241525-34-48497-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F14562701%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "Joshin web 家電とPCの大型専門店",
+     "used": false
+    },
     {
      "title": "ニコン ミラーレス一眼カメラ「Z30」16-50 VR レンズキット NIKONZ30LK",
      "price": 119900,
@@ -218,13 +225,6 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4960759906311-34-48084-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F13735090%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "Joshin web 家電とPCの大型専門店",
      "used": false
-    },
-    {
-     "title": "ニコン ミラーレス一眼カメラ「Z fc」レンズキット ZFCLK16-50SL DXフォーマット Nikon",
-     "price": 150700,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4960759906335-34-48084-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F13735083%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "Joshin web 家電とPCの大型専門店",
-     "used": false
     }
    ]
   },
@@ -232,15 +232,15 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 16,
-   "min": 31980,
-   "median": 63500,
+   "count": 14,
+   "min": 30000,
+   "median": 49220,
    "max": 310000,
    "items": [
     {
-     "title": "SONY ソニー α NEX-5R レンズ交換式デジタルカメラ",
-     "price": 31980,
-     "url": "https://jp.mercari.com/item/m97412690155",
+     "title": "Panasonic LUMIX GF1 ミラーレス一眼 黒",
+     "price": 30000,
+     "url": "https://jp.mercari.com/item/m15967873871",
      "shop": "メルカリ",
      "used": true
     },
@@ -252,9 +252,9 @@
      "used": true
     },
     {
-     "title": "OLYMPUS PEN E-PL9 ボディ",
-     "price": 32000,
-     "url": "https://jp.mercari.com/item/m18065045960",
+     "title": "OLYMPUS ミラーレス一眼 電子ビューファインダー+レンズ3本セット",
+     "price": 33800,
+     "url": "https://jp.mercari.com/item/m21343858282",
      "shop": "メルカリ",
      "used": true
     }
@@ -264,18 +264,11 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 8,
-   "min": 32600,
-   "median": 51853,
-   "max": 110000,
+   "count": 5,
+   "min": 40800,
+   "median": 49009,
+   "max": 102000,
    "items": [
-    {
-     "title": "Canon EOS M10 ミラーレス一眼カメラ ホワイト",
-     "price": 32600,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z757695100",
-     "shop": "",
-     "used": true
-    },
     {
      "title": "Panasonic LUMIX DMC-G8M ボディ 製品箱付 ミラーレス一眼カメラ #14L048",
      "price": 40800,
@@ -284,9 +277,16 @@
      "used": true
     },
     {
-     "title": "Nikon Z5 ニコン ミラーレス一眼 デジタルカメラ ボディ 光学機器 通電動作確認済み",
-     "price": 49002,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/p1256363875",
+     "title": "FUJIFILM ミラーレス一眼カメラ X-M1 シルバー レンズキット",
+     "price": 42000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z758086626",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "04w8961● Nikon ニコン フルサイズミラーレスレンズキット Z5 24-50 キット ミラーレス 一眼 中古品",
+     "price": 49009,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/q1257995683",
      "shop": "",
      "used": true
     }
@@ -294,22 +294,22 @@
   }
  ],
  "newSummary": {
-  "min": 71800,
+  "min": 69980,
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "オリンパス PEN E-P7 ボディ シルバー ミラーレス一眼カメラ ペン OLYMPUS（出荷後転送不可）",
-  "median": 169654,
+  "median": 176000,
   "siteCount": 7,
   "itemCount": 130
  },
  "usedSummary": {
-  "min": 31980,
+  "min": 30000,
   "minSite": "mercari",
   "minLabel": "メルカリ",
-  "minTitle": "SONY ソニー α NEX-5R レンズ交換式デジタルカメラ",
-  "median": 63500,
+  "minTitle": "Panasonic LUMIX GF1 ミラーレス一眼 黒",
+  "median": 49220,
   "siteCount": 3,
-  "itemCount": 25
+  "itemCount": 20
  },
  "history": [
   {
@@ -1459,6 +1459,24 @@
     "joshin": 119900,
     "mercari": 31980,
     "yahoo_auction": 32600
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "newMin": 69980,
+   "newMedian": 176000,
+   "usedMin": 30000,
+   "usedMedian": 49220,
+   "sites": {
+    "rakuten": 69980,
+    "biccamera": 89000,
+    "yodobashi": 89100,
+    "yahoo_shopping": 89917,
+    "edion": 94912,
+    "sofmap": 108900,
+    "joshin": 113300,
+    "mercari": 30000,
+    "yahoo_auction": 40800
    }
   }
  ]

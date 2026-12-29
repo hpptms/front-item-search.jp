@@ -1,8 +1,8 @@
 {
  "slug": "used-pc",
  "term": "中古PC",
- "date": "2026-12-29",
- "capturedAt": "2026-12-28T20:10:06.441Z",
+ "date": "2026-12-30",
+ "capturedAt": "2026-12-29T20:10:06.857Z",
  "sites": [
   {
    "site": "sofmap",
@@ -53,17 +53,17 @@
      "used": true
     },
     {
-     "title": "レビュー投稿 5年保証｜MS Office 2024 H&B 搭載｜中古ノートパソコン Windows11 Core i5 第8世代 メモリ 8GB SSD 256GB 15.6型 HD液晶 テンキー DVDドライブ搭載｜店長厳選 LIFE",
-     "price": 29800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fupc1114%2Fcorei5-sale%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fupc1114%2Fi%2F10002905%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "中古パソコン 遼南商店",
-     "used": true
-    },
-    {
      "title": "最大3年保証｜ 豪華福袋特典付き｜中古ノートパソコン｜Windows11 Office付き｜Core i5 第8世代 15.6型｜Microsoft Office搭載｜スタンダードランク｜メモリ SSD選択可能｜ノートパソコン 中古パソコン",
      "price": 29800,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpc-smile%2Fnp_omakase_ms%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpc-smile%2Fi%2F10000182%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "PCスマイル",
+     "used": true
+    },
+    {
+     "title": "レビュー投稿 5年保証｜MS Office 2024 H&B 搭載｜中古ノートパソコン Windows11 Core i5 第8世代 メモリ 8GB SSD 256GB 15.6型 HD液晶 WEBカメラ 顔認証 テンキー DVDドライブ搭",
+     "price": 29800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fupc1114%2Fcorei5-sale%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fupc1114%2Fi%2F10002905%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "中古パソコン 遼南商店",
      "used": true
     }
    ]
@@ -133,65 +133,65 @@
    ]
   },
   {
+   "site": "mercari",
+   "label": "メルカリ",
+   "used": true,
+   "count": 13,
+   "min": 10000,
+   "median": 22800,
+   "max": 39999,
+   "items": [
+    {
+     "title": "Fujitsu LIFEBOOK E Series ノートPC 本体",
+     "price": 10000,
+     "url": "https://jp.mercari.com/item/m74310642475",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "超軽量 VAIO S11 / i5 / 8G / SSD 256GB",
+     "price": 10501,
+     "url": "https://jp.mercari.com/item/m70702775408",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "✨️TOSHIBA Qosmio V65/87M SSD搭載 i5✨️",
+     "price": 12000,
+     "url": "https://jp.mercari.com/item/m73910284218",
+     "shop": "メルカリ",
+     "used": true
+    }
+   ]
+  },
+  {
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 13,
-   "min": 10205,
-   "median": 23000,
-   "max": 35000,
+   "count": 8,
+   "min": 14850,
+   "median": 27500,
+   "max": 49713,
    "items": [
-    {
-     "title": "1円~ Wi-Fi有 中古ノートパソコン パナソニック SV9RDLKS Core i5 10310U 8GB 256G 高速SSD 無線LAN カメラ Windows11 Office バッテリ良好",
-     "price": 10205,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/j1257445101",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "Windows11 Pro搭載 15.5型 中古パソコン TOSHIBA dynabook B65/M Core i3 8130U メモリ8GB SSD128GB DVDマルチ",
-     "price": 12800,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/d1256245258",
-     "shop": "",
-     "used": true
-    },
     {
      "title": "1円~ Wi-Fi有 デル 中古ノートパソコン DELL Vostro 5391 Core i5 10210U 8GB 256GB 高速SSD 無線LAN カメラ Windows11 Office済 即使用可",
      "price": 14850,
      "url": "https://auctions.yahoo.co.jp/jp/auction/c1257571720",
      "shop": "",
      "used": true
-    }
-   ]
-  },
-  {
-   "site": "mercari",
-   "label": "メルカリ",
-   "used": true,
-   "count": 14,
-   "min": 15600,
-   "median": 22150,
-   "max": 50000,
-   "items": [
+    },
     {
-     "title": "HP 250 G7 メインSSD128+サブHDD256GB",
-     "price": 15600,
-     "url": "https://jp.mercari.com/item/m91300429748",
-     "shop": "メルカリ",
+     "title": "DELL INSPIRON 5575 ノートPC AMD Ryzen 5 2500U 中古パソコン メモリ8GB SSD256GB デール 15.6 フル HD laptop",
+     "price": 22000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/v1256473042",
+     "shop": "",
      "used": true
     },
     {
-     "title": "HP EliteBook 830 11世代i7 Windows 11 Pro",
-     "price": 15600,
-     "url": "https://jp.mercari.com/item/m31284208198",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "Let's note CF-QV8 Win11正規 3K画面 2in1 x360",
-     "price": 15900,
-     "url": "https://jp.mercari.com/item/m65392439562",
-     "shop": "メルカリ",
+     "title": "1円~ WiFi有 高スペック 中古ノートパソコン 東芝 P55/HT Core i7 1195G7 16GB 1TB 高速SSD 無線LAN カメラ Windows11 Office バッテリ良好",
+     "price": 22111,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/l1257692342",
+     "shop": "",
      "used": true
     }
    ]
@@ -207,13 +207,13 @@
   "itemCount": 15
  },
  "usedSummary": {
-  "min": 10205,
-  "minSite": "yahoo_auction",
-  "minLabel": "Yahoo!オークション",
-  "minTitle": "1円~ Wi-Fi有 中古ノートパソコン パナソニック SV9RDLKS Core i5 10310U 8GB 256G 高速SSD 無線LAN カメラ Windows11 Office バッテリ良好",
-  "median": 22575,
+  "min": 10000,
+  "minSite": "mercari",
+  "minLabel": "メルカリ",
+  "minTitle": "Fujitsu LIFEBOOK E Series ノートPC 本体",
+  "median": 25150,
   "siteCount": 4,
-  "itemCount": 60
+  "itemCount": 54
  },
  "history": [
   {
@@ -1156,6 +1156,21 @@
     "yodobashi": 62640,
     "yahoo_auction": 10205,
     "mercari": 15600
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "newMin": 20545,
+   "newMedian": 36300,
+   "usedMin": 10000,
+   "usedMedian": 25150,
+   "sites": {
+    "sofmap": 20545,
+    "rakuten": 32800,
+    "yahoo_shopping": 39800,
+    "yodobashi": 62640,
+    "mercari": 10000,
+    "yahoo_auction": 14850
    }
   }
  ]

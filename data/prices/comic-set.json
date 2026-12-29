@@ -1,16 +1,16 @@
 {
  "slug": "comic-set",
  "term": "コミック 全巻セット",
- "date": "2026-12-29",
- "capturedAt": "2026-12-28T20:10:06.441Z",
+ "date": "2026-12-30",
+ "capturedAt": "2026-12-29T20:10:06.857Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 6,
+   "count": 8,
    "min": 5500,
-   "median": 14559,
+   "median": 17944,
    "max": 43868,
    "items": [
     {
@@ -42,7 +42,7 @@
    "used": false,
    "count": 20,
    "min": 11154,
-   "median": 16324,
+   "median": 18425,
    "max": 41316,
    "items": [
     {
@@ -53,16 +53,16 @@
      "used": false
     },
     {
-     "title": "1月上旬より発送予定 / 新品 / ちいかわ なんか小さくてかわいいやつ (1-9巻 最新刊) 全巻セット / 入荷予約",
-     "price": 12595,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm2560436932.html",
+     "title": "[2月上旬より発送予定]新品 / 特典あり / 薬屋のひとりごと (1-17巻 最新刊)[コミッパ2026冬クリアカード8種付] 全巻セット[入荷予約]",
+     "price": 13090,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm5757449845a.html",
      "shop": "漫画全巻ドットコム Yahoo!ショッピング店",
      "used": false
     },
     {
-     "title": "[2月上旬より発送予定]新品 / 特典あり / 薬屋のひとりごと (1-17巻 最新刊)[コミッパ2026冬クリアカード8種付] 全巻セット[入荷予約]",
-     "price": 13090,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm5757449845a.html",
+     "title": "新品 / ドクターストーン Dr.STONE (1-27巻 全巻) 全巻セット",
+     "price": 13112,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm8880404811.html",
      "shop": "漫画全巻ドットコム Yahoo!ショッピング店",
      "used": false
     }
@@ -105,65 +105,65 @@
    ]
   },
   {
-   "site": "mercari",
-   "label": "メルカリ",
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
    "used": true,
-   "count": 14,
+   "count": 13,
    "min": 2000,
-   "median": 4270,
-   "max": 15500,
+   "median": 3610,
+   "max": 9918,
    "items": [
     {
-     "title": "黒子のバスケ 全巻セット（コンビニ限定）",
+     "title": "QけBё 地獄先生 ぬ～べ～ 全31巻 真倉翔 岡野剛 集英社 ジャンプコミックス 全巻セット まとめて31冊セット",
      "price": 2000,
-     "url": "https://jp.mercari.com/item/m60664086999",
-     "shop": "メルカリ",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/v1257388672",
+     "shop": "",
      "used": true
     },
     {
-     "title": "黒子のバスケ 全巻セット 1-30巻+2冊",
-     "price": 2250,
-     "url": "https://jp.mercari.com/item/m21451936839",
-     "shop": "メルカリ",
+     "title": "戦争と平和 全巻セット／6巻揃 トルストイ／作 岩波文庫",
+     "price": 2200,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/n1258161577",
+     "shop": "",
      "used": true
     },
     {
-     "title": "ハカイジュウ 1-21巻 全巻セット 本田真吾",
-     "price": 2500,
-     "url": "https://jp.mercari.com/item/m58291439376",
-     "shop": "メルカリ",
+     "title": "はたらく細胞 1-6巻 全巻セット コミックセット セル品 清水茜 アニメ化＆映画化作品",
+     "price": 2800,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/p1258145332",
+     "shop": "",
      "used": true
     }
    ]
   },
   {
-   "site": "yahoo_auction",
-   "label": "Yahoo!オークション",
+   "site": "mercari",
+   "label": "メルカリ",
    "used": true,
-   "count": 8,
-   "min": 2310,
-   "median": 3951,
-   "max": 9500,
+   "count": 10,
+   "min": 2500,
+   "median": 5800,
+   "max": 15000,
    "items": [
     {
-     "title": "中古 夏目アラタの結婚 1～12巻 漫画 全巻セット ビッグコミックス 青年コミック 乃木坂太郎 小学館",
-     "price": 2310,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/e1258024091",
-     "shop": "",
+     "title": "漫画 五等分の花嫁 全巻セット",
+     "price": 2500,
+     "url": "https://jp.mercari.com/item/m83862740899",
+     "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "全巻セット 食糧人類、食糧人類Re:",
-     "price": 2800,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/w1256755808",
-     "shop": "",
+     "title": "鬼滅の刃 全巻セット",
+     "price": 2980,
+     "url": "https://jp.mercari.com/item/m21296144555",
+     "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "海が走るエンドロール 全巻セット",
-     "price": 3200,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/b1257442737",
-     "shop": "",
+     "title": "（12/29値引きしました）ケンガンアシュラ 全巻セット 0〜27巻",
+     "price": 3500,
+     "url": "https://jp.mercari.com/item/m14821613379",
+     "shop": "メルカリ",
      "used": true
     }
    ]
@@ -174,18 +174,18 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "封神演義 ＜1〜23巻完結＞ 藤崎竜",
-  "median": 18612,
+  "median": 19663,
   "siteCount": 4,
-  "itemCount": 28
+  "itemCount": 30
  },
  "usedSummary": {
   "min": 2000,
-  "minSite": "mercari",
-  "minLabel": "メルカリ",
-  "minTitle": "黒子のバスケ 全巻セット（コンビニ限定）",
-  "median": 4111,
+  "minSite": "yahoo_auction",
+  "minLabel": "Yahoo!オークション",
+  "minTitle": "QけBё 地獄先生 ぬ～べ～ 全31巻 真倉翔 岡野剛 集英社 ジャンプコミックス 全巻セット まとめて31冊セット",
+  "median": 4705,
   "siteCount": 2,
-  "itemCount": 22
+  "itemCount": 23
  },
  "history": [
   {
@@ -1120,6 +1120,21 @@
     "yodobashi": 24948,
     "mercari": 2000,
     "yahoo_auction": 2310
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "newMin": 5500,
+   "newMedian": 19663,
+   "usedMin": 2000,
+   "usedMedian": 4705,
+   "sites": {
+    "rakuten": 5500,
+    "yahoo_shopping": 11154,
+    "biccamera": 20900,
+    "yodobashi": 24948,
+    "yahoo_auction": 2000,
+    "mercari": 2500
    }
   }
  ]

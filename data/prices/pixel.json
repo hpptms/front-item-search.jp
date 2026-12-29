@@ -1,8 +1,8 @@
 {
  "slug": "pixel",
  "term": "Google Pixel",
- "date": "2026-12-29",
- "capturedAt": "2026-12-28T20:10:06.441Z",
+ "date": "2026-12-30",
+ "capturedAt": "2026-12-29T20:10:06.857Z",
  "sites": [
   {
    "site": "rakuten",
@@ -10,7 +10,7 @@
    "used": false,
    "count": 12,
    "min": 27800,
-   "median": 84980,
+   "median": 83850,
    "max": 99840,
    "items": [
     {
@@ -40,11 +40,18 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 11,
-   "min": 43000,
-   "median": 86800,
+   "count": 12,
+   "min": 29700,
+   "median": 85300,
    "max": 89800,
    "items": [
+    {
+     "title": "Google Pixel 7a 128GB Sea SIMフリー",
+     "price": 29700,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdensidonya%2F0840244702182-d.html",
+     "shop": "電子問屋",
+     "used": false
+    },
     {
      "title": "Google Pixel 7a 128GB Bランク スマホ 本体 SIMフリー 美品 にこスマ認定整備済み品(リファービッシュ 整備済品)",
      "price": 29800,
@@ -58,12 +65,37 @@
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnicosuma%2Fgoogle-refurbish-pixel6a-128.html",
      "shop": "にこスマ",
      "used": true
+    }
+   ]
+  },
+  {
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
+   "used": true,
+   "count": 15,
+   "min": 15000,
+   "median": 20000,
+   "max": 30500,
+   "items": [
+    {
+     "title": "初代 Google Pixel XL 128GB ブラック ジャンク扱い",
+     "price": 15000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/x1258189961",
+     "shop": "",
+     "used": true
     },
     {
-     "title": "Google Pixel 7a 128GB Aランク スマホ 本体 SIMフリー 美品 にこスマ認定整備済み品(リファービッシュ 整備済品)",
-     "price": 32800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnicosuma%2Fpxl-7a-128-a.html",
-     "shop": "にこスマ",
+     "title": "Google Pixel 4 ホワイト 128GB SIMフリー",
+     "price": 15500,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z758386452",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "AIG78 SIMフリー Google Pixel 8a ランクC",
+     "price": 16500,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/e1258057992",
+     "shop": "",
      "used": true
     }
    ]
@@ -72,18 +104,11 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 16,
-   "min": 15000,
-   "median": 22500,
-   "max": 69800,
+   "count": 14,
+   "min": 16200,
+   "median": 30500,
+   "max": 78500,
    "items": [
-    {
-     "title": "Google Pixel 6a ピクセル6a",
-     "price": 15000,
-     "url": "https://jp.mercari.com/item/m62136297698",
-     "shop": "メルカリ",
-     "used": true
-    },
     {
      "title": "Google Pixel 5a 本体",
      "price": 16200,
@@ -97,37 +122,12 @@
      "url": "https://jp.mercari.com/item/m79852861580",
      "shop": "メルカリ",
      "used": true
-    }
-   ]
-  },
-  {
-   "site": "yahoo_auction",
-   "label": "Yahoo!オークション",
-   "used": true,
-   "count": 10,
-   "min": 15455,
-   "median": 20000,
-   "max": 72000,
-   "items": [
-    {
-     "title": "★ ジャンク SoftBank Google Pixel 9a オブシディアン 128GB 1円 ! 1スタ !",
-     "price": 15455,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/c1258017726",
-     "shop": "",
-     "used": true
     },
     {
-     "title": "Google Pixel 6a ピクセル6a",
-     "price": 16000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z757499768",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "251 Google Pixel 6 128GB Sorta Seafoam SIMフリー",
-     "price": 18800,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z757558796",
-     "shop": "",
+     "title": "Google Pixel 6a チョーク 128GB SIMフリー",
+     "price": 18000,
+     "url": "https://jp.mercari.com/item/m10207241578",
+     "shop": "メルカリ",
      "used": true
     }
    ]
@@ -138,18 +138,18 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "Google Pixel 7a 128GB チャコール スノー シー コーラル docomo au SIMフリー G82U8",
-  "median": 85890,
+  "median": 84575,
   "siteCount": 2,
-  "itemCount": 23
+  "itemCount": 24
  },
  "usedSummary": {
   "min": 15000,
-  "minSite": "mercari",
-  "minLabel": "メルカリ",
-  "minTitle": "Google Pixel 6a ピクセル6a",
-  "median": 30650,
+  "minSite": "yahoo_auction",
+  "minLabel": "Yahoo!オークション",
+  "minTitle": "初代 Google Pixel XL 128GB ブラック ジャンク扱い",
+  "median": 34650,
   "siteCount": 4,
-  "itemCount": 38
+  "itemCount": 41
  },
  "history": [
   {
@@ -977,6 +977,19 @@
     "yahoo_shopping": 43000,
     "mercari": 15000,
     "yahoo_auction": 15455
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "newMin": 27800,
+   "newMedian": 84575,
+   "usedMin": 15000,
+   "usedMedian": 34650,
+   "sites": {
+    "rakuten": 27800,
+    "yahoo_shopping": 29700,
+    "yahoo_auction": 15000,
+    "mercari": 16200
    }
   }
  ]

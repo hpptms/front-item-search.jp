@@ -1,16 +1,16 @@
 {
  "slug": "iphone",
  "term": "iPhone",
- "date": "2026-12-29",
- "capturedAt": "2026-12-28T20:10:06.441Z",
+ "date": "2026-12-30",
+ "capturedAt": "2026-12-29T20:10:06.857Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 10,
+   "count": 9,
    "min": 41800,
-   "median": 136600,
+   "median": 138800,
    "max": 255900,
    "items": [
     {
@@ -55,14 +55,14 @@
     {
      "title": "Apple(アップル) iPhone14 128GB スターライト MPUQ3J／A SIMフリー",
      "price": 67865,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F2133080098679%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13181134%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F2133080089899%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13181153%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "ソフマップ楽天市場店",
      "used": false
     },
     {
      "title": "Apple(アップル) iPhone14 128GB スターライト MPUQ3J／A SIMフリー",
      "price": 67865,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F2133080089042%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13181133%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F2133080089219%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13181135%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "ソフマップ楽天市場店",
      "used": false
     }
@@ -101,32 +101,64 @@
    ]
   },
   {
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
+   "used": true,
+   "count": 3,
+   "min": 15000,
+   "median": 15800,
+   "max": 20000,
+   "items": [
+    {
+     "title": "Apple iPhone12 simフリー ブラック本体 128GB",
+     "price": 15000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z758148658",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "Apple iPhone SE 第3世代 64GB スペースグレイ SIMフリー",
+     "price": 15800,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z758406680",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "SIMフリー iPhoneXS Max 64GB Gold シムフリー アイフォンXS マックス iPhone XS ゴールド 金 apple docomo 本体 SIMロックなし A2102",
+     "price": 20000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/m1258059640",
+     "shop": "",
+     "used": true
+    }
+   ]
+  },
+  {
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 6,
-   "min": 19000,
-   "median": 32500,
+   "count": 4,
+   "min": 21000,
+   "median": 30600,
    "max": 86000,
    "items": [
-    {
-     "title": "iPhone 13 128GB 本体",
-     "price": 19000,
-     "url": "https://jp.mercari.com/item/m14587057222",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "Apple iPhone 11 ホワイト 本体 64GB",
-     "price": 20000,
-     "url": "https://jp.mercari.com/item/m87173762008",
-     "shop": "メルカリ",
-     "used": true
-    },
     {
      "title": "iPhone 12 64GB 本体",
      "price": 21000,
      "url": "https://jp.mercari.com/item/m25193871944",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "Apple iPhone 12 本体 ホワイト 64GB",
+     "price": 23200,
+     "url": "https://jp.mercari.com/item/m68021444984",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "Apple iPhone 13 本体 256gb",
+     "price": 37999,
+     "url": "https://jp.mercari.com/item/m57473828210",
      "shop": "メルカリ",
      "used": true
     }
@@ -138,18 +170,18 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "アップル iPhone 12 64GB ブラック SIM フリー",
-  "median": 136600,
+  "median": 138140,
   "siteCount": 3,
-  "itemCount": 32
+  "itemCount": 31
  },
  "usedSummary": {
-  "min": 19000,
-  "minSite": "mercari",
-  "minLabel": "メルカリ",
-  "minTitle": "iPhone 13 128GB 本体",
-  "median": 39390,
-  "siteCount": 3,
-  "itemCount": 18
+  "min": 15000,
+  "minSite": "yahoo_auction",
+  "minLabel": "Yahoo!オークション",
+  "minTitle": "Apple iPhone12 simフリー ブラック本体 128GB",
+  "median": 34995,
+  "siteCount": 4,
+  "itemCount": 19
  },
  "history": [
   {
@@ -1032,6 +1064,20 @@
     "sofmap": 67865,
     "yahoo_shopping": 133980,
     "mercari": 19000
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "newMin": 41800,
+   "newMedian": 138140,
+   "usedMin": 15000,
+   "usedMedian": 34995,
+   "sites": {
+    "rakuten": 41800,
+    "sofmap": 67865,
+    "yahoo_shopping": 133980,
+    "yahoo_auction": 15000,
+    "mercari": 21000
    }
   }
  ]
