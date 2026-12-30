@@ -1,8 +1,8 @@
 {
  "slug": "mirrorless",
  "term": "ミラーレス一眼",
- "date": "2026-12-30",
- "capturedAt": "2026-12-29T20:10:06.857Z",
+ "date": "2026-12-31",
+ "capturedAt": "2026-12-30T20:10:03.946Z",
  "sites": [
   {
    "site": "rakuten",
@@ -42,7 +42,7 @@
    "used": false,
    "count": 20,
    "min": 89000,
-   "median": 231525,
+   "median": 245120,
    "max": 575300,
    "items": [
     {
@@ -107,7 +107,7 @@
    "count": 19,
    "min": 89917,
    "median": 156200,
-   "max": 357500,
+   "max": 740300,
    "items": [
     {
      "title": "[新品]Panasonic パナソニック LUMIX G100D Kキット 標準ズームレンズ(DC-G100DK-K)",
@@ -136,9 +136,9 @@
    "site": "edion",
    "label": "エディオン",
    "used": false,
-   "count": 16,
+   "count": 17,
    "min": 94912,
-   "median": 169400,
+   "median": 174900,
    "max": 374000,
    "items": [
     {
@@ -156,9 +156,9 @@
      "used": false
     },
     {
-     "title": "SONY ソニー ミラーレス一眼カメラ・ボディ VLOGCAM ZV-E10 ホワイト ZV-E10 W [ZVE10W]",
+     "title": "SONY ソニー ミラーレス一眼カメラ・ボディ VLOGCAM ZV-E10 ブラック ZV-E10 B [ZVE10B]",
      "price": 108900,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4548736128361%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10737734%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4548736128354%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fedion%2Fi%2F10737733%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "エディオン 楽天市場店",
      "used": false
     }
@@ -201,17 +201,10 @@
    "label": "ジョーシン",
    "used": false,
    "count": 20,
-   "min": 113300,
-   "median": 196536,
-   "max": 399000,
+   "min": 119900,
+   "median": 197877,
+   "max": 355300,
    "items": [
-    {
-     "title": "キヤノン ミラーレス一眼カメラ「EOS R50 V」ボディ EOSR50V Canon",
-     "price": 113300,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4549292241525-34-48497-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F14562701%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "Joshin web 家電とPCの大型専門店",
-     "used": false
-    },
     {
      "title": "ニコン ミラーレス一眼カメラ「Z30」16-50 VR レンズキット NIKONZ30LK",
      "price": 119900,
@@ -225,6 +218,13 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4960759906311-34-48084-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F13735090%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "Joshin web 家電とPCの大型専門店",
      "used": false
+    },
+    {
+     "title": "ニコン ミラーレス一眼カメラ「Z fc」レンズキット ZFCLK16-50SL DXフォーマット Nikon",
+     "price": 150700,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4960759906335-34-48084-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F13735083%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "Joshin web 家電とPCの大型専門店",
+     "used": false
     }
    ]
   },
@@ -232,29 +232,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 14,
+   "count": 11,
    "min": 30000,
-   "median": 49220,
-   "max": 310000,
+   "median": 60000,
+   "max": 130000,
    "items": [
     {
-     "title": "Panasonic LUMIX GF1 ミラーレス一眼 黒",
+     "title": "OLYMPUS OM-D E-M5 レンズキット",
      "price": 30000,
-     "url": "https://jp.mercari.com/item/m15967873871",
+     "url": "https://jp.mercari.com/item/m33673689757",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "OLYMPUS ミラーレス一眼 本体 レンズセット E-P3",
-     "price": 32000,
-     "url": "https://jp.mercari.com/item/m84358918457",
+     "title": "SONY α6300 (シャッター不良)",
+     "price": 38000,
+     "url": "https://jp.mercari.com/item/m83028782014",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "OLYMPUS ミラーレス一眼 電子ビューファインダー+レンズ3本セット",
-     "price": 33800,
-     "url": "https://jp.mercari.com/item/m21343858282",
+     "title": "SONY α6000 シルバー 16-50mmパワーズームレンズキット",
+     "price": 47900,
+     "url": "https://jp.mercari.com/item/m72106303652",
      "shop": "メルカリ",
      "used": true
     }
@@ -264,10 +264,10 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 5,
+   "count": 9,
    "min": 40800,
-   "median": 49009,
-   "max": 102000,
+   "median": 61000,
+   "max": 100000,
    "items": [
     {
      "title": "Panasonic LUMIX DMC-G8M ボディ 製品箱付 ミラーレス一眼カメラ #14L048",
@@ -278,15 +278,15 @@
     },
     {
      "title": "FUJIFILM ミラーレス一眼カメラ X-M1 シルバー レンズキット",
-     "price": 42000,
+     "price": 41800,
      "url": "https://auctions.yahoo.co.jp/jp/auction/z758086626",
      "shop": "",
      "used": true
     },
     {
-     "title": "04w8961● Nikon ニコン フルサイズミラーレスレンズキット Z5 24-50 キット ミラーレス 一眼 中古品",
-     "price": 49009,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/q1257995683",
+     "title": "Nikon Z5 ニコン ミラーレス一眼 デジタルカメラ ボディ 光学機器 通電動作確認済み",
+     "price": 49002,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/p1256363875",
      "shop": "",
      "used": true
     }
@@ -300,16 +300,16 @@
   "minTitle": "オリンパス PEN E-P7 ボディ シルバー ミラーレス一眼カメラ ペン OLYMPUS（出荷後転送不可）",
   "median": 176000,
   "siteCount": 7,
-  "itemCount": 130
+  "itemCount": 131
  },
  "usedSummary": {
   "min": 30000,
   "minSite": "mercari",
   "minLabel": "メルカリ",
-  "minTitle": "Panasonic LUMIX GF1 ミラーレス一眼 黒",
-  "median": 49220,
+  "minTitle": "OLYMPUS OM-D E-M5 レンズキット",
+  "median": 61000,
   "siteCount": 3,
-  "itemCount": 20
+  "itemCount": 21
  },
  "history": [
   {
@@ -1475,6 +1475,24 @@
     "edion": 94912,
     "sofmap": 108900,
     "joshin": 113300,
+    "mercari": 30000,
+    "yahoo_auction": 40800
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "newMin": 69980,
+   "newMedian": 176000,
+   "usedMin": 30000,
+   "usedMedian": 61000,
+   "sites": {
+    "rakuten": 69980,
+    "biccamera": 89000,
+    "yodobashi": 89100,
+    "yahoo_shopping": 89917,
+    "edion": 94912,
+    "sofmap": 108900,
+    "joshin": 119900,
     "mercari": 30000,
     "yahoo_auction": 40800
    }

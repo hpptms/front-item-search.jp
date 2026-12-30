@@ -1,16 +1,16 @@
 {
  "slug": "mario-party-jamboree",
  "term": "スーパー マリオパーティ ジャンボリー",
- "date": "2026-12-30",
- "capturedAt": "2026-12-29T20:10:06.857Z",
+ "date": "2026-12-31",
+ "capturedAt": "2026-12-30T20:10:03.946Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 16,
+   "count": 17,
    "min": 4480,
-   "median": 6259,
+   "median": 6260,
    "max": 8032,
    "items": [
     {
@@ -22,7 +22,7 @@
     },
     {
      "title": "[Switch] スーパー マリオパーティ ジャンボリー 任天堂 (20241017)",
-     "price": 4904,
+     "price": 4859,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmediaworldkaitoriworld%2F10463348001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmediaworldkaitoriworld%2Fi%2F10715498%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "メディアワールド 販売&買取SHOP",
      "used": false
@@ -172,15 +172,22 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 19,
-   "min": 4500,
+   "count": 18,
+   "min": 3680,
    "median": 4800,
    "max": 7623,
    "items": [
     {
-     "title": "Nintendo Switch スーパー マリオパーティ ジャンボリー ソフトのみ",
-     "price": 4500,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z758446728",
+     "title": "Nintendo Switch スーパーマリオパーティ ジャンボリー 正常作動確認済",
+     "price": 3680,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/q1258290723",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "ソフトのみ Switch スーパーマリオパーティ ジャンボリー",
+     "price": 4400,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z757826936",
      "shop": "",
      "used": true
     },
@@ -188,13 +195,6 @@
      "title": "Switch スーパーマリオパーティ ジャンボリー ソフトのみ",
      "price": 4500,
      "url": "https://auctions.yahoo.co.jp/jp/auction/z758377102",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "24時間以内発送 スーパー マリオパーティ ジャンボリー [通常版]",
-     "price": 4700,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z758371748",
      "shop": "",
      "used": true
     }
@@ -206,27 +206,27 @@
    "used": true,
    "count": 18,
    "min": 4800,
-   "median": 5200,
-   "max": 6600,
+   "median": 5000,
+   "max": 7100,
    "items": [
     {
      "title": "Switch スーパーマリオパーティ ジャンボリー",
      "price": 4800,
-     "url": "https://jp.mercari.com/item/m28627582280",
+     "url": "https://jp.mercari.com/item/m25493105470",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "スーパー マリオパーティ ジャンボリー Nintendo Switch",
+     "title": "ニンテンドースイッチソフト スーパー マリオパーティ ジャンボリー",
+     "price": 4805,
+     "url": "https://jp.mercari.com/shops/product/2JYSPbrn2C4MV9CuR5GbFR",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "スーパー マリオパーティ ジャンボリー Switch",
      "price": 4899,
-     "url": "https://jp.mercari.com/item/m61755441789",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "Switch スーパーマリオパーティ ジャンボリー",
-     "price": 4980,
-     "url": "https://jp.mercari.com/item/m91148672956",
+     "url": "https://jp.mercari.com/item/m43584270832",
      "shop": "メルカリ",
      "used": true
     }
@@ -240,16 +240,16 @@
   "minTitle": "スーパー マリオパーティ ジャンボリーソフト:ニンテンドーSwitchソフト／任天堂キャラクター・ゲーム",
   "median": 7112,
   "siteCount": 6,
-  "itemCount": 42
+  "itemCount": 43
  },
  "usedSummary": {
-  "min": 4500,
+  "min": 3680,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "Nintendo Switch スーパー マリオパーティ ジャンボリー ソフトのみ",
-  "median": 5200,
+  "minTitle": "Nintendo Switch スーパーマリオパーティ ジャンボリー 正常作動確認済",
+  "median": 5000,
   "siteCount": 3,
-  "itemCount": 38
+  "itemCount": 37
  },
  "history": [
   {
@@ -1332,6 +1332,23 @@
     "yodobashi": 6600,
     "biccamera": 6770,
     "yahoo_auction": 4500,
+    "mercari": 4800
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "newMin": 4480,
+   "newMedian": 7112,
+   "usedMin": 3680,
+   "usedMedian": 5000,
+   "sites": {
+    "rakuten": 4480,
+    "yahoo_shopping": 5648,
+    "joshin": 6260,
+    "edion": 6260,
+    "yodobashi": 6600,
+    "biccamera": 6770,
+    "yahoo_auction": 3680,
     "mercari": 4800
    }
   }

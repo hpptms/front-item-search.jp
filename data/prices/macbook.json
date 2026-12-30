@@ -1,48 +1,16 @@
 {
  "slug": "macbook",
  "term": "MacBook",
- "date": "2026-12-30",
- "capturedAt": "2026-12-29T20:10:06.857Z",
+ "date": "2026-12-31",
+ "capturedAt": "2026-12-30T20:10:03.946Z",
  "sites": [
-  {
-   "site": "yahoo_shopping",
-   "label": "Yahoo!ショッピング",
-   "used": false,
-   "count": 8,
-   "min": 61980,
-   "median": 141260,
-   "max": 206980,
-   "items": [
-    {
-     "title": "Apple MacBook Air 13インチ M1(CPU:8C/GPU:7C) 8GB/256GB スペースグレイ MGN63J/A (M1・2020) 保証期間１ヶ月",
-     "price": 61980,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjanpara%2F95024285-95.html",
-     "shop": "じゃんぱら Yahoo!店",
-     "used": false
-    },
-    {
-     "title": "Appple MacBook NEO MHFA4J/A | アップル マックブック ノートパソコン 軽量 初心者 学生 新生活 新社会人 入学祝い プレゼント 大容量",
-     "price": 119000,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4549995664591.html",
-     "shop": "ベイシア ヤフーショップ",
-     "used": false
-    },
-    {
-     "title": "Apple アップル 13.6インチ MacBook Air Liquid Retinaディスプレイ M3チップ 8コアCPUと8コアGPU メモリ 8GB SSD 256GB 日本語キーボード MRXV3J/A",
-     "price": 119800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbjy-store%2Fmacbook-air-md3.html",
-     "shop": "BJYストア",
-     "used": false
-    }
-   ]
-  },
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 9,
+   "count": 10,
    "min": 117800,
-   "median": 160930,
+   "median": 182865,
    "max": 474800,
    "items": [
     {
@@ -69,12 +37,44 @@
    ]
   },
   {
+   "site": "yahoo_shopping",
+   "label": "Yahoo!ショッピング",
+   "used": false,
+   "count": 8,
+   "min": 118979,
+   "median": 169590,
+   "max": 249800,
+   "items": [
+    {
+     "title": "MacBook Neo 256GB SSD 8GB メモリ Apple A18 Proチップ MHFA4J/A 13インチ 6コア シルバー Liquid Retina ディスプレイ 新品 13型 MHFA4JA アップル",
+     "price": 118979,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftry3%2F4549995664591.html",
+     "shop": "トライスリー",
+     "used": false
+    },
+    {
+     "title": "Appple MacBook NEO MHFA4J/A | アップル マックブック ノートパソコン 軽量 初心者 学生 新生活 新社会人 入学祝い プレゼント 大容量",
+     "price": 119000,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4549995664591.html",
+     "shop": "ベイシア ヤフーショップ",
+     "used": false
+    },
+    {
+     "title": "Apple アップル 13.6インチ MacBook Air Liquid Retinaディスプレイ M3チップ 8コアCPUと8コアGPU メモリ 8GB SSD 256GB 日本語キーボード MRXV3J/A",
+     "price": 119800,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbjy-store%2Fmacbook-air-md3.html",
+     "shop": "BJYストア",
+     "used": false
+    }
+   ]
+  },
+  {
    "site": "yodobashi",
    "label": "ヨドバシ.com",
    "used": false,
    "count": 18,
    "min": 119800,
-   "median": 296800,
+   "median": 298800,
    "max": 499800,
    "items": [
     {
@@ -101,87 +101,87 @@
    ]
   },
   {
-   "site": "yahoo_auction",
-   "label": "Yahoo!オークション",
+   "site": "mercari",
+   "label": "メルカリ",
    "used": true,
-   "count": 11,
-   "min": 28050,
-   "median": 50050,
-   "max": 265000,
+   "count": 12,
+   "min": 25000,
+   "median": 45400,
+   "max": 176600,
    "items": [
     {
-     "title": "N 2 Apple / MacBook Pro A2289(13-inch,2020,TwoThunderbolt 3ports) / core i5-1.4GHz / メモリ：8GB / SSD：256GB",
-     "price": 28050,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/e1257409744",
-     "shop": "",
+     "title": "Apple MacBook 12インチ ゴールド 2017 最終モデル",
+     "price": 25000,
+     "url": "https://jp.mercari.com/item/m26470873036",
+     "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "1円 Apple MacBook Air 13.6インチ M2 2022 8GB 256GB ミッドナイト A2681 Z1600006MJ/A ノートパソコン",
-     "price": 31900,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/e1257884947",
-     "shop": "",
+     "title": "MacBook Pro 15インチ i7 16GB 512GB",
+     "price": 27000,
+     "url": "https://jp.mercari.com/item/m43153071519",
+     "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Apple MacBook Air 13 M1(M1)/16GB/512GB/13.3/macOS10以降 ★1円開始★",
-     "price": 32450,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/u1257649455",
-     "shop": "",
+     "title": "MacBook Air 2020 i3 8GB 256GB A2179 シルバー",
+     "price": 30000,
+     "url": "https://jp.mercari.com/item/m91627504847",
+     "shop": "メルカリ",
      "used": true
     }
    ]
   },
   {
-   "site": "mercari",
-   "label": "メルカリ",
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
    "used": true,
-   "count": 11,
-   "min": 31800,
-   "median": 58500,
-   "max": 194000,
+   "count": 12,
+   "min": 30012,
+   "median": 43161,
+   "max": 265000,
    "items": [
     {
-     "title": "MacBook Air 13インチ Space Gray 256GB 2019",
-     "price": 31800,
-     "url": "https://jp.mercari.com/item/m17251026662",
-     "shop": "メルカリ",
+     "title": "Apple MacBook Air 13インチ 2018 Core i5 8GB SSD 256GB スペースグレイ 92% 美品 動作確認済",
+     "price": 30012,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/f1257299153",
+     "shop": "",
      "used": true
     },
     {
-     "title": "Apple MacBook M2 本体 シルバー",
-     "price": 42800,
-     "url": "https://jp.mercari.com/item/m19147947065",
-     "shop": "メルカリ",
+     "title": "MacBook Pro 13インチ 2018 i5 16GB 512GB",
+     "price": 30200,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/b1256641140",
+     "shop": "",
      "used": true
     },
     {
-     "title": "Apple MacBook Air ゴールド 本体",
-     "price": 50000,
-     "url": "https://jp.mercari.com/item/m72110294303",
-     "shop": "メルカリ",
+     "title": "1円 Apple MacBook Air 13.6インチ M2 2022 8GB 256GB ミッドナイト A2681 Z1600006MJ/A ノートパソコン",
+     "price": 35200,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/e1257884947",
+     "shop": "",
      "used": true
     }
    ]
   }
  ],
  "newSummary": {
-  "min": 61980,
-  "minSite": "yahoo_shopping",
-  "minLabel": "Yahoo!ショッピング",
-  "minTitle": "Apple MacBook Air 13インチ M1(CPU:8C/GPU:7C) 8GB/256GB スペースグレイ MGN63J/A (M1・2020) 保証期間１ヶ月",
-  "median": 160930,
+  "min": 117800,
+  "minSite": "rakuten",
+  "minLabel": "楽天市場",
+  "minTitle": "Apple アップル 13.6インチ MacBook Air Liquid Retinaディスプレイ M3チップ 8コアCPUと8コアGPU/ メモリ 8GB/ SSD 256GB/ 日本語キーボード/ MRXV3J/A ミッドナイト",
+  "median": 182865,
   "siteCount": 3,
-  "itemCount": 35
+  "itemCount": 36
  },
  "usedSummary": {
-  "min": 28050,
-  "minSite": "yahoo_auction",
-  "minLabel": "Yahoo!オークション",
-  "minTitle": "N 2 Apple / MacBook Pro A2289(13-inch,2020,TwoThunderbolt 3ports) / core i5-1.4GHz / メモリ：8GB / SSD：256GB",
-  "median": 58500,
+  "min": 25000,
+  "minSite": "mercari",
+  "minLabel": "メルカリ",
+  "minTitle": "Apple MacBook 12インチ ゴールド 2017 最終モデル",
+  "median": 45400,
   "siteCount": 3,
-  "itemCount": 31
+  "itemCount": 33
  },
  "history": [
   {
@@ -1104,6 +1104,20 @@
     "yodobashi": 119800,
     "yahoo_auction": 28050,
     "mercari": 31800
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "newMin": 117800,
+   "newMedian": 182865,
+   "usedMin": 25000,
+   "usedMedian": 45400,
+   "sites": {
+    "rakuten": 117800,
+    "yahoo_shopping": 118979,
+    "yodobashi": 119800,
+    "mercari": 25000,
+    "yahoo_auction": 30012
    }
   }
  ]

@@ -1,17 +1,17 @@
 {
  "slug": "sumaho",
  "term": "スマホ",
- "date": "2026-12-30",
- "capturedAt": "2026-12-29T20:10:06.857Z",
+ "date": "2026-12-31",
+ "capturedAt": "2026-12-30T20:10:03.946Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 16,
+   "count": 15,
    "min": 22480,
-   "median": 43450,
-   "max": 156700,
+   "median": 43000,
+   "max": 142980,
    "items": [
     {
      "title": "「未開封/未使用/国内版SIMフリー」Galaxy A25 5G 64GB docomo版 au/UQ版 ソフトバンク版 Yモバイル版 SIMフリー版 楽天版 ライトブルー ブルー ブラック 白ロム スマホ 本体 楽天モバイル対応",
@@ -28,10 +28,10 @@
      "used": false
     },
     {
-     "title": "＼楽天ランキング入賞／ [新品未使用品｜SIMフリー] arrowsWe2 本体 ｜docomo版 F-52E ｜ au/UQ版 FCG02 ｜ Softbank版 A402FC ｜ 楽天版 M07 SIMフリー スマホ arrows We",
-     "price": 25600,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ficockaden%2Farrows-we2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ficockaden%2Fi%2F10004464%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "家電問屋 楽天市場店",
+     "title": "[国内版SIMフリー][新品未使用] OPPO A5 グリーン/ホワイト au|UQ版/Yモバイル版/楽天版/SIMフリー版 4GB+128GB スマホ 本体 楽天モバイル対応",
+     "price": 23980,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbest1mobile%2Foppo-a5%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbest1mobile%2Fi%2F10001623%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "デジタルトレーディング",
      "used": false
     }
    ]
@@ -40,9 +40,9 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 8,
+   "count": 6,
    "min": 23254,
-   "median": 36900,
+   "median": 34900,
    "max": 259800,
    "items": [
     {
@@ -211,15 +211,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 1,
-   "min": 12800,
-   "median": 12800,
-   "max": 12800,
+   "count": 3,
+   "min": 11500,
+   "median": 23000,
+   "max": 155000,
    "items": [
     {
-     "title": "★極美品★docomo らくらくスマートフォン F-42A ピンク SIMフリー",
-     "price": 12800,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/h1244673800",
+     "title": "OUKITEL C61 本体 SIMフリー スマホ 6.88インチ",
+     "price": 11500,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z758211762",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "Google Pixel 7a 128GB チャコール SIMフリー 箱・付属品完備 Google Pixel 7a SIMフリーimei353301813826620",
+     "price": 23000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/e1251513239",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "iPhone 17 Pro 256GB コズミックオレンジ SIMフリーご",
+     "price": 155000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/c1258285839",
      "shop": "",
      "used": true
     }
@@ -229,29 +243,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 6,
-   "min": 15000,
-   "median": 24250,
-   "max": 54000,
+   "count": 16,
+   "min": 12300,
+   "median": 24249,
+   "max": 210000,
    "items": [
     {
-     "title": "iPhone X 256 GB White (Good Condition)",
-     "price": 15000,
-     "url": "https://jp.mercari.com/item/m39475223263",
+     "title": "Apple iPhone X 256GB シルバー simフリー",
+     "price": 12300,
+     "url": "https://jp.mercari.com/item/m83515483591",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "SHARP AQUOS SH-52C 本体のみ docomo",
-     "price": 17800,
-     "url": "https://jp.mercari.com/item/m47037755583",
+     "title": "SHARP AQUOS sense6 6GB/128GB SH-M19",
+     "price": 16500,
+     "url": "https://jp.mercari.com/item/m13046462208",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "iPhone13mini ピンク",
-     "price": 24000,
-     "url": "https://jp.mercari.com/item/m54039797429",
+     "title": "iPhone11 64GB SIMフリー ホワイト",
+     "price": 18000,
+     "url": "https://jp.mercari.com/item/m26120480426",
      "shop": "メルカリ",
      "used": true
     }
@@ -265,16 +279,16 @@
   "minTitle": "「未開封/未使用/国内版SIMフリー」Galaxy A25 5G 64GB docomo版 au/UQ版 ソフトバンク版 Yモバイル版 SIMフリー版 楽天版 ライトブルー ブルー ブラック 白ロム スマホ 本体 楽天モバイル対応",
   "median": 75565,
   "siteCount": 7,
-  "itemCount": 63
+  "itemCount": 60
  },
  "usedSummary": {
-  "min": 12800,
+  "min": 11500,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "★極美品★docomo らくらくスマートフォン F-42A ピンク SIMフリー",
-  "median": 24250,
+  "minTitle": "OUKITEL C61 本体 SIMフリー スマホ 6.88インチ",
+  "median": 24249,
   "siteCount": 3,
-  "itemCount": 15
+  "itemCount": 30
  },
  "history": [
   {
@@ -1436,6 +1450,24 @@
     "joshin": 77880,
     "yahoo_auction": 12800,
     "mercari": 15000
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "newMin": 22480,
+   "newMedian": 75565,
+   "usedMin": 11500,
+   "usedMedian": 24249,
+   "sites": {
+    "rakuten": 22480,
+    "yahoo_shopping": 23254,
+    "yodobashi": 31430,
+    "edion": 59300,
+    "biccamera": 59830,
+    "sofmap": 66330,
+    "joshin": 77880,
+    "yahoo_auction": 11500,
+    "mercari": 12300
    }
   }
  ]

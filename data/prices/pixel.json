@@ -1,16 +1,16 @@
 {
  "slug": "pixel",
  "term": "Google Pixel",
- "date": "2026-12-30",
- "capturedAt": "2026-12-29T20:10:06.857Z",
+ "date": "2026-12-31",
+ "capturedAt": "2026-12-30T20:10:03.946Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 12,
+   "count": 11,
    "min": 27800,
-   "median": 83850,
+   "median": 84980,
    "max": 99840,
    "items": [
     {
@@ -42,7 +42,7 @@
    "used": false,
    "count": 12,
    "min": 29700,
-   "median": 85300,
+   "median": 86890,
    "max": 89800,
    "items": [
     {
@@ -69,65 +69,65 @@
    ]
   },
   {
-   "site": "yahoo_auction",
-   "label": "Yahoo!オークション",
+   "site": "mercari",
+   "label": "メルカリ",
    "used": true,
-   "count": 15,
-   "min": 15000,
-   "median": 20000,
-   "max": 30500,
+   "count": 12,
+   "min": 17000,
+   "median": 26250,
+   "max": 78500,
    "items": [
     {
-     "title": "初代 Google Pixel XL 128GB ブラック ジャンク扱い",
-     "price": 15000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/x1258189961",
-     "shop": "",
+     "title": "Google Pixel 6a 本体",
+     "price": 17000,
+     "url": "https://jp.mercari.com/item/m33033179063",
+     "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Google Pixel 4 ホワイト 128GB SIMフリー",
-     "price": 15500,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z758386452",
-     "shop": "",
+     "title": "Google Pixel 7 128GB",
+     "price": 22000,
+     "url": "https://jp.mercari.com/item/m49784559217",
+     "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "AIG78 SIMフリー Google Pixel 8a ランクC",
-     "price": 16500,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/e1258057992",
-     "shop": "",
+     "title": "Google Pixel 7a Coral 128 GB（SIM フリー）",
+     "price": 22500,
+     "url": "https://jp.mercari.com/item/m97332455818",
+     "shop": "メルカリ",
      "used": true
     }
    ]
   },
   {
-   "site": "mercari",
-   "label": "メルカリ",
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
    "used": true,
-   "count": 14,
-   "min": 16200,
-   "median": 30500,
-   "max": 78500,
+   "count": 13,
+   "min": 18600,
+   "median": 28050,
+   "max": 57000,
    "items": [
     {
-     "title": "Google Pixel 5a 本体",
-     "price": 16200,
-     "url": "https://jp.mercari.com/item/m91022876549",
-     "shop": "メルカリ",
+     "title": "Google Pixel 7a 128GB チャコール Simフリー 良品 送料込み",
+     "price": 18600,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/g1258290240",
+     "shop": "",
      "used": true
     },
     {
-     "title": "Google Pixel 6a 本体",
-     "price": 17500,
-     "url": "https://jp.mercari.com/item/m79852861580",
-     "shop": "メルカリ",
+     "title": "Google Pixel7 128GB SIMフリー ホワイト 実働",
+     "price": 19800,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/t1257422761",
+     "shop": "",
      "used": true
     },
     {
-     "title": "Google Pixel 6a チョーク 128GB SIMフリー",
-     "price": 18000,
-     "url": "https://jp.mercari.com/item/m10207241578",
-     "shop": "メルカリ",
+     "title": "Google pixel 7a 128GB Sea au版 SIMフリー 本体のみ 動作確認済 IMEI記載あり。角傷凹み多少有。",
+     "price": 20000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/v1257822580",
+     "shop": "",
      "used": true
     }
    ]
@@ -138,18 +138,18 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "Google Pixel 7a 128GB チャコール スノー シー コーラル docomo au SIMフリー G82U8",
-  "median": 84575,
+  "median": 85935,
   "siteCount": 2,
-  "itemCount": 24
+  "itemCount": 23
  },
  "usedSummary": {
-  "min": 15000,
-  "minSite": "yahoo_auction",
-  "minLabel": "Yahoo!オークション",
-  "minTitle": "初代 Google Pixel XL 128GB ブラック ジャンク扱い",
-  "median": 34650,
+  "min": 17000,
+  "minSite": "mercari",
+  "minLabel": "メルカリ",
+  "minTitle": "Google Pixel 6a 本体",
+  "median": 31925,
   "siteCount": 4,
-  "itemCount": 41
+  "itemCount": 37
  },
  "history": [
   {
@@ -990,6 +990,19 @@
     "yahoo_shopping": 29700,
     "yahoo_auction": 15000,
     "mercari": 16200
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "newMin": 27800,
+   "newMedian": 85935,
+   "usedMin": 17000,
+   "usedMedian": 31925,
+   "sites": {
+    "rakuten": 27800,
+    "yahoo_shopping": 29700,
+    "mercari": 17000,
+    "yahoo_auction": 18600
    }
   }
  ]

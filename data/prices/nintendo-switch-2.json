@@ -1,16 +1,16 @@
 {
  "slug": "nintendo-switch-2",
  "term": "Nintendo Switch 2",
- "date": "2026-12-30",
- "capturedAt": "2026-12-29T20:10:06.857Z",
+ "date": "2026-12-31",
+ "capturedAt": "2026-12-30T20:10:03.946Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 16,
+   "count": 15,
    "min": 52800,
-   "median": 60390,
+   "median": 59980,
    "max": 67860,
    "items": [
     {
@@ -40,10 +40,10 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 15,
+   "count": 14,
    "min": 59248,
-   "median": 61480,
-   "max": 65980,
+   "median": 61435,
+   "max": 64200,
    "items": [
     {
      "title": "Nintendo Switch 2 日本語・国内専用 BEE-S-KB6CA 本体 任天堂 スイッチ2 平日14時までのご注文で当日発送 全国送料無料（一部地域を除く）",
@@ -72,9 +72,9 @@
    "site": "yodobashi",
    "label": "ヨドバシ.com",
    "used": false,
-   "count": 5,
+   "count": 4,
    "min": 59980,
-   "median": 62980,
+   "median": 62480,
    "max": 63980,
    "items": [
     {
@@ -136,15 +136,22 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 18,
-   "min": 41000,
-   "median": 47100,
-   "max": 56500,
+   "count": 15,
+   "min": 41500,
+   "median": 49800,
+   "max": 56600,
    "items": [
     {
-     "title": "gvj796 Nintendo Switch2 国内版 日本語版 マリオカ-トワールドセット 初期化済 ※マリオカートワールドダウンロードはございません",
-     "price": 41000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/k1258144596",
+     "title": "Nintendo Switch 2本体 ジョイコン2 (L) ライトパープル/(R) ライトグリーン",
+     "price": 41500,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z759037374",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "ニンテンドースイッチ2本体",
+     "price": 41950,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z758597414",
      "shop": "",
      "used": true
     },
@@ -154,13 +161,6 @@
      "url": "https://auctions.yahoo.co.jp/jp/auction/z757337902",
      "shop": "",
      "used": true
-    },
-    {
-     "title": "Nintendo Switch2 本体 ジョイコン2個 ストラップ2個 グリップ 外箱付",
-     "price": 43222,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z755082984",
-     "shop": "",
-     "used": true
     }
    ]
   },
@@ -168,29 +168,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 15,
-   "min": 46000,
-   "median": 54000,
-   "max": 56666,
+   "count": 16,
+   "min": 47800,
+   "median": 50750,
+   "max": 55555,
    "items": [
     {
-     "title": "Nintendo Switch 2 マリオカート ワールド セット",
-     "price": 46000,
-     "url": "https://jp.mercari.com/item/m67767890271",
+     "title": "Nintendo Switch 2(日本語/国内専用)",
+     "price": 47800,
+     "url": "https://jp.mercari.com/item/m30236460763",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Nintendo Switch 2 日本語・国内専用",
+     "title": "Nintendo Switch 2 本体 日本語国内専用 美品",
+     "price": 48000,
+     "url": "https://jp.mercari.com/item/m40756257535",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "Nintendo Switch 2(日本語/国内専用)",
      "price": 49000,
-     "url": "https://jp.mercari.com/item/m69148101603",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "Nintendo Switch 2 本体 日本国内版",
-     "price": 50000,
-     "url": "https://jp.mercari.com/item/m92634416130",
+     "url": "https://jp.mercari.com/item/m61676645768",
      "shop": "メルカリ",
      "used": true
     }
@@ -202,18 +202,18 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "Nintendo Switch2（日本国内専用）",
-  "median": 62230,
+  "median": 61958,
   "siteCount": 4,
-  "itemCount": 39
+  "itemCount": 36
  },
  "usedSummary": {
-  "min": 41000,
+  "min": 41500,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "gvj796 Nintendo Switch2 国内版 日本語版 マリオカ-トワールドセット 初期化済 ※マリオカートワールドダウンロードはございません",
-  "median": 50550,
+  "minTitle": "Nintendo Switch 2本体 ジョイコン2 (L) ライトパープル/(R) ライトグリーン",
+  "median": 50275,
   "siteCount": 2,
-  "itemCount": 33
+  "itemCount": 31
  },
  "history": [
   {
@@ -1203,6 +1203,21 @@
     "joshin": 59980,
     "yahoo_auction": 41000,
     "mercari": 46000
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "newMin": 52800,
+   "newMedian": 61958,
+   "usedMin": 41500,
+   "usedMedian": 50275,
+   "sites": {
+    "rakuten": 52800,
+    "yahoo_shopping": 59248,
+    "yodobashi": 59980,
+    "joshin": 59980,
+    "yahoo_auction": 41500,
+    "mercari": 47800
    }
   }
  ]

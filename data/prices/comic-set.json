@@ -1,16 +1,16 @@
 {
  "slug": "comic-set",
  "term": "コミック 全巻セット",
- "date": "2026-12-30",
- "capturedAt": "2026-12-29T20:10:06.857Z",
+ "date": "2026-12-31",
+ "capturedAt": "2026-12-30T20:10:03.946Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 8,
+   "count": 9,
    "min": 5500,
-   "median": 17944,
+   "median": 16769,
    "max": 43868,
    "items": [
     {
@@ -41,14 +41,21 @@
    "label": "Yahoo!ショッピング",
    "used": false,
    "count": 20,
-   "min": 11154,
-   "median": 18425,
-   "max": 41316,
+   "min": 8965,
+   "median": 17457,
+   "max": 37554,
    "items": [
     {
-     "title": "新品 / 鬼滅の刃 (1-23巻 全巻) 全巻セット",
-     "price": 11154,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm8880423270.html",
+     "title": "新品 / 葬送のフリーレン (1-15巻 最新刊) 全巻セット",
+     "price": 8965,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm5890490810.html",
+     "shop": "漫画全巻ドットコム Yahoo!ショッピング店",
+     "used": false
+    },
+    {
+     "title": "新品 / チェンソーマン (1-24巻 全巻) 全巻セット",
+     "price": 12452,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm8880440871.html",
      "shop": "漫画全巻ドットコム Yahoo!ショッピング店",
      "used": false
     },
@@ -56,13 +63,6 @@
      "title": "[2月上旬より発送予定]新品 / 特典あり / 薬屋のひとりごと (1-17巻 最新刊)[コミッパ2026冬クリアカード8種付] 全巻セット[入荷予約]",
      "price": 13090,
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm5757449845a.html",
-     "shop": "漫画全巻ドットコム Yahoo!ショッピング店",
-     "used": false
-    },
-    {
-     "title": "新品 / ドクターストーン Dr.STONE (1-27巻 全巻) 全巻セット",
-     "price": 13112,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm8880404811.html",
      "shop": "漫画全巻ドットコム Yahoo!ショッピング店",
      "used": false
     }
@@ -108,29 +108,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 13,
+   "count": 12,
    "min": 2000,
    "median": 3610,
-   "max": 9918,
+   "max": 5000,
    "items": [
     {
-     "title": "QけBё 地獄先生 ぬ～べ～ 全31巻 真倉翔 岡野剛 集英社 ジャンプコミックス 全巻セット まとめて31冊セット",
+     "title": "「ヒミズ 上＆下」古谷 実",
      "price": 2000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/v1257388672",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/c1257444284",
      "shop": "",
      "used": true
     },
     {
-     "title": "戦争と平和 全巻セット／6巻揃 トルストイ／作 岩波文庫",
-     "price": 2200,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/n1258161577",
+     "title": "家栽の人 全巻セット／15巻揃 魚戸おさむ／画 毛利甚八／作 小学館",
+     "price": 2071,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/u1258171973",
      "shop": "",
      "used": true
     },
     {
-     "title": "はたらく細胞 1-6巻 全巻セット コミックセット セル品 清水茜 アニメ化＆映画化作品",
-     "price": 2800,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/p1258145332",
+     "title": "ガンスリンガー・ガール 全巻セット",
+     "price": 2159,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/l1252832741",
      "shop": "",
      "used": true
     }
@@ -140,15 +140,15 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 10,
+   "count": 11,
    "min": 2500,
-   "median": 5800,
-   "max": 15000,
+   "median": 4200,
+   "max": 17500,
    "items": [
     {
-     "title": "漫画 五等分の花嫁 全巻セット",
+     "title": "食戟のソーマ 全巻セット 1巻～36巻",
      "price": 2500,
-     "url": "https://jp.mercari.com/item/m83862740899",
+     "url": "https://jp.mercari.com/item/m94577300369",
      "shop": "メルカリ",
      "used": true
     },
@@ -160,9 +160,9 @@
      "used": true
     },
     {
-     "title": "（12/29値引きしました）ケンガンアシュラ 全巻セット 0〜27巻",
-     "price": 3500,
-     "url": "https://jp.mercari.com/item/m14821613379",
+     "title": "鬼滅の刃 全巻セット 1-23巻 ➕零巻、20〜23初版",
+     "price": 3000,
+     "url": "https://jp.mercari.com/item/m88848633778",
      "shop": "メルカリ",
      "used": true
     }
@@ -174,16 +174,16 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "封神演義 ＜1〜23巻完結＞ 藤崎竜",
-  "median": 19663,
+  "median": 19179,
   "siteCount": 4,
-  "itemCount": 30
+  "itemCount": 31
  },
  "usedSummary": {
   "min": 2000,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "QけBё 地獄先生 ぬ～べ～ 全31巻 真倉翔 岡野剛 集英社 ジャンプコミックス 全巻セット まとめて31冊セット",
-  "median": 4705,
+  "minTitle": "「ヒミズ 上＆下」古谷 実",
+  "median": 3905,
   "siteCount": 2,
   "itemCount": 23
  },
@@ -1131,6 +1131,21 @@
    "sites": {
     "rakuten": 5500,
     "yahoo_shopping": 11154,
+    "biccamera": 20900,
+    "yodobashi": 24948,
+    "yahoo_auction": 2000,
+    "mercari": 2500
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "newMin": 5500,
+   "newMedian": 19179,
+   "usedMin": 2000,
+   "usedMedian": 3905,
+   "sites": {
+    "rakuten": 5500,
+    "yahoo_shopping": 8965,
     "biccamera": 20900,
     "yodobashi": 24948,
     "yahoo_auction": 2000,
