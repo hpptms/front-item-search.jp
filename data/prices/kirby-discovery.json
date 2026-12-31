@@ -1,25 +1,18 @@
 {
  "slug": "kirby-discovery",
  "term": "星のカービィ ディスカバリー",
- "date": "2026-12-31",
- "capturedAt": "2026-12-30T20:10:03.946Z",
+ "date": "2027-01-01",
+ "capturedAt": "2026-12-31T20:10:03.201Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
    "count": 17,
-   "min": 4058,
+   "min": 4518,
    "median": 5700,
    "max": 7548,
    "items": [
-    {
-     "title": "[Switch] 星のカービィ ディスカバリー 任天堂 (20220325)",
-     "price": 4058,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmediaworldkaitoriworld%2F10461306001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmediaworldkaitoriworld%2Fi%2F10360634%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "メディアワールド 販売&買取SHOP",
-     "used": false
-    },
     {
      "title": "Switch 星のカービィ ディスカバリー (ニンテンドースイッチ)",
      "price": 4518,
@@ -33,6 +26,13 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frenet20%2Fr0013441182%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frenet20%2Fi%2F11725443%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "ネットオフ 送料がお得店",
      "used": false
+    },
+    {
+     "title": "[Switch] 星のカービィ ディスカバリー 任天堂 (20220325)",
+     "price": 4580,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmediaworldkaitoriworld%2F10461306001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmediaworldkaitoriworld%2Fi%2F10360634%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "メディアワールド 販売&買取SHOP",
+     "used": false
     }
    ]
   },
@@ -42,8 +42,8 @@
    "used": false,
    "count": 16,
    "min": 4518,
-   "median": 5915,
-   "max": 8140,
+   "median": 6314,
+   "max": 8280,
    "items": [
     {
      "title": "Switch／星のカービィ ディスカバリー",
@@ -73,13 +73,13 @@
    "label": "ジョーシン",
    "used": false,
    "count": 2,
-   "min": 5720,
-   "median": 6630,
+   "min": 5710,
+   "median": 6625,
    "max": 7540,
    "items": [
     {
      "title": "任天堂 星のカービィ ディスカバリー [HAC-P-ARZGA NSW ホシノカービィ ディスカバリー]",
-     "price": 5720,
+     "price": 5710,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4902370549454-54-40560-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F13340134%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "Joshin web 家電とPCの大型専門店",
      "used": false
@@ -147,11 +147,18 @@
    "site": "biccamera",
    "label": "ビックカメラ",
    "used": false,
-   "count": 1,
-   "min": 8140,
-   "median": 8140,
+   "count": 2,
+   "min": 6240,
+   "median": 7190,
    "max": 8140,
    "items": [
+    {
+     "title": "任天堂｜Nintendo 星のカービィ ディスカバリー",
+     "price": 6240,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4902370549454%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F13698739%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "楽天ビック(ビックカメラ×楽天)",
+     "used": false
+    },
     {
      "title": "任天堂｜Nintendo 星のカービィ ディスカバリー Nintendo Switch 2 Edition ＋ スターリーワールド",
      "price": 8140,
@@ -162,13 +169,45 @@
    ]
   },
   {
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
+   "used": true,
+   "count": 14,
+   "min": 2600,
+   "median": 5350,
+   "max": 6600,
+   "items": [
+    {
+     "title": "Nintendo Switch 星のカービィ ディスカバリー YAMA828",
+     "price": 2600,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/q1257958484",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "Switch 星のカービィ ディスカバリー",
+     "price": 3448,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z758974426",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "星のカービィ ディスカバリー ソフトのみ",
+     "price": 3500,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/e1258277828",
+     "shop": "",
+     "used": true
+    }
+   ]
+  },
+  {
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 15,
+   "count": 16,
    "min": 2800,
-   "median": 4100,
-   "max": 7200,
+   "median": 4050,
+   "max": 7000,
    "items": [
     {
      "title": "に*ゅ様 星のカービィ ディスカバリー Nintendo Switch ソフト",
@@ -185,64 +224,32 @@
      "used": true
     },
     {
-     "title": "星のカービィ ディスカバリー Nintendo Switchソフト",
-     "price": 3780,
-     "url": "https://jp.mercari.com/item/m95578331195",
+     "title": "星のカービィ ディスカバリー Switch",
+     "price": 3699,
+     "url": "https://jp.mercari.com/item/m31247936153",
      "shop": "メルカリ",
-     "used": true
-    }
-   ]
-  },
-  {
-   "site": "yahoo_auction",
-   "label": "Yahoo!オークション",
-   "used": true,
-   "count": 11,
-   "min": 3450,
-   "median": 3750,
-   "max": 6600,
-   "items": [
-    {
-     "title": "Switch 星のカービィ ディスカバリー",
-     "price": 3450,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z758974426",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "switch 星のカービィ ディスカバリー",
-     "price": 3498,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z755448688",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "星のカービィ ディスカバリー ソフトのみ",
-     "price": 3500,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/e1258277828",
-     "shop": "",
      "used": true
     }
    ]
   }
  ],
  "newSummary": {
-  "min": 4058,
+  "min": 4518,
   "minSite": "rakuten",
   "minLabel": "楽天市場",
-  "minTitle": "[Switch] 星のカービィ ディスカバリー 任天堂 (20220325)",
-  "median": 6273,
+  "minTitle": "Switch 星のカービィ ディスカバリー (ニンテンドースイッチ)",
+  "median": 6470,
   "siteCount": 6,
-  "itemCount": 41
+  "itemCount": 42
  },
  "usedSummary": {
-  "min": 2800,
-  "minSite": "mercari",
-  "minLabel": "メルカリ",
-  "minTitle": "に*ゅ様 星のカービィ ディスカバリー Nintendo Switch ソフト",
-  "median": 3925,
+  "min": 2600,
+  "minSite": "yahoo_auction",
+  "minLabel": "Yahoo!オークション",
+  "minTitle": "Nintendo Switch 星のカービィ ディスカバリー YAMA828",
+  "median": 4700,
   "siteCount": 2,
-  "itemCount": 26
+  "itemCount": 30
  },
  "history": [
   {
@@ -1343,6 +1350,23 @@
     "biccamera": 8140,
     "mercari": 2800,
     "yahoo_auction": 3450
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "newMin": 4518,
+   "newMedian": 6470,
+   "usedMin": 2600,
+   "usedMedian": 4700,
+   "sites": {
+    "rakuten": 4518,
+    "yahoo_shopping": 4518,
+    "joshin": 5710,
+    "edion": 5720,
+    "yodobashi": 5740,
+    "biccamera": 6240,
+    "yahoo_auction": 2600,
+    "mercari": 2800
    }
   }
  ]

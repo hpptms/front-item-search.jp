@@ -1,16 +1,16 @@
 {
  "slug": "smash-bros-special",
  "term": "大乱闘スマッシュブラザーズ SPECIAL",
- "date": "2026-12-31",
- "capturedAt": "2026-12-30T20:10:03.946Z",
+ "date": "2027-01-01",
+ "capturedAt": "2026-12-31T20:10:03.201Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 13,
+   "count": 12,
    "min": 5980,
-   "median": 6879,
+   "median": 6880,
    "max": 7524,
    "items": [
     {
@@ -22,14 +22,14 @@
     },
     {
      "title": "[Switch] 大乱闘スマッシュブラザーズ SPECIAL(スペシャル) 任天堂 (20181207)",
-     "price": 6073,
+     "price": 6180,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmediaworldkaitoriworld%2F10460193001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmediaworldkaitoriworld%2Fi%2F10237948%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "メディアワールド 販売&買取SHOP",
      "used": false
     },
     {
      "title": "大乱闘スマッシュブラザーズ SPECIAL Nintendo Switchソフト",
-     "price": 6802,
+     "price": 6756,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flcs-live%2F10006313%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flcs-live%2Fi%2F10006313%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "らいぶshop",
      "used": false
@@ -41,29 +41,29 @@
    "label": "Yahoo!ショッピング",
    "used": false,
    "count": 15,
-   "min": 6190,
+   "min": 5980,
    "median": 6880,
    "max": 12480,
    "items": [
     {
      "title": "『中古即納』{Switch} 大乱闘スマッシュブラザーズ SPECIAL(スペシャル) 任天堂 (20181207)",
-     "price": 5814,
+     "price": 5920,
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmediaworld-plus%2F10460193001.html",
      "shop": "メディアワールドプラス",
      "used": true
     },
     {
      "title": "『中古即納』{Switch} 大乱闘スマッシュブラザーズ SPECIAL(スペシャル) 任天堂 (20181207)",
-     "price": 5873,
+     "price": 5980,
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmedia-world%2F10460193001.html",
      "shop": "メディアワールド",
      "used": true
     },
     {
-     "title": "大乱闘スマッシュブラザーズ special NintendoSwitchソフト",
-     "price": 6190,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fworldplus01%2Fgame8.html",
-     "shop": "イナズマ商店 Yahoo!ショップ",
+     "title": "Nintendo 大乱闘スマッシュブラザーズ SPECIAL 保証期間１週間",
+     "price": 5980,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjanpara%2F69283704-235.html",
+     "shop": "じゃんぱら Yahoo!店",
      "used": false
     }
    ]
@@ -151,10 +151,10 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 17,
+   "count": 15,
    "min": 2530,
-   "median": 4480,
-   "max": 5000,
+   "median": 4100,
+   "max": 7280,
    "items": [
     {
      "title": "Switch 大乱闘スマッシュブラザーズ SPECIAL ゲームソフト スイッチ 1A0212-015am/F8",
@@ -165,15 +165,15 @@
     },
     {
      "title": "★中古★Nintendo Switchソフト 大乱闘スマッシュブラザーズ SPECIAL (スマブラ)★",
-     "price": 2684,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/q1258004198",
+     "price": 2709,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/u1258020635",
      "shop": "",
      "used": true
     },
     {
-     "title": "★中古★Nintendo Switchソフト 大乱闘スマッシュブラザーズ SPECIAL (スマブラ)★",
-     "price": 2709,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/u1258020635",
+     "title": "大乱闘スマッシュブラザーズ ソフトのみ Switch Nintendo スマブラ SPECIAL",
+     "price": 3100,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/c1258150622",
      "shop": "",
      "used": true
     }
@@ -183,29 +183,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 19,
-   "min": 3699,
-   "median": 4444,
-   "max": 4800,
+   "count": 18,
+   "min": 4200,
+   "median": 4800,
+   "max": 5500,
    "items": [
     {
+     "title": "に*こ様 大乱闘スマッシュブラザーズ SPECIAL Switch ソフト",
+     "price": 4200,
+     "url": "https://jp.mercari.com/item/m85757528533",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
      "title": "大乱闘スマッシュブラザーズ SPECIAL Switch ソフト",
-     "price": 3699,
-     "url": "https://jp.mercari.com/item/m94549121807",
+     "price": 4200,
+     "url": "https://jp.mercari.com/item/m77737451915",
      "shop": "メルカリ",
      "used": true
     },
     {
      "title": "大乱闘スマッシュブラザーズ SPECIAL Nintendo Switch",
-     "price": 4000,
-     "url": "https://jp.mercari.com/item/m67804484979",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "大乱闘スマッシュブラザーズ SPECIAL Switch ソフト",
-     "price": 4100,
-     "url": "https://jp.mercari.com/item/m85757528533",
+     "price": 4444,
+     "url": "https://jp.mercari.com/item/m70272104927",
      "shop": "メルカリ",
      "used": true
     }
@@ -219,16 +219,16 @@
   "minTitle": "大乱闘スマッシュブラザーズ SPECIAL Nintendo Switch ソフトのみ",
   "median": 6880,
   "siteCount": 6,
-  "itemCount": 33
+  "itemCount": 32
  },
  "usedSummary": {
   "min": 2530,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
   "minTitle": "Switch 大乱闘スマッシュブラザーズ SPECIAL ゲームソフト スイッチ 1A0212-015am/F8",
-  "median": 4480,
+  "median": 4800,
   "siteCount": 3,
-  "itemCount": 38
+  "itemCount": 35
  },
  "history": [
   {
@@ -1291,6 +1291,23 @@
     "biccamera": 7520,
     "yahoo_auction": 2530,
     "mercari": 3699
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "newMin": 5980,
+   "newMedian": 6880,
+   "usedMin": 2530,
+   "usedMedian": 4800,
+   "sites": {
+    "rakuten": 5980,
+    "yahoo_shopping": 5980,
+    "joshin": 6880,
+    "edion": 6880,
+    "yodobashi": 7120,
+    "biccamera": 7520,
+    "yahoo_auction": 2530,
+    "mercari": 4200
    }
   }
  ]

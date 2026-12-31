@@ -1,8 +1,8 @@
 {
  "slug": "ps5",
  "term": "PS5",
- "date": "2026-12-31",
- "capturedAt": "2026-12-30T20:10:03.946Z",
+ "date": "2027-01-01",
+ "capturedAt": "2026-12-31T20:10:03.201Z",
  "sites": [
   {
    "site": "yodobashi",
@@ -40,9 +40,9 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 19,
+   "count": 18,
    "min": 58000,
-   "median": 62725,
+   "median": 62853,
    "max": 822222,
    "items": [
     {
@@ -53,17 +53,17 @@
      "used": false
     },
     {
-     "title": "PlayStation 5 デジタル・エディション 日本語専用 Console Language: Japanese only（CFI-2200B01）",
-     "price": 60200,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdensidonya%2F4948872417419-a.html",
-     "shop": "電子問屋",
-     "used": false
-    },
-    {
      "title": "ゲーム機 SIE プレイステーション5 デジタル・エディション 日本語専用 CFI-2200B01 [825GB]",
      "price": 60999,
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farchholesale%2F1313379.html",
      "shop": "ア-チホ-ルセ-ル",
+     "used": false
+    },
+    {
+     "title": "SONY プレイステーション5 PlayStation 5 デジタル・エディション 日本語専用 Japanese only [CFI-2200B01]",
+     "price": 61586,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdigimart-shop%2Fps50015.html",
+     "shop": "カメラ・レンズ・家電のDigiMart",
      "used": false
     }
    ]
@@ -73,17 +73,10 @@
    "label": "楽天市場",
    "used": false,
    "count": 20,
-   "min": 59980,
-   "median": 63712,
+   "min": 60027,
+   "median": 64038,
    "max": 165000,
    "items": [
-    {
-     "title": "SONY PlayStation5 デジタル・エディション 日本語専用 Console Language:Japanese only ※お一人さま1台限り CFI-2200B01 ソニー PS5",
-     "price": 59980,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnishimuta%2F4948872417419%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnishimuta%2Fi%2F10219444%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "ニシムタ 楽天市場店",
-     "used": false
-    },
     {
      "title": "プレイステーション5 デジタル・エディション 日本語専用 CFI-2200B01",
      "price": 60027,
@@ -97,6 +90,13 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkeitaigod01%2Fcfi-2200b01-nw%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkeitaigod01%2Fi%2F10003172%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "ケータイゴッド",
      "used": false
+    },
+    {
+     "title": "ソニー SONY プレイステーション5 PlayStation 5 デジタル・エディション 日本語専用 Console Language Japanese only [CFI-2200B01]",
+     "price": 60641,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdigimart-shop%2Fps50015%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdigimart-shop%2Fi%2F10006513%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "カメラ・レンズ・家電のDigiMart",
+     "used": false
     }
    ]
   },
@@ -104,29 +104,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 16,
-   "min": 40500,
-   "median": 56295,
-   "max": 67000,
+   "count": 17,
+   "min": 41000,
+   "median": 51999,
+   "max": 64000,
    "items": [
     {
-     "title": "超美品 初期設定のみ SONY PlayStation 5 デジタル・エディション CFI-2200B02S 825GB ブラック",
-     "price": 40500,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/n1258233893",
+     "title": "PlayStation 5 (CFI-1100A01)未開封新品",
+     "price": 41000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/p1258299503",
      "shop": "",
      "used": true
     },
     {
-     "title": "PlayStation 5 CFI-2000A01モンスターハンターワイルズ PS5 CFI-2000A01 ディスクドライブ搭載モデル PlayStation SONY PlayStation5",
-     "price": 41500,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/1258178716",
+     "title": "1円スタート PS5 プレイステーション5 本体 CFI-2000A01 動作確認済み ▽7673",
+     "price": 41250,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/b1258400906",
      "shop": "",
      "used": true
     },
     {
-     "title": "PlayStation 5 デジタル・エディション 日本語専用 825GB PS5本体",
-     "price": 45000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/t1257157380",
+     "title": "1円 SONY PS5 プレイステーション5 デジタルエディション ミッドナイトブラック CFI-2200B02S 初期化済み",
+     "price": 42350,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/p1258172672",
      "shop": "",
      "used": true
     }
@@ -136,11 +136,18 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 18,
-   "min": 53999,
-   "median": 57250,
-   "max": 198000,
+   "count": 15,
+   "min": 52696,
+   "median": 62500,
+   "max": 87000,
    "items": [
+    {
+     "title": "PS5ハード プレイステーション5本体 デジタル・エディション 日本語専用[CFI-2200B01]",
+     "price": 52696,
+     "url": "https://jp.mercari.com/shops/product/2JYWfpQtZ36giPwadvH2EP",
+     "shop": "メルカリ",
+     "used": true
+    },
     {
      "title": "Playstation5 CFI-2200B01",
      "price": 53999,
@@ -154,13 +161,6 @@
      "url": "https://jp.mercari.com/item/m77964077897",
      "shop": "メルカリ",
      "used": true
-    },
-    {
-     "title": "PlayStation 5 デジタル エディション 日本語専用(CFI-220…",
-     "price": 54000,
-     "url": "https://jp.mercari.com/item/m46937447317",
-     "shop": "メルカリ",
-     "used": true
     }
    ]
   }
@@ -170,18 +170,18 @@
   "minSite": "yodobashi",
   "minLabel": "ヨドバシ.com",
   "minTitle": "PlayStation 5 デジタル・エディション 825GB 日本語専用 Console Language： Japanese only [CFI-2200B01]",
-  "median": 62725,
+  "median": 62853,
   "siteCount": 3,
-  "itemCount": 42
+  "itemCount": 41
  },
  "usedSummary": {
-  "min": 40500,
+  "min": 41000,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
-  "minTitle": "超美品 初期設定のみ SONY PlayStation 5 デジタル・エディション CFI-2200B02S 825GB ブラック",
-  "median": 56773,
+  "minTitle": "PlayStation 5 (CFI-1100A01)未開封新品",
+  "median": 57250,
   "siteCount": 2,
-  "itemCount": 34
+  "itemCount": 32
  },
  "history": [
   {
@@ -1174,6 +1174,20 @@
     "rakuten": 59980,
     "yahoo_auction": 40500,
     "mercari": 53999
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "newMin": 55000,
+   "newMedian": 62853,
+   "usedMin": 41000,
+   "usedMedian": 57250,
+   "sites": {
+    "yodobashi": 55000,
+    "yahoo_shopping": 58000,
+    "rakuten": 60027,
+    "yahoo_auction": 41000,
+    "mercari": 52696
    }
   }
  ]

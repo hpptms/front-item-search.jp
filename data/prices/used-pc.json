@@ -1,70 +1,38 @@
 {
  "slug": "used-pc",
  "term": "中古PC",
- "date": "2026-12-31",
- "capturedAt": "2026-12-30T20:10:03.946Z",
+ "date": "2027-01-01",
+ "capturedAt": "2026-12-31T20:10:03.201Z",
  "sites": [
   {
    "site": "sofmap",
    "label": "ソフマップ",
    "used": false,
-   "count": 3,
-   "min": 20545,
-   "median": 24175,
+   "count": 6,
+   "min": 10502,
+   "median": 15705,
    "max": 47165,
    "items": [
     {
-     "title": "ASUS(エイスース) 〔展示品〕 PCモニター Eye Care VY279HF [27型 ／フルHD(1920×1080) ／ワイド ／100Hz]",
-     "price": 20545,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F2133074798578%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13178641%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "title": "GREEN HOUSE(グリーンハウス) 〔展示品〕 GH-PDV9PC-BK",
+     "price": 10502,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F2133080044027%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13181389%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "ソフマップ楽天市場店",
      "used": false
     },
     {
-     "title": "EVICIV HS156PC",
-     "price": 24175,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F2133067706320%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13167521%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "title": "GREEN HOUSE(グリーンハウス) 〔展示品〕 GH-PDV9PC-BK",
+     "price": 10502,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F2133080044010%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13181388%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "ソフマップ楽天市場店",
      "used": false
     },
     {
-     "title": "MSI(エムエスアイ) 〔展示品〕 USB-C接続 PCモニター ウェブカメラ搭載 PRO MP275QPDG [27型 ／WQHD(2560×1440) ／ワイド ／60Hz]",
-     "price": 47165,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F2133074444864%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13178632%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "title": "FOSTEX ボリュームコントローラー FOSTEX PC-DIGITAL Series",
+     "price": 10865,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F2133078844257%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13181084%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "ソフマップ楽天市場店",
      "used": false
-    }
-   ]
-  },
-  {
-   "site": "rakuten",
-   "label": "楽天市場",
-   "used": false,
-   "count": 1,
-   "min": 32800,
-   "median": 32800,
-   "max": 32800,
-   "items": [
-    {
-     "title": "0の日限定クーポンで14800円 高性能 第8世代 Core i3 CPUにアップグレード中! 中古ノートパソコン Windows11 SSD128GB 中古パソコン ノート Windows11 おまかせパソコン 無線LAN DVDドライブ",
-     "price": 19800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmantubiz%2F10002105%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmantubiz%2Fi%2F10006722%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "マンツウオンラインショップ",
-     "used": true
-    },
-    {
-     "title": "最大3年保証｜ 豪華福袋特典付き｜中古ノートパソコン｜Windows11 Office付き｜Core i5 第8世代 15.6型｜Microsoft Office搭載｜スタンダードランク｜メモリ SSD選択可能｜ノートパソコン 中古パソコン",
-     "price": 29800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpc-smile%2Fnp_omakase_ms%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpc-smile%2Fi%2F10000182%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "PCスマイル",
-     "used": true
-    },
-    {
-     "title": "レビュー投稿 5年保証｜MS Office 2024 H&B 搭載｜中古ノートパソコン Windows11 Core i5 第8世代 メモリ 8GB SSD 256GB 15.6型 HD液晶 WEBカメラ 顔認証 テンキー DVDドライブ搭",
-     "price": 29800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fupc1114%2Fcorei5-sale%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fupc1114%2Fi%2F10002905%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "中古パソコン 遼南商店",
-     "used": true
     }
    ]
   },
@@ -72,10 +40,10 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 1,
-   "min": 39800,
-   "median": 39800,
-   "max": 39800,
+   "count": 17,
+   "min": 11800,
+   "median": 19990,
+   "max": 59840,
    "items": [
     {
      "title": "中古ノートパソコン Windows11 MicrosoftOffice2024 NEC VersaPro 第7世代 Core i3 メモリ4GB SSD128GB 15.6型 テンキー HDMI USB3.0 マルチ Bluetooth 無",
@@ -101,65 +69,33 @@
    ]
   },
   {
-   "site": "yodobashi",
-   "label": "ヨドバシ.com",
+   "site": "rakuten",
+   "label": "楽天市場",
    "used": false,
-   "count": 10,
-   "min": 62640,
-   "median": 188645,
-   "max": 340780,
+   "count": 1,
+   "min": 32800,
+   "median": 32800,
+   "max": 32800,
    "items": [
     {
-     "title": "Chromebook CX14/14.0型 /インテル N50/メモリ 8GB /eMMC 64GB/ChromeOS/ピュアグレー CX1405CTA-S60592",
-     "price": 62640,
-     "url": "https://www.yodobashi.com/product/100000001009439094/",
-     "shop": "",
-     "used": false
-    },
-    {
-     "title": "Chromebook DuetGen9/10.95型/Kompanio 838/メモリ 4GB/eMMC 128GB/ChromeOS/ルナグレー 83HH000UJP",
-     "price": 66970,
-     "url": "https://www.yodobashi.com/product/100000001008776714/",
-     "shop": "",
-     "used": false
-    },
-    {
-     "title": "Chromebook CM15/15.6型/Kompanio 540/メモリ 8GB/eMMC 128GB/ChromeOS/ピュアグレー CM1505CM4A-8128GY",
-     "price": 73080,
-     "url": "https://www.yodobashi.com/product/100000001009946615/",
-     "shop": "",
-     "used": false
-    }
-   ]
-  },
-  {
-   "site": "mercari",
-   "label": "メルカリ",
-   "used": true,
-   "count": 13,
-   "min": 10000,
-   "median": 27000,
-   "max": 63000,
-   "items": [
-    {
-     "title": "富士通 LIFEBOOK S937/S Corei5SSD256GBメモリ8GB",
-     "price": 10000,
-     "url": "https://jp.mercari.com/item/m89148882994",
-     "shop": "メルカリ",
+     "title": "発売クーポンで14800円 高性能 第8世代 Core i3 CPUにアップグレード中! 中古ノートパソコン Windows11 SSD128GB 中古パソコン ノート Windows11 おまかせパソコン 無線LAN DVDドライブ Of",
+     "price": 19800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmantubiz%2F10002105%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmantubiz%2Fi%2F10006722%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "マンツウオンラインショップ",
      "used": true
     },
     {
-     "title": "VKT16XZG75-10210U 8GB SSD250 Win11",
-     "price": 12500,
-     "url": "https://jp.mercari.com/item/m12296806540",
-     "shop": "メルカリ",
+     "title": "最大3年保証｜ 豪華福袋特典付き｜中古ノートパソコン｜Windows11 Office付き｜Core i5 第8世代 15.6型｜Microsoft Office搭載｜スタンダードランク｜メモリ SSD選択可能｜ノートパソコン 中古パソコン",
+     "price": 29800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpc-smile%2Fnp_omakase_ms%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpc-smile%2Fi%2F10000182%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "PCスマイル",
      "used": true
     },
     {
-     "title": "富士通 LIFEBOOK U939/B i5-8世代 SSD256GB",
-     "price": 12800,
-     "url": "https://jp.mercari.com/item/m59784663943",
-     "shop": "メルカリ",
+     "title": "ノートパソコン 15.6インチ SSD512GB メモリ16GB Core i5 第10世代 Microsoft Office2024付き Windows11 富士通 Lifebook A5510 ノートパソコン 中古 PC パソコン 中古",
+     "price": 29800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flelib%2Fb552-i7%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flelib%2Fi%2F10000001%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "L.I.B",
      "used": true
     }
    ]
@@ -169,51 +105,83 @@
    "label": "Yahoo!オークション",
    "used": true,
    "count": 7,
-   "min": 22000,
-   "median": 29975,
-   "max": 49713,
+   "min": 11550,
+   "median": 23000,
+   "max": 35000,
    "items": [
+    {
+     "title": "1円~ Wi-Fi有 中古ノートパソコン パナソニック LV78DKVS Core i7 8650U 16GB 512GB 高速SSD DVDマルチ 無線LAN Windows11 Office 即使用可",
+     "price": 11550,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/r1258069948",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "1円~ Wi-Fi有 2022年製 中古ノートパソコン 東芝 P55/HT Core i7 1195G7 16GB 512GB 高速SSD 無線LAN webカメラ Windows11 Office 即使用可",
+     "price": 17050,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/1258293929",
+     "shop": "",
+     "used": true
+    },
     {
      "title": "hp pavilion laptop 15 cc108TU 中古パソコン i5-8th gen i5第8世代 ノートPC Core i5-8250U メモリ8GB SSD256GB カメラ 15.6 フルHD",
      "price": 22000,
      "url": "https://auctions.yahoo.co.jp/jp/auction/s1256616508",
      "shop": "",
      "used": true
-    },
+    }
+   ]
+  },
+  {
+   "site": "mercari",
+   "label": "メルカリ",
+   "used": true,
+   "count": 16,
+   "min": 13800,
+   "median": 25400,
+   "max": 53000,
+   "items": [
     {
-     "title": "中古パソコン hp pavilion laptop 15-cu1005TU i5第8世代 ノートPC Core i5-8250U メモリ8GB SSD240GB 15.6 フルHD i5 8th gen laptop",
-     "price": 23000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/e1253975934",
-     "shop": "",
+     "title": "NEC VersaPro i5-8265U 8GB SSD256GB 訳あり特価",
+     "price": 13800,
+     "url": "https://jp.mercari.com/item/m75021791992",
+     "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Hp Pavilion Laptop 13-an0xxx 13-an0054 i5 8th gen laptop i5-8265UノートPC メモリ8GB NVMe ssd256gb 13.3 フルHD 中古パソコン",
-     "price": 27000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/r1252232755",
-     "shop": "",
+     "title": "dynabook S73/HS 第11世代i3 8GB/128GB 本体のみ",
+     "price": 14300,
+     "url": "https://jp.mercari.com/item/m35798551854",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "Lenovo L340 Ryzen3 12GB SSD256GB 付属品付き",
+     "price": 15500,
+     "url": "https://jp.mercari.com/item/m32086969408",
+     "shop": "メルカリ",
      "used": true
     }
    ]
   }
  ],
  "newSummary": {
-  "min": 20545,
+  "min": 10502,
   "minSite": "sofmap",
   "minLabel": "ソフマップ",
-  "minTitle": "ASUS(エイスース) 〔展示品〕 PCモニター Eye Care VY279HF [27型 ／フルHD(1920×1080) ／ワイド ／100Hz]",
-  "median": 36300,
-  "siteCount": 4,
-  "itemCount": 15
+  "minTitle": "GREEN HOUSE(グリーンハウス) 〔展示品〕 GH-PDV9PC-BK",
+  "median": 24253,
+  "siteCount": 2,
+  "itemCount": 7
  },
  "usedSummary": {
-  "min": 10000,
-  "minSite": "mercari",
-  "minLabel": "メルカリ",
-  "minTitle": "富士通 LIFEBOOK S937/S Corei5SSD256GBメモリ8GB",
-  "median": 28488,
+  "min": 11550,
+  "minSite": "yahoo_auction",
+  "minLabel": "Yahoo!オークション",
+  "minTitle": "1円~ Wi-Fi有 中古ノートパソコン パナソニック LV78DKVS Core i7 8650U 16GB 512GB 高速SSD DVDマルチ 無線LAN Windows11 Office 即使用可",
+  "median": 24200,
   "siteCount": 4,
-  "itemCount": 52
+  "itemCount": 56
  },
  "history": [
   {
@@ -1186,6 +1154,20 @@
     "yodobashi": 62640,
     "mercari": 10000,
     "yahoo_auction": 22000
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "newMin": 10502,
+   "newMedian": 24253,
+   "usedMin": 11550,
+   "usedMedian": 24200,
+   "sites": {
+    "sofmap": 10502,
+    "yahoo_shopping": 11800,
+    "rakuten": 32800,
+    "yahoo_auction": 11550,
+    "mercari": 13800
    }
   }
  ]

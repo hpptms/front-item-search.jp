@@ -1,17 +1,17 @@
 {
  "slug": "sumaho",
  "term": "スマホ",
- "date": "2026-12-31",
- "capturedAt": "2026-12-30T20:10:03.946Z",
+ "date": "2027-01-01",
+ "capturedAt": "2026-12-31T20:10:03.201Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 15,
+   "count": 14,
    "min": 22480,
-   "median": 43000,
-   "max": 142980,
+   "median": 43450,
+   "max": 156700,
    "items": [
     {
      "title": "「未開封/未使用/国内版SIMフリー」Galaxy A25 5G 64GB docomo版 au/UQ版 ソフトバンク版 Yモバイル版 SIMフリー版 楽天版 ライトブルー ブルー ブラック 白ロム スマホ 本体 楽天モバイル対応",
@@ -40,9 +40,9 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 6,
+   "count": 7,
    "min": 23254,
-   "median": 34900,
+   "median": 34800,
    "max": 259800,
    "items": [
     {
@@ -138,8 +138,8 @@
    "used": false,
    "count": 10,
    "min": 59830,
-   "median": 80975,
-   "max": 163455,
+   "median": 83698,
+   "max": 179800,
    "items": [
     {
      "title": "Xiaomi｜シャオミ REDMI（レッドミ） Note 15 Pro 5G Titanium Gray 8G+256G SIMフリースマートフォン Titanium Gray",
@@ -211,29 +211,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 3,
-   "min": 11500,
-   "median": 23000,
-   "max": 155000,
+   "count": 4,
+   "min": 10000,
+   "median": 19295,
+   "max": 37480,
    "items": [
     {
      "title": "OUKITEL C61 本体 SIMフリー スマホ 6.88インチ",
-     "price": 11500,
+     "price": 10000,
      "url": "https://auctions.yahoo.co.jp/jp/auction/z758211762",
      "shop": "",
      "used": true
     },
     {
-     "title": "Google Pixel 7a 128GB チャコール SIMフリー 箱・付属品完備 Google Pixel 7a SIMフリーimei353301813826620",
-     "price": 23000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/e1251513239",
+     "title": "iPhone13 256GB SIMフリー",
+     "price": 13590,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/l1258421745",
      "shop": "",
      "used": true
     },
     {
-     "title": "iPhone 17 Pro 256GB コズミックオレンジ SIMフリーご",
-     "price": 155000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/c1258285839",
+     "title": "SIMフリー iPhoneSE3 128GB Starlight シムフリー アイフォンSE iPhone SE 3 第3世代 第三世代 スターライト SIMロックなし A2782 MMYG3J/A",
+     "price": 25000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/l1258427874",
      "shop": "",
      "used": true
     }
@@ -243,29 +243,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 16,
-   "min": 12300,
-   "median": 24249,
-   "max": 210000,
+   "count": 11,
+   "min": 11580,
+   "median": 25000,
+   "max": 107500,
    "items": [
     {
-     "title": "Apple iPhone X 256GB シルバー simフリー",
-     "price": 12300,
-     "url": "https://jp.mercari.com/item/m83515483591",
+     "title": "Google Pixel 4a 5G 128GB ブラック SIMフリー",
+     "price": 11580,
+     "url": "https://jp.mercari.com/item/m60550532308",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "SHARP AQUOS sense6 6GB/128GB SH-M19",
-     "price": 16500,
-     "url": "https://jp.mercari.com/item/m13046462208",
+     "title": "アイフォン iPhone7 ローズゴールド 32GB SIMフリー",
+     "price": 13000,
+     "url": "https://jp.mercari.com/item/m96767621755",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "iPhone11 64GB SIMフリー ホワイト",
-     "price": 18000,
-     "url": "https://jp.mercari.com/item/m26120480426",
+     "title": "iPhone SE 第3世代 64GB SIMフリー",
+     "price": 17500,
+     "url": "https://jp.mercari.com/item/m96961062509",
      "shop": "メルカリ",
      "used": true
     }
@@ -282,13 +282,13 @@
   "itemCount": 60
  },
  "usedSummary": {
-  "min": 11500,
+  "min": 10000,
   "minSite": "yahoo_auction",
   "minLabel": "Yahoo!オークション",
   "minTitle": "OUKITEL C61 本体 SIMフリー スマホ 6.88インチ",
-  "median": 24249,
+  "median": 25000,
   "siteCount": 3,
-  "itemCount": 30
+  "itemCount": 25
  },
  "history": [
   {
@@ -1468,6 +1468,24 @@
     "joshin": 77880,
     "yahoo_auction": 11500,
     "mercari": 12300
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "newMin": 22480,
+   "newMedian": 75565,
+   "usedMin": 10000,
+   "usedMedian": 25000,
+   "sites": {
+    "rakuten": 22480,
+    "yahoo_shopping": 23254,
+    "yodobashi": 31430,
+    "edion": 59300,
+    "biccamera": 59830,
+    "sofmap": 66330,
+    "joshin": 77880,
+    "yahoo_auction": 10000,
+    "mercari": 11580
    }
   }
  ]

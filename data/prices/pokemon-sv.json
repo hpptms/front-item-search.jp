@@ -1,8 +1,8 @@
 {
  "slug": "pokemon-sv",
  "term": "ポケモン スカーレット・バイオレット",
- "date": "2026-12-31",
- "capturedAt": "2026-12-30T20:10:03.946Z",
+ "date": "2027-01-01",
+ "capturedAt": "2026-12-31T20:10:03.201Z",
  "sites": [
   {
    "site": "yodobashi",
@@ -78,8 +78,8 @@
    "used": true,
    "count": 2,
    "min": 4200,
-   "median": 5850,
-   "max": 7500,
+   "median": 6300,
+   "max": 8400,
    "items": [
     {
      "title": "ポケットモンスター バイオレット Nintendo Switch",
@@ -89,9 +89,9 @@
      "used": true
     },
     {
-     "title": "任天堂Switchソフト ポケットモンスター スカーレット バイオレット",
-     "price": 7500,
-     "url": "https://jp.mercari.com/item/m99503599404",
+     "title": "Switchポケットモンスター スカーレット バイオレット",
+     "price": 8400,
+     "url": "https://jp.mercari.com/item/m85586773356",
      "shop": "メルカリ",
      "used": true
     }
@@ -101,15 +101,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 1,
-   "min": 8998,
-   "median": 8998,
-   "max": 8998,
+   "count": 3,
+   "min": 7680,
+   "median": 7999,
+   "max": 15000,
    "items": [
     {
-     "title": "ポケットモンスター バイオレット スカーレット Switch",
-     "price": 8998,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/f1258079686",
+     "title": "Switch ポケットモンスター スカーレット バイオレット Nintendo",
+     "price": 7680,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z759266616",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "即発送 ポケットモンスターバイオレット・スカーレット Switch",
+     "price": 7999,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z759034224",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "Switch ポケットモンスター スカーレット バイオレット",
+     "price": 15000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z759809284",
      "shop": "",
      "used": true
     }
@@ -130,9 +144,9 @@
   "minSite": "mercari",
   "minLabel": "メルカリ",
   "minTitle": "ポケットモンスター バイオレット Nintendo Switch",
-  "median": 7424,
+  "median": 7150,
   "siteCount": 2,
-  "itemCount": 3
+  "itemCount": 5
  },
  "history": [
   {
@@ -1039,6 +1053,20 @@
     "yahoo_shopping": 8400,
     "mercari": 4200,
     "yahoo_auction": 8998
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "newMin": 3460,
+   "newMedian": 5980,
+   "usedMin": 4200,
+   "usedMedian": 7150,
+   "sites": {
+    "yodobashi": 3460,
+    "rakuten": 3500,
+    "yahoo_shopping": 8400,
+    "mercari": 4200,
+    "yahoo_auction": 7680
    }
   }
  ]

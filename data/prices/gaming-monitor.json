@@ -1,8 +1,8 @@
 {
  "slug": "gaming-monitor",
  "term": "ゲーミングモニター",
- "date": "2026-12-31",
- "capturedAt": "2026-12-30T20:10:03.946Z",
+ "date": "2027-01-01",
+ "capturedAt": "2026-12-31T20:10:03.201Z",
  "sites": [
   {
    "site": "yahoo_shopping",
@@ -10,8 +10,8 @@
    "used": false,
    "count": 20,
    "min": 10980,
-   "median": 20480,
-   "max": 78737,
+   "median": 21390,
+   "max": 79800,
    "items": [
     {
      "title": "モニター 23.8インチ 144Hz FHD IPS フリッカーレス MAXZEN pcモニター ゲーミングモニター 23.8型 フルHD ノングレア HDMI MJM24IC01",
@@ -42,9 +42,16 @@
    "used": false,
    "count": 20,
    "min": 11999,
-   "median": 25236,
-   "max": 220000,
+   "median": 35353,
+   "max": 330000,
    "items": [
+    {
+     "title": "黒/白 モニター 21.5 / 23.8 / 24.5 / 27型 240Hz/200Hz /180Hz/165Hz/144Hz/120Hz/100Hz ゲーミングモニター 1ms応答 pcモニター パソコン モニター 非光沢 スピーカー内",
+     "price": 11999,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fqifeng%2Fyc-238%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fqifeng%2Fi%2F10000042%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "CK楽天市場店",
+     "used": false
+    },
     {
      "title": "☆仕事～ゲーム 一台で全般対応！モニター 23.8インチ 21.5インチ 24.5インチ 27インチ ゲーミングモニター 1ms HDMI フルHD 非光沢 薄型2mmベゼル 液晶 pcモニター パソコンモニター HDR/チルト/スピーカー",
      "price": 11999,
@@ -58,13 +65,6 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4571495436200%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fa-price%2Fi%2F11230302%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "XPRICE楽天市場店",
      "used": false
-    },
-    {
-     "title": "黒/白 モニター 21.5 / 23.8 / 24.5 / 27型 240Hz/200Hz /180Hz/165Hz/144Hz/120Hz/100Hz ゲーミングモニター 1ms応答 pcモニター パソコン モニター 非光沢 スピーカー内",
-     "price": 13999,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fqifeng%2Fyc-238%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fqifeng%2Fi%2F10000042%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "CK楽天市場店",
-     "used": false
     }
    ]
   },
@@ -72,10 +72,10 @@
    "site": "yodobashi",
    "label": "ヨドバシ.com",
    "used": false,
-   "count": 19,
+   "count": 20,
    "min": 13480,
-   "median": 25980,
-   "max": 94740,
+   "median": 22535,
+   "max": 153290,
    "items": [
     {
      "title": "液晶モニター/23.8型/フルHD（1920×1080）/IPS（SFT）パネル/非光沢/HDR対応/120Hz/HDMI×1 DP×1/スピーカー内蔵/2年保証/ヨドバシカメラ限定モデル JN-IPS238F120-Y",
@@ -106,8 +106,8 @@
    "used": false,
    "count": 20,
    "min": 16445,
-   "median": 34300,
-   "max": 124892,
+   "median": 36005,
+   "max": 142975,
    "items": [
     {
      "title": "AOC｜エーオーシー ゲーミングモニター ブラック & レッド 24G11ZE/11 [23.8型 /フルHD(1920×1080) /ワイド /240Hz]",
@@ -138,7 +138,7 @@
    "used": false,
    "count": 20,
    "min": 16760,
-   "median": 43889,
+   "median": 45253,
    "max": 188800,
    "items": [
     {
@@ -232,10 +232,10 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 13,
+   "count": 12,
    "min": 8500,
-   "median": 11000,
-   "max": 20000,
+   "median": 10500,
+   "max": 19800,
    "items": [
     {
      "title": "AOC G2460PF ゲーミングモニター 144Hz",
@@ -245,16 +245,16 @@
      "used": true
     },
     {
-     "title": "I-O DATA GigaCrysta ゲーミングモニター 本体",
-     "price": 8800,
-     "url": "https://jp.mercari.com/item/m21107963393",
+     "title": "BenQ EW2740 27インチ ディスプレイ ゲーミングモニター",
+     "price": 8500,
+     "url": "https://jp.mercari.com/item/m27773854085",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "☆比較的美品☆VG259QR ASUS TUF Gaming ゲーミングモニター",
-     "price": 9000,
-     "url": "https://jp.mercari.com/item/m12798291919",
+     "title": "DELL ゲーミングモニター S2421HGF 23.8型 144Hz",
+     "price": 8980,
+     "url": "https://jp.mercari.com/item/m42833039007",
      "shop": "メルカリ",
      "used": true
     }
@@ -264,15 +264,15 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 15,
-   "min": 8800,
-   "median": 12800,
-   "max": 22200,
+   "count": 12,
+   "min": 9000,
+   "median": 12400,
+   "max": 25000,
    "items": [
     {
-     "title": "iiyama ProLite GB2888UHSU PL2888UH 28インチ 4K 液晶ディスプレイ ゲーミングモニター",
-     "price": 8800,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/s1256251436",
+     "title": "★未開封品 Acer AOPEN 24HC1QRPbidpx 23.6インチ 湾曲ゲーミングモニター フルHD 144Hz 4515777594387-2210444",
+     "price": 9000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/m1256502040",
      "shop": "",
      "used": true
     },
@@ -284,9 +284,9 @@
      "used": true
     },
     {
-     "title": "★未開封品 Acer AOPEN 24HC1QRPbidpx 23.6インチ 湾曲ゲーミングモニター フルHD 144Hz 4515777594387-2210444",
-     "price": 9000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/m1256502040",
+     "title": "高速ゲーミングモニター 27インチDISPLAY 165hz NVIDIA AMD",
+     "price": 9999,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z757956918",
      "shop": "",
      "used": true
     }
@@ -298,18 +298,18 @@
   "minSite": "yahoo_shopping",
   "minLabel": "Yahoo!ショッピング",
   "minTitle": "モニター 23.8インチ 144Hz FHD IPS フリッカーレス MAXZEN pcモニター ゲーミングモニター 23.8型 フルHD ノングレア HDMI MJM24IC01",
-  "median": 34300,
+  "median": 36005,
   "siteCount": 7,
-  "itemCount": 125
+  "itemCount": 126
  },
  "usedSummary": {
   "min": 8500,
   "minSite": "mercari",
   "minLabel": "メルカリ",
   "minTitle": "AOC G2460PF ゲーミングモニター 144Hz",
-  "median": 11900,
+  "median": 11450,
   "siteCount": 2,
-  "itemCount": 28
+  "itemCount": 24
  },
  "history": [
   {
@@ -1495,6 +1495,24 @@
     "edion": 31801,
     "mercari": 8500,
     "yahoo_auction": 8800
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "newMin": 10980,
+   "newMedian": 36005,
+   "usedMin": 8500,
+   "usedMedian": 11450,
+   "sites": {
+    "yahoo_shopping": 10980,
+    "rakuten": 11999,
+    "yodobashi": 13480,
+    "biccamera": 16445,
+    "sofmap": 16760,
+    "joshin": 18867,
+    "edion": 31801,
+    "mercari": 8500,
+    "yahoo_auction": 9000
    }
   }
  ]

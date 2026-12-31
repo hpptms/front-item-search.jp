@@ -1,17 +1,49 @@
 {
  "slug": "mirrorless",
  "term": "ミラーレス一眼",
- "date": "2026-12-31",
- "capturedAt": "2026-12-30T20:10:03.946Z",
+ "date": "2027-01-01",
+ "capturedAt": "2026-12-31T20:10:03.201Z",
  "sites": [
+  {
+   "site": "yahoo_shopping",
+   "label": "Yahoo!ショッピング",
+   "used": false,
+   "count": 19,
+   "min": 49980,
+   "median": 156200,
+   "max": 740300,
+   "items": [
+    {
+     "title": "SONY ミラーレス一眼 α6000 パワーズームレンズキット E PZ 16-50mm F3.5-5.6 OSS ブラック ILCE-6000L B",
+     "price": 49980,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftyg%2F3676-011378.html",
+     "shop": "SHOP-TYG",
+     "used": false
+    },
+    {
+     "title": "[新品]Panasonic パナソニック LUMIX G100D Kキット 標準ズームレンズ(DC-G100DK-K)",
+     "price": 89917,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcamera-no-ohbayashi%2F4549980769485.html",
+     "shop": "カメラの大林Yahoo!店",
+     "used": false
+    },
+    {
+     "title": "CANON(キヤノン) EOS R100 RF-S18-45 IS STM レンズキット APS-C ミラーレス一眼カメラ",
+     "price": 103400,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febest%2F4549292214666.html",
+     "shop": "イーベスト",
+     "used": false
+    }
+   ]
+  },
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
    "count": 17,
    "min": 69980,
-   "median": 115800,
-   "max": 308670,
+   "median": 119900,
+   "max": 470000,
    "items": [
     {
      "title": "オリンパス PEN E-P7 ボディ シルバー ミラーレス一眼カメラ ペン OLYMPUS（出荷後転送不可）",
@@ -40,9 +72,9 @@
    "site": "biccamera",
    "label": "ビックカメラ",
    "used": false,
-   "count": 20,
+   "count": 19,
    "min": 89000,
-   "median": 245120,
+   "median": 236600,
    "max": 575300,
    "items": [
     {
@@ -101,38 +133,6 @@
    ]
   },
   {
-   "site": "yahoo_shopping",
-   "label": "Yahoo!ショッピング",
-   "used": false,
-   "count": 19,
-   "min": 89917,
-   "median": 156200,
-   "max": 740300,
-   "items": [
-    {
-     "title": "[新品]Panasonic パナソニック LUMIX G100D Kキット 標準ズームレンズ(DC-G100DK-K)",
-     "price": 89917,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcamera-no-ohbayashi%2F4549980769485.html",
-     "shop": "カメラの大林Yahoo!店",
-     "used": false
-    },
-    {
-     "title": "CANON(キヤノン) EOS R100 RF-S18-45 IS STM レンズキット APS-C ミラーレス一眼カメラ",
-     "price": 103400,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Febest%2F4549292214666.html",
-     "shop": "イーベスト",
-     "used": false
-    },
-    {
-     "title": "キヤノン ミラーレス一眼カメラ「EOS R100」RF-S18-45 IS STMレンズキット Canon EOSR100-1845ISSTMLK 返品種別A",
-     "price": 103400,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4549292214666-34-48497.html",
-     "shop": "Joshin web",
-     "used": false
-    }
-   ]
-  },
-  {
    "site": "edion",
    "label": "エディオン",
    "used": false,
@@ -170,7 +170,7 @@
    "used": false,
    "count": 20,
    "min": 108900,
-   "median": 245120,
+   "median": 234420,
    "max": 858540,
    "items": [
     {
@@ -181,16 +181,16 @@
      "used": false
     },
     {
-     "title": "SONY(ソニー) α6400 高倍率ズームレンズキット ILCE-6400M-B ブラック [ソニーEマウント(APS-C)] ミラーレスカメラ ILCE6400M",
-     "price": 160220,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F4548736092204%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F11640003%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "title": "SONY(ソニー) α6400 ボディ ILCE-6400-S シルバー [ソニーEマウント(APS-C)] ミラーレスカメラ ILCE6400S",
+     "price": 118890,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F4548736092051%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F11640002%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "ソフマップ楽天市場店",
      "used": false
     },
     {
-     "title": "OMSYSTEM OM-5 Mark II 14-150mm II レンズキット ミラーレス一眼カメラ ブラック ［ズームレンズ］ OM5MarkII14-150mBLK",
-     "price": 163283,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F4545350056827%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13137158%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "title": "SONY(ソニー) α6400 高倍率ズームレンズキット ILCE-6400M-B ブラック [ソニーEマウント(APS-C)] ミラーレスカメラ ILCE6400M",
+     "price": 160220,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F4548736092204%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F11640003%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "ソフマップ楽天市場店",
      "used": false
     }
@@ -202,8 +202,8 @@
    "used": false,
    "count": 20,
    "min": 119900,
-   "median": 197877,
-   "max": 355300,
+   "median": 169654,
+   "max": 395340,
    "items": [
     {
      "title": "ニコン ミラーレス一眼カメラ「Z30」16-50 VR レンズキット NIKONZ30LK",
@@ -233,14 +233,21 @@
    "label": "メルカリ",
    "used": true,
    "count": 11,
-   "min": 30000,
-   "median": 60000,
-   "max": 130000,
+   "min": 30800,
+   "median": 45000,
+   "max": 260000,
    "items": [
     {
-     "title": "OLYMPUS OM-D E-M5 レンズキット",
-     "price": 30000,
-     "url": "https://jp.mercari.com/item/m33673689757",
+     "title": "LUMIX DMC-G7 純正DCカプラー付き",
+     "price": 30800,
+     "url": "https://jp.mercari.com/item/m21517705022",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "オリンパス OM-D E-M10 Mark III",
+     "price": 33000,
+     "url": "https://jp.mercari.com/item/m13843539542",
      "shop": "メルカリ",
      "used": true
     },
@@ -250,13 +257,6 @@
      "url": "https://jp.mercari.com/item/m83028782014",
      "shop": "メルカリ",
      "used": true
-    },
-    {
-     "title": "SONY α6000 シルバー 16-50mmパワーズームレンズキット",
-     "price": 47900,
-     "url": "https://jp.mercari.com/item/m72106303652",
-     "shop": "メルカリ",
-     "used": true
     }
    ]
   },
@@ -264,29 +264,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 9,
+   "count": 5,
    "min": 40800,
    "median": 61000,
    "max": 100000,
    "items": [
     {
-     "title": "Panasonic LUMIX DMC-G8M ボディ 製品箱付 ミラーレス一眼カメラ #14L048",
-     "price": 40800,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/u1256235461",
-     "shop": "",
-     "used": true
-    },
-    {
      "title": "FUJIFILM ミラーレス一眼カメラ X-M1 シルバー レンズキット",
-     "price": 41800,
+     "price": 40800,
      "url": "https://auctions.yahoo.co.jp/jp/auction/z758086626",
      "shop": "",
      "used": true
     },
     {
-     "title": "Nikon Z5 ニコン ミラーレス一眼 デジタルカメラ ボディ 光学機器 通電動作確認済み",
-     "price": 49002,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/p1256363875",
+     "title": "Panasonic LUMIX DC-G99D ミラーレス一眼",
+     "price": 54800,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/v1258405061",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "SONY α9 ボディ ILCE-9 ミラーレス一眼カメラ 元箱・付属品完備",
+     "price": 61000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/1258047468",
      "shop": "",
      "used": true
     }
@@ -294,22 +294,22 @@
   }
  ],
  "newSummary": {
-  "min": 69980,
-  "minSite": "rakuten",
-  "minLabel": "楽天市場",
-  "minTitle": "オリンパス PEN E-P7 ボディ シルバー ミラーレス一眼カメラ ペン OLYMPUS（出荷後転送不可）",
-  "median": 176000,
+  "min": 49980,
+  "minSite": "yahoo_shopping",
+  "minLabel": "Yahoo!ショッピング",
+  "minTitle": "SONY ミラーレス一眼 α6000 パワーズームレンズキット E PZ 16-50mm F3.5-5.6 OSS ブラック ILCE-6000L B",
+  "median": 174900,
   "siteCount": 7,
-  "itemCount": 131
+  "itemCount": 130
  },
  "usedSummary": {
-  "min": 30000,
+  "min": 30800,
   "minSite": "mercari",
   "minLabel": "メルカリ",
-  "minTitle": "OLYMPUS OM-D E-M5 レンズキット",
+  "minTitle": "LUMIX DMC-G7 純正DCカプラー付き",
   "median": 61000,
   "siteCount": 3,
-  "itemCount": 21
+  "itemCount": 17
  },
  "history": [
   {
@@ -1494,6 +1494,24 @@
     "sofmap": 108900,
     "joshin": 119900,
     "mercari": 30000,
+    "yahoo_auction": 40800
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "newMin": 49980,
+   "newMedian": 174900,
+   "usedMin": 30800,
+   "usedMedian": 61000,
+   "sites": {
+    "yahoo_shopping": 49980,
+    "rakuten": 69980,
+    "biccamera": 89000,
+    "yodobashi": 89100,
+    "edion": 94912,
+    "sofmap": 108900,
+    "joshin": 119900,
+    "mercari": 30800,
     "yahoo_auction": 40800
    }
   }

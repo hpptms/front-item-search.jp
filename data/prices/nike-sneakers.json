@@ -1,18 +1,57 @@
 {
  "slug": "nike-sneakers",
  "term": "スニーカー ナイキ",
- "date": "2026-12-31",
- "capturedAt": "2026-12-30T20:10:03.946Z",
+ "date": "2027-01-01",
+ "capturedAt": "2026-12-31T20:10:03.201Z",
  "sites": [
+  {
+   "site": "rakuten",
+   "label": "楽天市場",
+   "used": false,
+   "count": 20,
+   "min": 3290,
+   "median": 6355,
+   "max": 16940,
+   "items": [
+    {
+     "title": "ナイキ（NIKE）（キッズ）ジュニア スポーツシューズ スニーカー コスミック ランナー GS HM4402-001",
+     "price": 3290,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsupersportsxebio%2F108748203011%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsupersportsxebio%2Fi%2F21222000%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "SuperSportsXEBIO楽天市場支店",
+     "used": false
+    },
+    {
+     "title": "ナイキ（NIKE）（キッズ）ジュニア キッズ スポーツシューズ ベルクロ ベルト付き スニーカー スター ランナー 5 PS ブラック HF7005-002",
+     "price": 3980,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsupersportsxebio%2F108888919011%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsupersportsxebio%2Fi%2F21249254%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "SuperSportsXEBIO楽天市場支店",
+     "used": false
+    },
+    {
+     "title": "ナイキ（NIKE）（キッズ）ジュニア スポーツシューズ スニーカー コズミック ランナー GS HM4402-003",
+     "price": 3980,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsupersportsxebio%2F108748204011%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsupersportsxebio%2Fi%2F21215112%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "SuperSportsXEBIO楽天市場支店",
+     "used": false
+    }
+   ]
+  },
   {
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
    "count": 20,
-   "min": 3795,
-   "median": 7207,
-   "max": 25520,
+   "min": 3499,
+   "median": 5980,
+   "max": 9527,
    "items": [
+    {
+     "title": "ナイキ nike スニーカー ナイキ NIKE ナイキ フレックス ランナー 4 PS キッズ 子供 男の子",
+     "price": 3499,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzozo%2F111812274.html",
+     "shop": "ZOZOTOWN Yahoo!店",
+     "used": false
+    },
     {
      "title": "ナイキ(NIKE) ジュニアスニーカー 25HO スターランナー5 GS HF7004-001",
      "price": 3795,
@@ -25,45 +64,6 @@
      "price": 4504,
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftry-group%2F4-nc-w-hq1995-002.html",
      "shop": "つるや 靴のTSURUYA",
-     "used": false
-    },
-    {
-     "title": "NIKE スニーカー ナイキ デファイ メンズ HM9594 Nike Run Defy",
-     "price": 4790,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftry-group%2F4-nc-m-hm9594-002.html",
-     "shop": "つるや 靴のTSURUYA",
-     "used": false
-    }
-   ]
-  },
-  {
-   "site": "rakuten",
-   "label": "楽天市場",
-   "used": false,
-   "count": 18,
-   "min": 3980,
-   "median": 7741,
-   "max": 16940,
-   "items": [
-    {
-     "title": "ナイキ（NIKE）（キッズ）ジュニア キッズ スポーツシューズ ベルクロ ベルト付き スニーカー スター ランナー 5 PS ブラック HF7005-002",
-     "price": 3980,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsupersportsxebio%2F108888919011%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsupersportsxebio%2Fi%2F21249254%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "SuperSportsXEBIO楽天市場支店",
-     "used": false
-    },
-    {
-     "title": "ナイキ（NIKE）（メンズ）スポーツシューズ ランニングシューズ レボリューション 8 イージーオン ブラック HQ2414-001 スニーカー",
-     "price": 4490,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsupersportsxebio%2F108934362011%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsupersportsxebio%2Fi%2F21263383%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "SuperSportsXEBIO楽天市場支店",
-     "used": false
-    },
-    {
-     "title": "最大10％OFFクーポン ナイキ ウィメンズ コート ヴィジョン LO COURT VISION コートビジョン NN DH3158 100 レディース スニーカー : ホワイト×ホワイト 白 NIKE 白靴 通学靴",
-     "price": 4999,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falpen%2F4023566921%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Falpen%2Fi%2F10377790%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "アルペン楽天市場店",
      "used": false
     }
    ]
@@ -85,16 +85,16 @@
      "used": false
     },
     {
-     "title": "フットマーク ナイキ スニーカーエンブロイデッド7ボレーショーツ（ダスティカクタス・サイズ：L） NESSF507-N463-L FOOTMARK NIKE SWIM 水着",
+     "title": "フットマーク ナイキ スニーカーエンブロイデッド7ボレーショーツ（ウルフグレー・サイズ：L） NESSF507-N054-L FOOTMARK NIKE SWIM 水着",
      "price": 5980,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F0032219631171-36-49338-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F14839351%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F0032219640265-36-49338-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F14887676%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "Joshin web 家電とPCの大型専門店",
      "used": false
     },
     {
-     "title": "フットマーク ナイキ スニーカーエンブロイデッド7ボレーショーツ（ウルフグレー・サイズ：L） NESSF507-N054-L FOOTMARK NIKE SWIM 水着",
+     "title": "フットマーク ナイキ スニーカーエンブロイデッド7ボレーショーツ（ダスティカクタス・サイズ：L） NESSF507-N463-L FOOTMARK NIKE SWIM 水着",
      "price": 5980,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F0032219640265-36-49338-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F14887676%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F0032219631171-36-49338-n%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjism%2Fi%2F14839351%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "Joshin web 家電とPCの大型専門店",
      "used": false
     }
@@ -104,29 +104,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 13,
-   "min": 3200,
-   "median": 5000,
-   "max": 10800,
+   "count": 14,
+   "min": 3000,
+   "median": 5728,
+   "max": 11999,
    "items": [
     {
-     "title": "NIKE ナイキ スニーカー エアマックス グリーン",
-     "price": 3200,
-     "url": "https://jp.mercari.com/item/m11082012077",
+     "title": "レディース ナイキスニーカー エアマックス 23センチ",
+     "price": 3000,
+     "url": "https://jp.mercari.com/item/m49780647508",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "NIKE ナイキ スニーカー クレーター フライニット エアフォース1",
-     "price": 3333,
-     "url": "https://jp.mercari.com/item/m48539911668",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "NIKE ナイキ スニーカー ブラック 25cm",
+     "title": "ナイキ スニーカー メンズシューズ NIKE アップリフト SC 29cm",
      "price": 3500,
-     "url": "https://jp.mercari.com/item/m82631256974",
+     "url": "https://jp.mercari.com/item/m44098128571",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "NIKE ナイキ スニーカー 厚底 エアマックス",
+     "price": 3580,
+     "url": "https://jp.mercari.com/item/m51149787565",
      "shop": "メルカリ",
      "used": true
     }
@@ -136,29 +136,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 16,
-   "min": 3600,
-   "median": 4939,
-   "max": 7100,
+   "count": 14,
+   "min": 3300,
+   "median": 4995,
+   "max": 14300,
    "items": [
     {
-     "title": "ナイキ マックス エアマックス スニーカー メンズ ２７ｃｍ",
-     "price": 3600,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/d1258172263",
+     "title": "K■ ナイキ/NIKE 315123 AIR FORCE 1 MID エアフォース スニーカー/白/MENS■28",
+     "price": 3300,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/s1256380904",
      "shop": "",
      "used": true
     },
     {
-     "title": "NIKE◆AIR JORDAN 1 RETRO HIGH OG_エア ジョーダン 1 レトロ ハイ オリジナル/27cm/Y",
-     "price": 3960,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/c1255713575",
+     "title": "良品 ナイキ NIKE シーズン オブ ハー コレクション AO1847-545 26cm シルバー メンズ",
+     "price": 3300,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/f1257590044",
      "shop": "",
      "used": true
     },
     {
-     "title": "A233 NIKE AIR MAX 90 SE Swoosh Mart Chicken DD5481-735 27cm",
-     "price": 3980,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/g1258278720",
+     "title": "ナイキ プロミナ ◆FV5285◆30cm◆ウォーキング・カジュアル",
+     "price": 3800,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/j1256416788",
      "shop": "",
      "used": true
     }
@@ -166,22 +166,22 @@
   }
  ],
  "newSummary": {
-  "min": 3795,
-  "minSite": "yahoo_shopping",
-  "minLabel": "Yahoo!ショッピング",
-  "minTitle": "ナイキ(NIKE) ジュニアスニーカー 25HO スターランナー5 GS HF7004-001",
-  "median": 7741,
+  "min": 3290,
+  "minSite": "rakuten",
+  "minLabel": "楽天市場",
+  "minTitle": "ナイキ（NIKE）（キッズ）ジュニア スポーツシューズ スニーカー コスミック ランナー GS HM4402-001",
+  "median": 6355,
   "siteCount": 3,
-  "itemCount": 45
+  "itemCount": 47
  },
  "usedSummary": {
-  "min": 3200,
+  "min": 3000,
   "minSite": "mercari",
   "minLabel": "メルカリ",
-  "minTitle": "NIKE ナイキ スニーカー エアマックス グリーン",
-  "median": 4970,
+  "minTitle": "レディース ナイキスニーカー エアマックス 23センチ",
+  "median": 5362,
   "siteCount": 2,
-  "itemCount": 29
+  "itemCount": 28
  },
  "history": [
   {
@@ -1103,6 +1103,20 @@
     "joshin": 5980,
     "mercari": 3200,
     "yahoo_auction": 3600
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "newMin": 3290,
+   "newMedian": 6355,
+   "usedMin": 3000,
+   "usedMedian": 5362,
+   "sites": {
+    "rakuten": 3290,
+    "yahoo_shopping": 3499,
+    "joshin": 5980,
+    "mercari": 3000,
+    "yahoo_auction": 3300
    }
   }
  ]

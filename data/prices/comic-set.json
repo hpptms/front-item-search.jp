@@ -1,16 +1,16 @@
 {
  "slug": "comic-set",
  "term": "コミック 全巻セット",
- "date": "2026-12-31",
- "capturedAt": "2026-12-30T20:10:03.946Z",
+ "date": "2027-01-01",
+ "capturedAt": "2026-12-31T20:10:03.201Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 9,
+   "count": 8,
    "min": 5500,
-   "median": 16769,
+   "median": 16360,
    "max": 43868,
    "items": [
     {
@@ -105,46 +105,21 @@
    ]
   },
   {
-   "site": "yahoo_auction",
-   "label": "Yahoo!オークション",
-   "used": true,
-   "count": 12,
-   "min": 2000,
-   "median": 3610,
-   "max": 5000,
-   "items": [
-    {
-     "title": "「ヒミズ 上＆下」古谷 実",
-     "price": 2000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/c1257444284",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "家栽の人 全巻セット／15巻揃 魚戸おさむ／画 毛利甚八／作 小学館",
-     "price": 2071,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/u1258171973",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "ガンスリンガー・ガール 全巻セット",
-     "price": 2159,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/l1252832741",
-     "shop": "",
-     "used": true
-    }
-   ]
-  },
-  {
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 11,
-   "min": 2500,
-   "median": 4200,
-   "max": 17500,
+   "count": 12,
+   "min": 2000,
+   "median": 4490,
+   "max": 23000,
    "items": [
+    {
+     "title": "3月のライオン 1巻〜13巻 全巻セット 羽海野チカ",
+     "price": 2000,
+     "url": "https://jp.mercari.com/item/m31440458222",
+     "shop": "メルカリ",
+     "used": true
+    },
     {
      "title": "食戟のソーマ 全巻セット 1巻～36巻",
      "price": 2500,
@@ -153,17 +128,42 @@
      "used": true
     },
     {
-     "title": "鬼滅の刃 全巻セット",
-     "price": 2980,
-     "url": "https://jp.mercari.com/item/m21296144555",
+     "title": "鬼滅の刃 全巻23巻セット",
+     "price": 2598,
+     "url": "https://jp.mercari.com/item/m94324668283",
      "shop": "メルカリ",
+     "used": true
+    }
+   ]
+  },
+  {
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
+   "used": true,
+   "count": 10,
+   "min": 3000,
+   "median": 4416,
+   "max": 8900,
+   "items": [
+    {
+     "title": "エンゼルバンク ドラゴン桜 外伝 三田紀房 全巻セット 1～14 モーニングKC 講談社 2,4,5,6,9,10,11,12,13巻 初版1刷 転職代理人 海老原嗣生",
+     "price": 3000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/b1256355326",
+     "shop": "",
      "used": true
     },
     {
-     "title": "鬼滅の刃 全巻セット 1-23巻 ➕零巻、20〜23初版",
-     "price": 3000,
-     "url": "https://jp.mercari.com/item/m88848633778",
-     "shop": "メルカリ",
+     "title": "砂の薔薇 全15巻 新谷かおる 全巻セット",
+     "price": 3500,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/g1257930932",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "僕はビートルズ 全10巻セット かわぐちかいじ 藤井哲夫 完結",
+     "price": 3700,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/f1258166633",
+     "shop": "",
      "used": true
     }
    ]
@@ -176,16 +176,16 @@
   "minTitle": "封神演義 ＜1〜23巻完結＞ 藤崎竜",
   "median": 19179,
   "siteCount": 4,
-  "itemCount": 31
+  "itemCount": 30
  },
  "usedSummary": {
   "min": 2000,
-  "minSite": "yahoo_auction",
-  "minLabel": "Yahoo!オークション",
-  "minTitle": "「ヒミズ 上＆下」古谷 実",
-  "median": 3905,
+  "minSite": "mercari",
+  "minLabel": "メルカリ",
+  "minTitle": "3月のライオン 1巻〜13巻 全巻セット 羽海野チカ",
+  "median": 4453,
   "siteCount": 2,
-  "itemCount": 23
+  "itemCount": 22
  },
  "history": [
   {
@@ -1150,6 +1150,21 @@
     "yodobashi": 24948,
     "yahoo_auction": 2000,
     "mercari": 2500
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "newMin": 5500,
+   "newMedian": 19179,
+   "usedMin": 2000,
+   "usedMedian": 4453,
+   "sites": {
+    "rakuten": 5500,
+    "yahoo_shopping": 8965,
+    "biccamera": 20900,
+    "yodobashi": 24948,
+    "mercari": 2000,
+    "yahoo_auction": 3000
    }
   }
  ]
