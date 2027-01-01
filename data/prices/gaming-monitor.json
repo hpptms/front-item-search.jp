@@ -1,8 +1,8 @@
 {
  "slug": "gaming-monitor",
  "term": "ゲーミングモニター",
- "date": "2027-01-01",
- "capturedAt": "2026-12-31T20:10:03.201Z",
+ "date": "2027-01-02",
+ "capturedAt": "2027-01-01T20:10:02.778Z",
  "sites": [
   {
    "site": "yahoo_shopping",
@@ -42,8 +42,8 @@
    "used": false,
    "count": 20,
    "min": 11999,
-   "median": 35353,
-   "max": 330000,
+   "median": 28990,
+   "max": 220000,
    "items": [
     {
      "title": "黒/白 モニター 21.5 / 23.8 / 24.5 / 27型 240Hz/200Hz /180Hz/165Hz/144Hz/120Hz/100Hz ゲーミングモニター 1ms応答 pcモニター パソコン モニター 非光沢 スピーカー内",
@@ -72,10 +72,10 @@
    "site": "yodobashi",
    "label": "ヨドバシ.com",
    "used": false,
-   "count": 20,
+   "count": 19,
    "min": 13480,
-   "median": 22535,
-   "max": 153290,
+   "median": 25330,
+   "max": 149800,
    "items": [
     {
      "title": "液晶モニター/23.8型/フルHD（1920×1080）/IPS（SFT）パネル/非光沢/HDR対応/120Hz/HDMI×1 DP×1/スピーカー内蔵/2年保証/ヨドバシカメラ限定モデル JN-IPS238F120-Y",
@@ -101,21 +101,46 @@
    ]
   },
   {
+   "site": "sofmap",
+   "label": "ソフマップ",
+   "used": false,
+   "count": 20,
+   "min": 16760,
+   "median": 46709,
+   "max": 188800,
+   "items": [
+    {
+     "title": "JAPANNEXT JN-IPS238G200F2 ゲーミングモニター ［23.8型 /フルHD(1920×1080) /ワイド /200Hz］ JNIPS238G200F2",
+     "price": 16760,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F4589511172353%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13136886%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "ソフマップ楽天市場店",
+     "used": false
+    },
+    {
+     "title": "MSI(エムエスアイ) ゲーミングモニター Gシリーズ G244PF-E2 [23.8型 /180Hz /フルHD /IPSパネル /ピボット機能] G244PFE2 [振込不可]",
+     "price": 19800,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F4526541047732%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13071622%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "ソフマップ楽天市場店",
+     "used": false
+    },
+    {
+     "title": "MSI(エムエスアイ) G255PF E2 ゲーミングモニター ［24.5型 /フルHD(1920×1080) /ワイド /180Hz］ G255PFE2",
+     "price": 23980,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F4526541049347%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13084658%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "ソフマップ楽天市場店",
+     "used": false
+    }
+   ]
+  },
+  {
    "site": "biccamera",
    "label": "ビックカメラ",
    "used": false,
    "count": 20,
-   "min": 16445,
+   "min": 17980,
    "median": 36005,
    "max": 142975,
    "items": [
-    {
-     "title": "AOC｜エーオーシー ゲーミングモニター ブラック & レッド 24G11ZE/11 [23.8型 /フルHD(1920×1080) /ワイド /240Hz]",
-     "price": 16445,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F6973985233036%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15170309%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "楽天ビック(ビックカメラ×楽天)",
-     "used": false
-    },
     {
      "title": "JAPANNEXT｜ジャパンネクスト ゲーミングモニター JN-T215FLG144FHD [21.5型 /フルHD(1920×1080) /ワイド /144Hz]",
      "price": 17980,
@@ -129,37 +154,12 @@
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4522327826997%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F15741637%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "楽天ビック(ビックカメラ×楽天)",
      "used": false
-    }
-   ]
-  },
-  {
-   "site": "sofmap",
-   "label": "ソフマップ",
-   "used": false,
-   "count": 20,
-   "min": 16760,
-   "median": 45253,
-   "max": 188800,
-   "items": [
-    {
-     "title": "JAPANNEXT JN-IPS238G200F2 ゲーミングモニター ［23.8型 /フルHD(1920×1080) /ワイド /200Hz］ JNIPS238G200F2",
-     "price": 16760,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F4589511172353%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13136886%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "ソフマップ楽天市場店",
-     "used": false
     },
     {
-     "title": "JAPANNEXT JN-245GT180FHDR ゲーミングモニター ［24.5型 /フルHD(1920×1080) /ワイド /180Hz］ JN245GT180FHDR",
-     "price": 16979,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F4589511167823%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13095977%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "ソフマップ楽天市場店",
-     "used": false
-    },
-    {
-     "title": "MSI(エムエスアイ) G255PF E2 ゲーミングモニター ［24.5型 /フルHD(1920×1080) /ワイド /180Hz］ G255PFE2",
-     "price": 23980,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F4526541049347%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13084658%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "ソフマップ楽天市場店",
+     "title": "I-O DATA｜アイオーデータ ゲーミングモニター GigaCrysta 5年保証 ブラック LCD-GD251SH [24.5型 /フルHD(1920×1080) /ワイド /120Hz]",
+     "price": 19070,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4957180174013%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiccamera%2Fi%2F14833257%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "楽天ビック(ビックカメラ×楽天)",
      "used": false
     }
    ]
@@ -232,29 +232,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 12,
-   "min": 8500,
+   "count": 14,
+   "min": 8000,
    "median": 10500,
-   "max": 19800,
+   "max": 15000,
    "items": [
     {
-     "title": "AOC G2460PF ゲーミングモニター 144Hz",
-     "price": 8500,
-     "url": "https://jp.mercari.com/item/m32578980594",
+     "title": "Minifire MFG24C1 24インチ ゲーミングモニター",
+     "price": 8000,
+     "url": "https://jp.mercari.com/item/m90335842556",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "BenQ EW2740 27インチ ディスプレイ ゲーミングモニター",
+     "title": "ASUS VG258QR-J ゲーミングモニター 24.5インチ 本体",
      "price": 8500,
-     "url": "https://jp.mercari.com/item/m27773854085",
+     "url": "https://jp.mercari.com/item/m24801182911",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "DELL ゲーミングモニター S2421HGF 23.8型 144Hz",
-     "price": 8980,
-     "url": "https://jp.mercari.com/item/m42833039007",
+     "title": "GigaCrysta 27インチ フルHD 75Hz ゲーミングモニター",
+     "price": 8800,
+     "url": "https://jp.mercari.com/item/m25845013640",
      "shop": "メルカリ",
      "used": true
     }
@@ -264,28 +264,28 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 12,
-   "min": 9000,
-   "median": 12400,
-   "max": 25000,
+   "count": 11,
+   "min": 8000,
+   "median": 11000,
+   "max": 22200,
    "items": [
     {
      "title": "★未開封品 Acer AOPEN 24HC1QRPbidpx 23.6インチ 湾曲ゲーミングモニター フルHD 144Hz 4515777594387-2210444",
-     "price": 9000,
+     "price": 8000,
      "url": "https://auctions.yahoo.co.jp/jp/auction/m1256502040",
      "shop": "",
      "used": true
     },
     {
-     "title": "★未開封品ACER KG251QP3bmiipx 24.5インチ 1920×1080 180Hz VAパネル採用 Nitro KG1ゲーミングモニター/4515777611206-2210445",
-     "price": 9000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/g1257240258",
+     "title": "iiyama ProLite GB2888UHSU PL2888UH 28インチ 4K 液晶ディスプレイ ゲーミングモニター",
+     "price": 8800,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/s1256251436",
      "shop": "",
      "used": true
     },
     {
-     "title": "高速ゲーミングモニター 27インチDISPLAY 165hz NVIDIA AMD",
-     "price": 9999,
+     "title": "超高速ゲーミングモニター 27インチDISPLAY 165hz NVIDIA AMD",
+     "price": 10000,
      "url": "https://auctions.yahoo.co.jp/jp/auction/z757956918",
      "shop": "",
      "used": true
@@ -300,16 +300,16 @@
   "minTitle": "モニター 23.8インチ 144Hz FHD IPS フリッカーレス MAXZEN pcモニター ゲーミングモニター 23.8型 フルHD ノングレア HDMI MJM24IC01",
   "median": 36005,
   "siteCount": 7,
-  "itemCount": 126
+  "itemCount": 125
  },
  "usedSummary": {
-  "min": 8500,
+  "min": 8000,
   "minSite": "mercari",
   "minLabel": "メルカリ",
-  "minTitle": "AOC G2460PF ゲーミングモニター 144Hz",
-  "median": 11450,
+  "minTitle": "Minifire MFG24C1 24インチ ゲーミングモニター",
+  "median": 10750,
   "siteCount": 2,
-  "itemCount": 24
+  "itemCount": 25
  },
  "history": [
   {
@@ -1513,6 +1513,24 @@
     "edion": 31801,
     "mercari": 8500,
     "yahoo_auction": 9000
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "newMin": 10980,
+   "newMedian": 36005,
+   "usedMin": 8000,
+   "usedMedian": 10750,
+   "sites": {
+    "yahoo_shopping": 10980,
+    "rakuten": 11999,
+    "yodobashi": 13480,
+    "sofmap": 16760,
+    "biccamera": 17980,
+    "joshin": 18867,
+    "edion": 31801,
+    "mercari": 8000,
+    "yahoo_auction": 8000
    }
   }
  ]

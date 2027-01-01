@@ -1,48 +1,16 @@
 {
  "slug": "comic-set",
  "term": "コミック 全巻セット",
- "date": "2027-01-01",
- "capturedAt": "2026-12-31T20:10:03.201Z",
+ "date": "2027-01-02",
+ "capturedAt": "2027-01-01T20:10:02.778Z",
  "sites": [
-  {
-   "site": "rakuten",
-   "label": "楽天市場",
-   "used": false,
-   "count": 8,
-   "min": 5500,
-   "median": 16360,
-   "max": 43868,
-   "items": [
-    {
-     "title": "封神演義 ＜1〜23巻完結＞ 藤崎竜",
-     "price": 5500,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomicset%2F10000309%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcomicset%2Fi%2F10000309%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "もったいない本舗 楽天市場店",
-     "used": false
-    },
-    {
-     "title": "約束のネバーランド 全巻セット(1-20巻) （ジャンプコミックス） [ 出水 ぽすか ]",
-     "price": 9724,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F16769026%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F20380490%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "楽天ブックス",
-     "used": false
-    },
-    {
-     "title": "MAJOR（メジャー） ＜1〜78巻完結＞ 満田拓也",
-     "price": 10000,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomicset%2F10000532%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcomicset%2Fi%2F10000532%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "もったいない本舗 楽天市場店",
-     "used": false
-    }
-   ]
-  },
   {
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
    "count": 20,
    "min": 8965,
-   "median": 17457,
+   "median": 16313,
    "max": 37554,
    "items": [
     {
@@ -60,10 +28,42 @@
      "used": false
     },
     {
-     "title": "[2月上旬より発送予定]新品 / 特典あり / 薬屋のひとりごと (1-17巻 最新刊)[コミッパ2026冬クリアカード8種付] 全巻セット[入荷予約]",
-     "price": 13090,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm5757449845a.html",
+     "title": "1月上旬より発送予定 / 新品 / ちいかわ なんか小さくてかわいいやつ (1-9巻 最新刊) 全巻セット / 入荷予約",
+     "price": 12595,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmangazenkan%2Fm2560436932.html",
      "shop": "漫画全巻ドットコム Yahoo!ショッピング店",
+     "used": false
+    }
+   ]
+  },
+  {
+   "site": "rakuten",
+   "label": "楽天市場",
+   "used": false,
+   "count": 6,
+   "min": 9724,
+   "median": 17944,
+   "max": 43868,
+   "items": [
+    {
+     "title": "約束のネバーランド 全巻セット(1-20巻) （ジャンプコミックス） [ 出水 ぽすか ]",
+     "price": 9724,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F16769026%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F20380490%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "楽天ブックス",
+     "used": false
+    },
+    {
+     "title": "MAJOR（メジャー） ＜1〜78巻完結＞ 満田拓也",
+     "price": 10000,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomicset%2F10000532%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcomicset%2Fi%2F10000532%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "もったいない本舗 楽天市場店",
+     "used": false
+    },
+    {
+     "title": "ブラック・ジャック（新書版） 全25巻セット （少年チャンピオンコミックス） [ 手塚治虫 ]",
+     "price": 16769,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F11688158%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F15876144%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "楽天ブックス",
      "used": false
     }
    ]
@@ -108,11 +108,18 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 12,
+   "count": 10,
    "min": 2000,
-   "median": 4490,
-   "max": 23000,
+   "median": 3475,
+   "max": 19000,
    "items": [
+    {
+     "title": "「Bite Maker ～王様のΩ～」全巻（1〜11巻）セット",
+     "price": 2000,
+     "url": "https://jp.mercari.com/item/m40039755794",
+     "shop": "メルカリ",
+     "used": true
+    },
     {
      "title": "3月のライオン 1巻〜13巻 全巻セット 羽海野チカ",
      "price": 2000,
@@ -126,13 +133,6 @@
      "url": "https://jp.mercari.com/item/m94577300369",
      "shop": "メルカリ",
      "used": true
-    },
-    {
-     "title": "鬼滅の刃 全巻23巻セット",
-     "price": 2598,
-     "url": "https://jp.mercari.com/item/m94324668283",
-     "shop": "メルカリ",
-     "used": true
     }
    ]
   },
@@ -140,29 +140,29 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 10,
-   "min": 3000,
-   "median": 4416,
-   "max": 8900,
+   "count": 16,
+   "min": 2000,
+   "median": 3500,
+   "max": 5000,
    "items": [
     {
-     "title": "エンゼルバンク ドラゴン桜 外伝 三田紀房 全巻セット 1～14 モーニングKC 講談社 2,4,5,6,9,10,11,12,13巻 初版1刷 転職代理人 海老原嗣生",
-     "price": 3000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/b1256355326",
+     "title": "王道の狗 全4巻セット 安彦良和 中公文庫 全巻セット",
+     "price": 2000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/t1258500393",
      "shop": "",
      "used": true
     },
     {
-     "title": "砂の薔薇 全15巻 新谷かおる 全巻セット",
-     "price": 3500,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/g1257930932",
+     "title": "玉川さん出てました 全巻セット 玉川さん まつたけうめ 出てました 松元こみかん 玉川 ？",
+     "price": 2200,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/o1258468091",
      "shop": "",
      "used": true
     },
     {
-     "title": "僕はビートルズ 全10巻セット かわぐちかいじ 藤井哲夫 完結",
-     "price": 3700,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/f1258166633",
+     "title": "戦争と平和 全巻セット／6巻揃 トルストイ／作 岩波文庫",
+     "price": 2200,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/n1258161577",
      "shop": "",
      "used": true
     }
@@ -170,22 +170,22 @@
   }
  ],
  "newSummary": {
-  "min": 5500,
-  "minSite": "rakuten",
-  "minLabel": "楽天市場",
-  "minTitle": "封神演義 ＜1〜23巻完結＞ 藤崎竜",
-  "median": 19179,
+  "min": 8965,
+  "minSite": "yahoo_shopping",
+  "minLabel": "Yahoo!ショッピング",
+  "minTitle": "新品 / 葬送のフリーレン (1-15巻 最新刊) 全巻セット",
+  "median": 19422,
   "siteCount": 4,
-  "itemCount": 30
+  "itemCount": 28
  },
  "usedSummary": {
   "min": 2000,
   "minSite": "mercari",
   "minLabel": "メルカリ",
-  "minTitle": "3月のライオン 1巻〜13巻 全巻セット 羽海野チカ",
-  "median": 4453,
+  "minTitle": "「Bite Maker ～王様のΩ～」全巻（1〜11巻）セット",
+  "median": 3488,
   "siteCount": 2,
-  "itemCount": 22
+  "itemCount": 26
  },
  "history": [
   {
@@ -1165,6 +1165,21 @@
     "yodobashi": 24948,
     "mercari": 2000,
     "yahoo_auction": 3000
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "newMin": 8965,
+   "newMedian": 19422,
+   "usedMin": 2000,
+   "usedMedian": 3488,
+   "sites": {
+    "yahoo_shopping": 8965,
+    "rakuten": 9724,
+    "biccamera": 20900,
+    "yodobashi": 24948,
+    "mercari": 2000,
+    "yahoo_auction": 2000
    }
   }
  ]

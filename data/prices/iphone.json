@@ -1,16 +1,16 @@
 {
  "slug": "iphone",
  "term": "iPhone",
- "date": "2027-01-01",
- "capturedAt": "2026-12-31T20:10:03.201Z",
+ "date": "2027-01-02",
+ "capturedAt": "2027-01-01T20:10:02.778Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 9,
+   "count": 8,
    "min": 41800,
-   "median": 138800,
+   "median": 138190,
    "max": 255900,
    "items": [
     {
@@ -41,28 +41,28 @@
    "label": "ソフマップ",
    "used": false,
    "count": 20,
-   "min": 67865,
-   "median": 73668,
-   "max": 74828,
+   "min": 64105,
+   "median": 69605,
+   "max": 69605,
    "items": [
     {
      "title": "Apple(アップル) iPhone14 128GB スターライト MPUQ3J／A SIMフリー",
-     "price": 67865,
+     "price": 64105,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F2133080100891%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13181130%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "ソフマップ楽天市場店",
      "used": false
     },
     {
      "title": "Apple(アップル) iPhone14 128GB スターライト MPUQ3J／A SIMフリー",
-     "price": 67865,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F2133080089899%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13181153%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "price": 64105,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F2133080098365%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13181138%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "ソフマップ楽天市場店",
      "used": false
     },
     {
      "title": "Apple(アップル) iPhone14 128GB スターライト MPUQ3J／A SIMフリー",
-     "price": 67865,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F2133080098679%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13181134%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "price": 64105,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdtc%2F2133080089899%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdtc%2Fi%2F13181153%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "ソフマップ楽天市場店",
      "used": false
     }
@@ -72,18 +72,11 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 1,
+   "count": 2,
    "min": 142300,
    "median": 142300,
    "max": 142300,
    "items": [
-    {
-     "title": "iPhone SE 3 第3世代 64GB SIMフリー 中古 スマホ スマートフォン Cランク 本体 即日発送",
-     "price": 21000,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmywit%2Fiphonese364gen-c.html",
-     "shop": "MyWiT Japan",
-     "used": true
-    },
     {
      "title": "iPhone SE 3 第3世代 64GB Bランク スマホ 本体 SIMフリー ミッドナイト レッド スターライト 美品",
      "price": 23800,
@@ -97,6 +90,45 @@
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnicosuma%2Fiphonese3-64-a.html",
      "shop": "にこスマ",
      "used": true
+    },
+    {
+     "title": "iPhone SE 3 第3世代 128GB Cランク スマホ 本体 SIMフリー ミッドナイト レッド スターライト",
+     "price": 26800,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnicosuma%2Fiphonese3-128-c.html",
+     "shop": "にこスマ",
+     "used": true
+    }
+   ]
+  },
+  {
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
+   "used": true,
+   "count": 3,
+   "min": 15000,
+   "median": 15001,
+   "max": 18000,
+   "items": [
+    {
+     "title": "Apple iPhone 11 64GB グリーン SIMフリー 本体",
+     "price": 15000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/d1258267165",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "iPhone15 ブルー 128GB 美品 SIMフリー",
+     "price": 15001,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/n1258501716",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "Apple iPhone11 128GB ホワイト SIMフリー",
+     "price": 18000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/v1258505578",
+     "shop": "",
+     "used": true
     }
    ]
   },
@@ -104,22 +136,15 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 5,
-   "min": 15000,
-   "median": 20000,
-   "max": 38000,
+   "count": 9,
+   "min": 20000,
+   "median": 29999,
+   "max": 95000,
    "items": [
     {
-     "title": "Apple iPhone XR 本体",
-     "price": 15000,
-     "url": "https://jp.mercari.com/item/m85227789564",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "Apple iPhone 12 本体 64GB ホワイトSIMフリー",
-     "price": 16000,
-     "url": "https://jp.mercari.com/item/m93135694193",
+     "title": "Apple iPhone 12 ブラック 本体",
+     "price": 20000,
+     "url": "https://jp.mercari.com/item/m82800492448",
      "shop": "メルカリ",
      "used": true
     },
@@ -127,6 +152,13 @@
      "title": "Apple iPhone 11 本体",
      "price": 20000,
      "url": "https://jp.mercari.com/item/m68676899634",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "Apple iPhone 11 本体 simフリー 256GB 不具合なし",
+     "price": 24000,
+     "url": "https://jp.mercari.com/item/m66690693241",
      "shop": "メルカリ",
      "used": true
     }
@@ -138,18 +170,18 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "アップル iPhone 12 64GB ブラック SIM フリー",
-  "median": 138800,
+  "median": 138190,
   "siteCount": 3,
   "itemCount": 30
  },
  "usedSummary": {
   "min": 15000,
-  "minSite": "mercari",
-  "minLabel": "メルカリ",
-  "minTitle": "Apple iPhone XR 本体",
-  "median": 32800,
-  "siteCount": 3,
-  "itemCount": 18
+  "minSite": "yahoo_auction",
+  "minLabel": "Yahoo!オークション",
+  "minTitle": "Apple iPhone 11 64GB グリーン SIMフリー 本体",
+  "median": 34695,
+  "siteCount": 4,
+  "itemCount": 26
  },
  "history": [
   {
@@ -1073,6 +1105,20 @@
     "sofmap": 67865,
     "yahoo_shopping": 142300,
     "mercari": 15000
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "newMin": 41800,
+   "newMedian": 138190,
+   "usedMin": 15000,
+   "usedMedian": 34695,
+   "sites": {
+    "rakuten": 41800,
+    "sofmap": 64105,
+    "yahoo_shopping": 142300,
+    "yahoo_auction": 15000,
+    "mercari": 20000
    }
   }
  ]

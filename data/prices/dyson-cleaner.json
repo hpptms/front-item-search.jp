@@ -1,21 +1,21 @@
 {
  "slug": "dyson-cleaner",
  "term": "ダイソン 掃除機",
- "date": "2027-01-01",
- "capturedAt": "2026-12-31T20:10:03.201Z",
+ "date": "2027-01-02",
+ "capturedAt": "2027-01-01T20:10:02.778Z",
  "sites": [
   {
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 16,
-   "min": 27600,
-   "median": 43900,
+   "count": 15,
+   "min": 28479,
+   "median": 42900,
    "max": 80780,
    "items": [
     {
      "title": "ダイソン Dyson V8 Slim Fluffy(SV25 SLM)",
-     "price": 27600,
+     "price": 28479,
      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fendless%2F5025155139639.html",
      "shop": "エンドレスYahoo!店",
      "used": false
@@ -40,9 +40,9 @@
    "site": "yodobashi",
    "label": "ヨドバシ.com",
    "used": false,
-   "count": 13,
+   "count": 14,
    "min": 29770,
-   "median": 62510,
+   "median": 63360,
    "max": 135600,
    "items": [
     {
@@ -86,7 +86,7 @@
     },
     {
      "title": "ダイソン Dyson V8 Slim Fluffy 掃除機 コードレス掃除機 dyson SV25SLM ダイソン公式 新品 ダイソン掃除機 スティック掃除機 コードレス サイクロン ハンディクリーナー ハンディ掃除機 掃除機ダイソン",
-     "price": 33880,
+     "price": 31084,
      "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdyson%2F631031-01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdyson%2Fi%2F10002134%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
      "shop": "Dyson公式 楽天市場店",
      "used": false
@@ -101,57 +101,18 @@
    ]
   },
   {
-   "site": "yahoo_auction",
-   "label": "Yahoo!オークション",
-   "used": true,
-   "count": 4,
-   "min": 15840,
-   "median": 20275,
-   "max": 23100,
-   "items": [
-    {
-     "title": "dyson v12s origin submarine SV49 コードレスクリーナー 水拭き対応 ダイソン 掃除機 中古 C11919870",
-     "price": 15840,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/t1256867162",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "極美品 ダイソン SV25 V8 コードレス掃除機 Dyson サイクロン 掃除機",
-     "price": 19800,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/r1258154380",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "Dyson ダイソン コードレス掃除機 V8 Origin SV25 未使用品",
-     "price": 20750,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/x1258050080",
-     "shop": "",
-     "used": true
-    }
-   ]
-  },
-  {
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
    "count": 5,
-   "min": 15980,
-   "median": 25000,
+   "min": 15880,
+   "median": 25500,
    "max": 33300,
    "items": [
     {
      "title": "Dyson Digital Slim Sv18 本体セット",
-     "price": 15980,
+     "price": 15880,
      "url": "https://jp.mercari.com/item/m61491889941",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "ダイソン V8 Focus Clean HH15 使用約3時間 元箱付き",
-     "price": 18500,
-     "url": "https://jp.mercari.com/item/m57168239280",
      "shop": "メルカリ",
      "used": true
     },
@@ -161,27 +122,59 @@
      "url": "https://jp.mercari.com/item/m87459602571",
      "shop": "メルカリ",
      "used": true
+    },
+    {
+     "title": "Dyson V8 Slim Fluffy コードレス掃除機 本体",
+     "price": 25500,
+     "url": "https://jp.mercari.com/item/m82643943581",
+     "shop": "メルカリ",
+     "used": true
+    }
+   ]
+  },
+  {
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
+   "used": true,
+   "count": 2,
+   "min": 20750,
+   "median": 21925,
+   "max": 23100,
+   "items": [
+    {
+     "title": "Dyson ダイソン コードレス掃除機 V8 Origin SV25 未使用品",
+     "price": 20750,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/x1258050080",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "Dyson SV25 FFENT V8 Fluffy コードレス スティック 掃除機 家電 ダイソン 未使用 C12016318",
+     "price": 23100,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/q1258272435",
+     "shop": "",
+     "used": true
     }
    ]
   }
  ],
  "newSummary": {
-  "min": 27600,
+  "min": 28479,
   "minSite": "yahoo_shopping",
   "minLabel": "Yahoo!ショッピング",
   "minTitle": "ダイソン Dyson V8 Slim Fluffy(SV25 SLM)",
-  "median": 43900,
+  "median": 42900,
   "siteCount": 3,
   "itemCount": 36
  },
  "usedSummary": {
-  "min": 15840,
-  "minSite": "yahoo_auction",
-  "minLabel": "Yahoo!オークション",
-  "minTitle": "dyson v12s origin submarine SV49 コードレスクリーナー 水拭き対応 ダイソン 掃除機 中古 C11919870",
-  "median": 22638,
+  "min": 15880,
+  "minSite": "mercari",
+  "minLabel": "メルカリ",
+  "minTitle": "Dyson Digital Slim Sv18 本体セット",
+  "median": 23713,
   "siteCount": 2,
-  "itemCount": 9
+  "itemCount": 7
  },
  "history": [
   {
@@ -1095,6 +1088,20 @@
     "rakuten": 29900,
     "yahoo_auction": 15840,
     "mercari": 15980
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "newMin": 28479,
+   "newMedian": 42900,
+   "usedMin": 15880,
+   "usedMedian": 23713,
+   "sites": {
+    "yahoo_shopping": 28479,
+    "yodobashi": 29770,
+    "rakuten": 29900,
+    "mercari": 15880,
+    "yahoo_auction": 20750
    }
   }
  ]

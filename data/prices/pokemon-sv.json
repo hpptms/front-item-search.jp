@@ -1,8 +1,8 @@
 {
  "slug": "pokemon-sv",
  "term": "ポケモン スカーレット・バイオレット",
- "date": "2027-01-01",
- "capturedAt": "2026-12-31T20:10:03.201Z",
+ "date": "2027-01-02",
+ "capturedAt": "2027-01-01T20:10:02.778Z",
  "sites": [
   {
    "site": "yodobashi",
@@ -76,22 +76,29 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 2,
-   "min": 4200,
-   "median": 6300,
+   "count": 4,
+   "min": 3999,
+   "median": 5999,
    "max": 8400,
    "items": [
     {
+     "title": "Switch ポケットモンスター スカーレット",
+     "price": 3999,
+     "url": "https://jp.mercari.com/item/m70893145117",
+     "shop": "メルカリ",
+     "used": true
+    },
+    {
      "title": "ポケットモンスター バイオレット Nintendo Switch",
-     "price": 4200,
+     "price": 4199,
      "url": "https://jp.mercari.com/item/m58727181071",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Switchポケットモンスター スカーレット バイオレット",
-     "price": 8400,
-     "url": "https://jp.mercari.com/item/m85586773356",
+     "title": "Switch ポケモンレジェンズ Z-A ポケットモンスター スカーレット",
+     "price": 7799,
+     "url": "https://jp.mercari.com/item/m34906820465",
      "shop": "メルカリ",
      "used": true
     }
@@ -101,14 +108,14 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 3,
-   "min": 7680,
-   "median": 7999,
-   "max": 15000,
+   "count": 4,
+   "min": 7600,
+   "median": 10950,
+   "max": 13900,
    "items": [
     {
      "title": "Switch ポケットモンスター スカーレット バイオレット Nintendo",
-     "price": 7680,
+     "price": 7600,
      "url": "https://auctions.yahoo.co.jp/jp/auction/z759266616",
      "shop": "",
      "used": true
@@ -121,9 +128,9 @@
      "used": true
     },
     {
-     "title": "Switch ポケットモンスター スカーレット バイオレット",
-     "price": 15000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z759809284",
+     "title": "中古 Nintendo Switch ポケットモンスター バイオレット + ゼロの秘宝 スカーレット",
+     "price": 13900,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z760253204",
      "shop": "",
      "used": true
     }
@@ -140,13 +147,13 @@
   "itemCount": 7
  },
  "usedSummary": {
-  "min": 4200,
+  "min": 3999,
   "minSite": "mercari",
   "minLabel": "メルカリ",
-  "minTitle": "ポケットモンスター バイオレット Nintendo Switch",
-  "median": 7150,
+  "minTitle": "Switch ポケットモンスター スカーレット",
+  "median": 8475,
   "siteCount": 2,
-  "itemCount": 5
+  "itemCount": 8
  },
  "history": [
   {
@@ -1067,6 +1074,20 @@
     "yahoo_shopping": 8400,
     "mercari": 4200,
     "yahoo_auction": 7680
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "newMin": 3460,
+   "newMedian": 5980,
+   "usedMin": 3999,
+   "usedMedian": 8475,
+   "sites": {
+    "yodobashi": 3460,
+    "rakuten": 3500,
+    "yahoo_shopping": 8400,
+    "mercari": 3999,
+    "yahoo_auction": 7600
    }
   }
  ]
