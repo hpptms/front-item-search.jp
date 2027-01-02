@@ -1,8 +1,8 @@
 {
  "slug": "used-pc",
  "term": "中古PC",
- "date": "2027-01-02",
- "capturedAt": "2027-01-01T20:10:02.778Z",
+ "date": "2027-01-03",
+ "capturedAt": "2027-01-02T20:10:02.850Z",
  "sites": [
   {
    "site": "sofmap",
@@ -37,52 +37,20 @@
    ]
   },
   {
-   "site": "yahoo_shopping",
-   "label": "Yahoo!ショッピング",
-   "used": false,
-   "count": 17,
-   "min": 12800,
-   "median": 19800,
-   "max": 59840,
-   "items": [
-    {
-     "title": "中古ノートパソコン Windows11 MicrosoftOffice2024 NEC VersaPro VKT16 第8世代 Core i5 メモリ4GB SSD128GB 15.6型 Webカメラ HDMI 無線LAN USB3.0 B",
-     "price": 12800,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faoshiro%2Fpc-note-nec-vk25lx-15i.html",
-     "shop": "中古パソコンショップ Seihan",
-     "used": true
-    },
-    {
-     "title": "中古パソコン ノート テンキー内蔵可 最大第10世代CPUCorei7可 最大メモリ16GB可 安心の大手メーカー 中古ノートパソコン windows11 office2024 ノートパソコン",
-     "price": 13258,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feco-stage-japan%2Ffujitsu-fmv002.html",
-     "shop": "Ecostation Store",
-     "used": true
-    },
-    {
-     "title": "ノートパソコン 中古 windows11 東芝 B55/B65 大画面 最大第11世代Corei5選択可 中古パソコン MS Office2024 HDMI Bluetooth WIFI 中古ノートパソコン",
-     "price": 13299,
-     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feco-stage-japan%2Fpc-vk25tx-h-2.html",
-     "shop": "Ecostation Store",
-     "used": true
-    }
-   ]
-  },
-  {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 2,
-   "min": 17800,
-   "median": 25300,
+   "count": 1,
+   "min": 32800,
+   "median": 32800,
    "max": 32800,
    "items": [
     {
-     "title": "1月1日限定全品10倍！｜2027福袋ノートパソコン お得3点セット NEC富士通HP アウトレット 第8-12世代Corei5 DVD/テンキー/カメラ内蔵 大画面15型 日本語キーボード Windows11 最大メモリ32GB新品SSD",
-     "price": 17800,
-     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpc-eco2000%2Foutletnote-celeron-10%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpc-eco2000%2Fi%2F10000247%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
-     "shop": "パソコン専門店pc-eco",
-     "used": false
+     "title": "中古パソコン 中古 ノートパソコン Office付き Win11正式対応 Webカメラ 大画面 人気商品 動作確認済み サポート充実 Windows11 Pro NEC VersaPro VKM16X-5 Core i5 8GB 15.6イ",
+     "price": 29000,
+     "url": "https://hb.afl.rakuten.co.jp/hgc/560e48fa.f59f215f.560e48fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpckujira%2Fty200101%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpckujira%2Fi%2F10082689%2F&rafcid=wsc_i_is_ad86f3d4-2c57-45ab-b3bf-41339201395d",
+     "shop": "中古パソコン くじらや",
+     "used": true
     },
     {
      "title": "レビュー投稿 5年保証｜MS Office 2024 H&B 搭載｜中古ノートパソコン Windows11 Core i5 第8世代 メモリ 8GB SSD 256GB 15.6型 HD液晶 WEBカメラ 顔認証 テンキー DVDドライブ搭",
@@ -101,13 +69,45 @@
    ]
   },
   {
+   "site": "yahoo_shopping",
+   "label": "Yahoo!ショッピング",
+   "used": false,
+   "count": 1,
+   "min": 39800,
+   "median": 39800,
+   "max": 39800,
+   "items": [
+    {
+     "title": "中古パソコン ノート テンキー内蔵可 最大第10世代CPUCorei7可 最大メモリ16GB可 安心の大手メーカー 中古ノートパソコン windows11 office2024 ノートパソコン",
+     "price": 13258,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feco-stage-japan%2Ffujitsu-fmv002.html",
+     "shop": "Ecostation Store",
+     "used": true
+    },
+    {
+     "title": "爆買 ノートPC パソコン 中古PC Windows11 MSoffice2024 第11世代CPU可 高速SSD メモリ16GB可 無線 テンキ可 カメラ可 HDMI 中古パソコン 大手メーカー 店長厳選",
+     "price": 13590,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-stp%2F003.html",
+     "shop": "パソコン専門店PCーSTP",
+     "used": true
+    },
+    {
+     "title": "ノートパソコン テンキー 第12世代 Corei3/i5 モリ16GB/SSD512GB可 富士通A577等 Office搭載 Win11 中古ノートパソコン MS Office2024 HDMI パソコン 爆買",
+     "price": 13799,
+     "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3776810&pid=892668131&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-m%2F202102171126.html",
+     "shop": "パソコン専門店PC-M",
+     "used": true
+    }
+   ]
+  },
+  {
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 12,
+   "count": 14,
    "min": 10800,
-   "median": 18528,
-   "max": 50100,
+   "median": 19000,
+   "max": 45000,
    "items": [
     {
      "title": "S937/R i5 12GB SSD256GB フルHD Win11Pro",
@@ -117,16 +117,16 @@
      "used": true
     },
     {
-     "title": "NEC VersaProノートPC core-i5 第10世代 メモリ16GB",
+     "title": "Dell Vostro 3250 i5-6500 8GB SSD256GB",
      "price": 12000,
-     "url": "https://jp.mercari.com/item/m11881992100",
+     "url": "https://jp.mercari.com/item/m42081367789",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Lenovo V330 i3 8GB SSD512GB Win11",
-     "price": 12800,
-     "url": "https://jp.mercari.com/item/m84034306326",
+     "title": "dynabook R63/H i5-8250U 8GB 256GB 純正AC付",
+     "price": 13800,
+     "url": "https://jp.mercari.com/item/m80476982664",
      "shop": "メルカリ",
      "used": true
     }
@@ -137,28 +137,28 @@
    "label": "Yahoo!オークション",
    "used": true,
    "count": 6,
-   "min": 12100,
-   "median": 23000,
+   "min": 13514,
+   "median": 34000,
    "max": 35000,
    "items": [
     {
-     "title": "1円~ Wi-Fi有 中古ノートパソコン 2022年製 DELL Latitude 5430 Core i7 1265U 16GB 1TB 高速SSD搭載 無線LAN Windows11 Office済 即使用可",
-     "price": 12100,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/j1258312615",
+     "title": "TOSHIBA DYNABOOK S73/FR 中古パソコン i3第10世代 ノートPC Core i3-10110U メモリ8GB NVMe SSD 256GB カメラ13.3 LAPTOP 現状品",
+     "price": 13514,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/j1247031393",
      "shop": "",
      "used": true
     },
     {
-     "title": "第10世代 中古品 富士通 ノートパソコン SSD256G office2021 ①",
-     "price": 14900,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/q1258505468",
+     "title": "Panasonic パナソニック 中古パソコン Let's note cf-sv1f18ks i5第11世代 ノートPC i5-11th gen laptop メモリ16GB NVMe 512gb 12.1 パー",
+     "price": 31000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/f1256855087",
      "shop": "",
      "used": true
     },
     {
-     "title": "hp pavilion laptop 15 cc108TU 中古パソコン i5-8th gen i5第8世代 ノートPC Core i5-8250U メモリ8GB SSD256GB カメラ 15.6 フルHD",
-     "price": 22000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/s1256616508",
+     "title": "Panasonic パナソニック 中古パソコン Let's note cf-sv1f18ks i5第11世代 i5-1135g7 ノートPC i5-11th gen メモリ16GB ssd512gb 12.1",
+     "price": 34000,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/x1258597289",
      "shop": "",
      "used": true
     }
@@ -170,8 +170,8 @@
   "minSite": "sofmap",
   "minLabel": "ソフマップ",
   "minTitle": "GREEN HOUSE(グリーンハウス) 〔展示品〕 GH-PDV9PC-BK",
-  "median": 20503,
-  "siteCount": 2,
+  "median": 32800,
+  "siteCount": 3,
   "itemCount": 8
  },
  "usedSummary": {
@@ -179,9 +179,9 @@
   "minSite": "mercari",
   "minLabel": "メルカリ",
   "minTitle": "S937/R i5 12GB SSD256GB フルHD Win11Pro",
-  "median": 21400,
+  "median": 26948,
   "siteCount": 4,
-  "itemCount": 50
+  "itemCount": 53
  },
  "history": [
   {
@@ -1182,6 +1182,20 @@
     "rakuten": 17800,
     "mercari": 10800,
     "yahoo_auction": 12100
+   }
+  },
+  {
+   "date": "2027-01-03",
+   "newMin": 10502,
+   "newMedian": 32800,
+   "usedMin": 10800,
+   "usedMedian": 26948,
+   "sites": {
+    "sofmap": 10502,
+    "rakuten": 32800,
+    "yahoo_shopping": 39800,
+    "mercari": 10800,
+    "yahoo_auction": 13514
    }
   }
  ]

@@ -1,8 +1,8 @@
 {
  "slug": "pokemon-sv",
  "term": "ポケモン スカーレット・バイオレット",
- "date": "2027-01-02",
- "capturedAt": "2027-01-01T20:10:02.778Z",
+ "date": "2027-01-03",
+ "capturedAt": "2027-01-02T20:10:02.850Z",
  "sites": [
   {
    "site": "yodobashi",
@@ -78,8 +78,8 @@
    "used": true,
    "count": 4,
    "min": 3999,
-   "median": 5999,
-   "max": 8400,
+   "median": 6095,
+   "max": 8200,
    "items": [
     {
      "title": "Switch ポケットモンスター スカーレット",
@@ -90,15 +90,15 @@
     },
     {
      "title": "ポケットモンスター バイオレット Nintendo Switch",
-     "price": 4199,
+     "price": 4190,
      "url": "https://jp.mercari.com/item/m58727181071",
      "shop": "メルカリ",
      "used": true
     },
     {
-     "title": "Switch ポケモンレジェンズ Z-A ポケットモンスター スカーレット",
-     "price": 7799,
-     "url": "https://jp.mercari.com/item/m34906820465",
+     "title": "Nintendo switch ポケットモンスター スカーレット バイオレット",
+     "price": 8000,
+     "url": "https://jp.mercari.com/item/m69357097178",
      "shop": "メルカリ",
      "used": true
     }
@@ -108,29 +108,15 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 4,
-   "min": 7600,
-   "median": 10950,
-   "max": 13900,
+   "count": 1,
+   "min": 7580,
+   "median": 7580,
+   "max": 7580,
    "items": [
     {
      "title": "Switch ポケットモンスター スカーレット バイオレット Nintendo",
-     "price": 7600,
+     "price": 7580,
      "url": "https://auctions.yahoo.co.jp/jp/auction/z759266616",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "即発送 ポケットモンスターバイオレット・スカーレット Switch",
-     "price": 7999,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z759034224",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "中古 Nintendo Switch ポケットモンスター バイオレット + ゼロの秘宝 スカーレット",
-     "price": 13900,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z760253204",
      "shop": "",
      "used": true
     }
@@ -151,9 +137,9 @@
   "minSite": "mercari",
   "minLabel": "メルカリ",
   "minTitle": "Switch ポケットモンスター スカーレット",
-  "median": 8475,
+  "median": 6838,
   "siteCount": 2,
-  "itemCount": 8
+  "itemCount": 5
  },
  "history": [
   {
@@ -1088,6 +1074,20 @@
     "yahoo_shopping": 8400,
     "mercari": 3999,
     "yahoo_auction": 7600
+   }
+  },
+  {
+   "date": "2027-01-03",
+   "newMin": 3460,
+   "newMedian": 5980,
+   "usedMin": 3999,
+   "usedMedian": 6838,
+   "sites": {
+    "yodobashi": 3460,
+    "rakuten": 3500,
+    "yahoo_shopping": 8400,
+    "mercari": 3999,
+    "yahoo_auction": 7580
    }
   }
  ]

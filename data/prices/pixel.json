@@ -1,16 +1,16 @@
 {
  "slug": "pixel",
  "term": "Google Pixel",
- "date": "2027-01-02",
- "capturedAt": "2027-01-01T20:10:02.778Z",
+ "date": "2027-01-03",
+ "capturedAt": "2027-01-02T20:10:02.850Z",
  "sites": [
   {
    "site": "rakuten",
    "label": "楽天市場",
    "used": false,
-   "count": 12,
+   "count": 11,
    "min": 27800,
-   "median": 88040,
+   "median": 87280,
    "max": 163800,
    "items": [
     {
@@ -40,10 +40,10 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 11,
+   "count": 9,
    "min": 29700,
    "median": 86980,
-   "max": 89800,
+   "max": 89600,
    "items": [
     {
      "title": "Google Pixel 7a 128GB Sea SIMフリー",
@@ -72,15 +72,15 @@
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 13,
-   "min": 17500,
-   "median": 27500,
-   "max": 76800,
+   "count": 12,
+   "min": 15000,
+   "median": 24500,
+   "max": 38888,
    "items": [
     {
-     "title": "Google Pixel 6 本体 128G",
-     "price": 17500,
-     "url": "https://jp.mercari.com/item/m82137157210",
+     "title": "Google Pixel 6a 本体",
+     "price": 15000,
+     "url": "https://jp.mercari.com/item/m62217614113",
      "shop": "メルカリ",
      "used": true
     },
@@ -92,9 +92,9 @@
      "used": true
     },
     {
-     "title": "Google Pixel 8 Hazel（ヘーゼル）",
-     "price": 18000,
-     "url": "https://jp.mercari.com/item/m95946701892",
+     "title": "Google Pixel 6 本体 128G",
+     "price": 17500,
+     "url": "https://jp.mercari.com/item/m82137157210",
      "shop": "メルカリ",
      "used": true
     }
@@ -104,15 +104,22 @@
    "site": "yahoo_auction",
    "label": "Yahoo!オークション",
    "used": true,
-   "count": 8,
-   "min": 17800,
-   "median": 23489,
-   "max": 51382,
+   "count": 10,
+   "min": 16038,
+   "median": 21489,
+   "max": 39000,
    "items": [
     {
-     "title": "Google Pixel 6a Chalk 128GB SIMフリー",
-     "price": 17800,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/z758175458",
+     "title": "★ 完動品 au Google Pixel 6a チャコール 1円 ! 1スタ !",
+     "price": 16038,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/l1258032760",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "Google Pixel 7a 128GB SIMフリー ホワイト au",
+     "price": 16800,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/1258605683",
      "shop": "",
      "used": true
     },
@@ -120,13 +127,6 @@
      "title": "Google Pixel 6a Charcoal 128 GB SIMフリー",
      "price": 18000,
      "url": "https://auctions.yahoo.co.jp/jp/auction/z760391810",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "Google Pixel 7a 128GB スマートフォン 本体",
-     "price": 21000,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/b1258095788",
      "shop": "",
      "used": true
     }
@@ -138,18 +138,18 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "Google Pixel 7a 128GB チャコール スノー シー コーラル docomo au SIMフリー G82U8",
-  "median": 87510,
+  "median": 87130,
   "siteCount": 2,
-  "itemCount": 23
+  "itemCount": 20
  },
  "usedSummary": {
-  "min": 17500,
+  "min": 15000,
   "minSite": "mercari",
   "minLabel": "メルカリ",
-  "minTitle": "Google Pixel 6 本体 128G",
-  "median": 33150,
+  "minTitle": "Google Pixel 6a 本体",
+  "median": 31650,
   "siteCount": 4,
-  "itemCount": 33
+  "itemCount": 37
  },
  "history": [
   {
@@ -1029,6 +1029,19 @@
     "yahoo_shopping": 29700,
     "mercari": 17500,
     "yahoo_auction": 17800
+   }
+  },
+  {
+   "date": "2027-01-03",
+   "newMin": 27800,
+   "newMedian": 87130,
+   "usedMin": 15000,
+   "usedMedian": 31650,
+   "sites": {
+    "rakuten": 27800,
+    "yahoo_shopping": 29700,
+    "mercari": 15000,
+    "yahoo_auction": 16038
    }
   }
  ]

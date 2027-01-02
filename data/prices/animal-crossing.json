@@ -1,8 +1,8 @@
 {
  "slug": "animal-crossing",
  "term": "あつまれ どうぶつの森",
- "date": "2027-01-02",
- "capturedAt": "2027-01-01T20:10:02.778Z",
+ "date": "2027-01-03",
+ "capturedAt": "2027-01-02T20:10:02.850Z",
  "sites": [
   {
    "site": "rakuten",
@@ -40,9 +40,9 @@
    "site": "yahoo_shopping",
    "label": "Yahoo!ショッピング",
    "used": false,
-   "count": 12,
+   "count": 10,
    "min": 5450,
-   "median": 6239,
+   "median": 6214,
    "max": 6770,
    "items": [
     {
@@ -176,65 +176,65 @@
    ]
   },
   {
-   "site": "yahoo_auction",
-   "label": "Yahoo!オークション",
-   "used": true,
-   "count": 19,
-   "min": 2740,
-   "median": 3700,
-   "max": 5800,
-   "items": [
-    {
-     "title": "〈美品・動作確認済み〉Nintendo Switch あつまれ どうぶつの森 あつ森 ニンテンドー スイッチ Animal Crossing",
-     "price": 2740,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/1258162348",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "★中古★Nintendo Switchソフト あつまれ どうぶつの森 (あつ森)★",
-     "price": 2805,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/c1258032912",
-     "shop": "",
-     "used": true
-    },
-    {
-     "title": "Switch あつまれ どうぶつの森 ゲームソフト スイッチ 1A0005-313ue/F8",
-     "price": 2970,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/j1258368222",
-     "shop": "",
-     "used": true
-    }
-   ]
-  },
-  {
    "site": "mercari",
    "label": "メルカリ",
    "used": true,
-   "count": 20,
-   "min": 2800,
-   "median": 3900,
-   "max": 4200,
+   "count": 19,
+   "min": 3500,
+   "median": 3800,
+   "max": 4000,
    "items": [
     {
      "title": "あつまれ どうぶつの森 Nintendo Switch ソフト",
-     "price": 2800,
-     "url": "https://jp.mercari.com/item/m63132264426",
-     "shop": "メルカリ",
-     "used": true
-    },
-    {
-     "title": "あつまれ どうぶつの森 Switch ソフト",
-     "price": 3000,
-     "url": "https://jp.mercari.com/item/m84331131742",
+     "price": 3500,
+     "url": "https://jp.mercari.com/item/m74588323417",
      "shop": "メルカリ",
      "used": true
     },
     {
      "title": "ニンテンドースイッチソフト あつまれ どうぶつの森",
-     "price": 3334,
-     "url": "https://jp.mercari.com/shops/product/cpRZG4rhTGSwsYfxgGC4v5",
+     "price": 3544,
+     "url": "https://jp.mercari.com/shops/product/2JYQCBqWHjnbGHFNG2XJvh",
      "shop": "メルカリ",
+     "used": true
+    },
+    {
+     "title": "Switch あつまれ どうぶつの森",
+     "price": 3600,
+     "url": "https://jp.mercari.com/item/m81353620188",
+     "shop": "メルカリ",
+     "used": true
+    }
+   ]
+  },
+  {
+   "site": "yahoo_auction",
+   "label": "Yahoo!オークション",
+   "used": true,
+   "count": 7,
+   "min": 3500,
+   "median": 3680,
+   "max": 5750,
+   "items": [
+    {
+     "title": "Nintendo Switch あつまれ どうぶつの森 ソフトのみ",
+     "price": 3500,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z760776106",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "あつまれ どうぶつの森 [通常版]",
+     "price": 3600,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/g1257915216",
+     "shop": "",
+     "used": true
+    },
+    {
+     "title": "あつまれ どうぶつの森 動作確認済み 中古",
+     "price": 3680,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/q1258054415",
+     "shop": "",
      "used": true
     }
    ]
@@ -245,18 +245,18 @@
   "minSite": "rakuten",
   "minLabel": "楽天市場",
   "minTitle": "[Switch] あつまれ どうぶつの森 ハッピーホームパラダイス （ダウンロード版） ※2,000ポイントまでご利用可",
-  "median": 6240,
+  "median": 6227,
   "siteCount": 6,
-  "itemCount": 36
+  "itemCount": 34
  },
  "usedSummary": {
-  "min": 2740,
-  "minSite": "yahoo_auction",
-  "minLabel": "Yahoo!オークション",
-  "minTitle": "〈美品・動作確認済み〉Nintendo Switch あつまれ どうぶつの森 あつ森 ニンテンドー スイッチ Animal Crossing",
-  "median": 3800,
+  "min": 3500,
+  "minSite": "mercari",
+  "minLabel": "メルカリ",
+  "minTitle": "あつまれ どうぶつの森 Nintendo Switch ソフト",
+  "median": 3740,
   "siteCount": 2,
-  "itemCount": 39
+  "itemCount": 26
  },
  "history": [
   {
@@ -1394,6 +1394,23 @@
     "biccamera": 6240,
     "yahoo_auction": 2740,
     "mercari": 2800
+   }
+  },
+  {
+   "date": "2027-01-03",
+   "newMin": 2500,
+   "newMedian": 6227,
+   "usedMin": 3500,
+   "usedMedian": 3740,
+   "sites": {
+    "rakuten": 2500,
+    "yahoo_shopping": 5450,
+    "edion": 5730,
+    "joshin": 5750,
+    "yodobashi": 5780,
+    "biccamera": 6240,
+    "mercari": 3500,
+    "yahoo_auction": 3500
    }
   }
  ]
